@@ -17,7 +17,7 @@ The dots are samples of public tables (NASA/JPL, Torres et al. 2010, AME2020, CD
 pip install git+https://github.com/sofffik/mlcodec-auto
 ```
 
-One line; numpy comes with it. The C and C++ part is built during the installation: Linux and macOS need gcc or clang with C++17, on Windows pip fetches a compiler itself (ziglang). Then, to run the examples:
+One line; numpy comes with it. The C and C++ part is built during the installation: Linux and macOS need gcc or clang with C++17, on Windows pip fetches a compiler itself (ziglang, about 80 MB), and the first installation takes several minutes: 9 on our laptop. Then, to run the examples:
 
 ```
 git clone https://github.com/sofffik/mlcodec-auto

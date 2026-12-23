@@ -12,7 +12,7 @@ One line. The only package it needs is numpy, and pip brings it. A small part is
 
 | system | what you need |
 |---|---|
-| Windows, 64 bit | nothing: pip fetches a compiler (`ziglang`) for the build |
+| Windows, 64 bit | nothing: pip fetches a compiler (`ziglang`, about 80 MB) for the build. The first installation takes several minutes (9 on our laptop) |
 | Linux | gcc or clang with C++17 (`sudo apt install g++`), and git |
 | macOS | the command line tools (`xcode-select --install`). Not yet tried by us |
 
