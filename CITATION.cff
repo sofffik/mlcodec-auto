@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "mlcodec-auto: finding exact formulas between the columns of a numeric table"
+abstract: "An equation-discovery tool for people who must understand or check a numeric table: it finds exact formulas between the columns, without a list of known laws."
+type: software
+authors:
+  - family-names: Budman
+    given-names: Sofia
+version: 0.5.0.dev0
+license: PolyForm-Noncommercial-1.0.0
+repository-code: "https://github.com/sofffik/mlcodec-auto"
+keywords: [equation discovery, symbolic regression, data profiling, minimum description length, functional relations, lossless compression]

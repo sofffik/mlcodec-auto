@@ -1,0 +1,9 @@
+1..9 (whole numbers)         {'exact': 30}
+10..90                       {'not found': 15, 'approximate': 7, 'exact': 8}
+10..190 step 10              {'exact': 29, 'approximate': 1}
+10..490 step 10              {'exact': 30}
+1000..99000 step 1000        {'exact': 30}
+10..90 and 100..900 mixed    {'exact': 30}
+5..45 step 5                 {'exact': 30}
+0.5..4.5 step 0.5            {'exact': 30}
+25..225 step 25              {'exact': 30}

@@ -1,0 +1,20 @@
+('1dig a+b', 'found') 33
+('1dig a+b 15-20 rows', 'found') 33
+('1dig a+b with 20% blanks', 'found') 32
+('1dig a+b+c', 'found') 33
+('1dig a+b+c+d', 'found') 33
+('1dig a+b, 10% spoiled', 'MISSED') 1
+('1dig a+b, 10% spoiled', 'found') 32
+('1dig a+b, narrow decades', 'found') 32
+('1dig a-b', 'found') 33
+('1dig small decimals a+b', 'found') 32
+('1dig+2dig a-b', 'found') 32
+('2dig a+b', 'found') 33
+('2dig a+b+c', 'found') 33
+('all', 'MISSED') 1
+('all', 'found') 391
+('all', 'tables with another law') 3
+   (12, '1dig a+b', 23, [('y = a + b', 1.0, 23, True), ('y = 1.1 * b + 10', 0.652, 23, True)])
+   (103, '1dig a+b, 10% spoiled', 98, [('y ~ a + b', 0.99, 98, False)])
+   (360, '1dig a+b', 43, [('y = a + b', 1.0, 43, True), ('b = 0.7 * y^1.04', 0.465, 43, True)])
+rows/n min 0.60 median 1.00 sec 41

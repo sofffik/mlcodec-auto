@@ -1,0 +1,345 @@
+{"id": "control.GPT2-weights.h.0.mlp.c_proj.weight", "codec": "alp", "dtype": "f32", "values": 1048576, "note": "refused"}
+{"id": "control.GPT2-weights.h.0.mlp.c_proj.weight", "codec": "galp", "dtype": "f32", "values": 1048576, "note": "refused"}
+{"id": "control.GPT2-weights.h.0.mlp.c_proj.weight", "codec": "ndzip-cuda", "dtype": "f32", "values": 1048576, "raw": 4194304, "size": 3804088, "exact": true, "enc_s": 0.00022, "dec_s": 0.000118}
+{"id": "control.GPT2-weights.h.3.mlp.c_proj.weight", "codec": "alp", "dtype": "f32", "values": 1048576, "note": "refused"}
+{"id": "control.GPT2-weights.h.3.mlp.c_proj.weight", "codec": "galp", "dtype": "f32", "values": 1048576, "note": "refused"}
+{"id": "control.GPT2-weights.h.3.mlp.c_proj.weight", "codec": "ndzip-cuda", "dtype": "f32", "values": 1048576, "raw": 4194304, "size": 3804456, "exact": true, "enc_s": 0.000169, "dec_s": 0.000105}
+{"id": "control.GPT2-weights.h.5.mlp.c_proj.weight", "codec": "alp", "dtype": "f32", "values": 1048576, "note": "refused"}
+{"id": "control.GPT2-weights.h.5.mlp.c_proj.weight", "codec": "galp", "dtype": "f32", "values": 1048576, "note": "refused"}
+{"id": "control.GPT2-weights.h.5.mlp.c_proj.weight", "codec": "ndzip-cuda", "dtype": "f32", "values": 1048576, "raw": 4194304, "size": 3806036, "exact": true, "enc_s": 0.000159, "dec_s": 0.000102}
+{"id": "control.GPT2-weights.h.7.mlp.c_fc.weight", "codec": "alp", "dtype": "f32", "values": 1048576, "note": "refused"}
+{"id": "control.GPT2-weights.h.7.mlp.c_fc.weight", "codec": "galp", "dtype": "f32", "values": 1048576, "note": "refused"}
+{"id": "control.GPT2-weights.h.7.mlp.c_fc.weight", "codec": "ndzip-cuda", "dtype": "f32", "values": 1048576, "raw": 4194304, "size": 3800708, "exact": true, "enc_s": 0.000154, "dec_s": 9.1e-05}
+{"id": "control.GPT2-weights.wte.weight", "codec": "alp", "dtype": "f32", "values": 1048576, "note": "refused"}
+{"id": "control.GPT2-weights.wte.weight", "codec": "galp", "dtype": "f32", "values": 1048576, "note": "refused"}
+{"id": "control.GPT2-weights.wte.weight", "codec": "ndzip-cuda", "dtype": "f32", "values": 1048576, "raw": 4194304, "size": 3800284, "exact": true, "enc_s": 0.00014, "dec_s": 8.8e-05}
+{"id": "control.ResNet50-weights.fc.weight", "codec": "alp", "dtype": "f32", "values": 1048576, "note": "refused"}
+{"id": "control.ResNet50-weights.fc.weight", "codec": "galp", "dtype": "f32", "values": 1048576, "note": "refused"}
+{"id": "control.ResNet50-weights.fc.weight", "codec": "ndzip-cuda", "dtype": "f32", "values": 1048576, "raw": 4194304, "size": 3804472, "exact": true, "enc_s": 0.000136, "dec_s": 8.8e-05}
+{"id": "control.ResNet50-weights.layer4.0.conv2.weight", "codec": "alp", "dtype": "f32", "values": 1048576, "note": "refused"}
+{"id": "control.ResNet50-weights.layer4.0.conv2.weight", "codec": "galp", "dtype": "f32", "values": 1048576, "note": "refused"}
+{"id": "control.ResNet50-weights.layer4.0.conv2.weight", "codec": "ndzip-cuda", "dtype": "f32", "values": 1048576, "raw": 4194304, "size": 3768088, "exact": true, "enc_s": 0.000136, "dec_s": 8.3e-05}
+{"id": "control.ResNet50-weights.layer4.0.downsample.0.weight", "codec": "alp", "dtype": "f32", "values": 1048576, "note": "refused"}
+{"id": "control.ResNet50-weights.layer4.0.downsample.0.weight", "codec": "galp", "dtype": "f32", "values": 1048576, "note": "refused"}
+{"id": "control.ResNet50-weights.layer4.0.downsample.0.weight", "codec": "ndzip-cuda", "dtype": "f32", "values": 1048576, "raw": 4194304, "size": 3802052, "exact": true, "enc_s": 0.000136, "dec_s": 8.8e-05}
+{"id": "control.ResNet50-weights.layer4.1.conv2.weight", "codec": "alp", "dtype": "f32", "values": 1048576, "note": "refused"}
+{"id": "control.ResNet50-weights.layer4.1.conv2.weight", "codec": "galp", "dtype": "f32", "values": 1048576, "note": "refused"}
+{"id": "control.ResNet50-weights.layer4.1.conv2.weight", "codec": "ndzip-cuda", "dtype": "f32", "values": 1048576, "raw": 4194304, "size": 3780024, "exact": true, "enc_s": 0.000136, "dec_s": 8.8e-05}
+{"id": "control.ResNet50-weights.layer4.2.conv2.weight", "codec": "alp", "dtype": "f32", "values": 1048576, "note": "refused"}
+{"id": "control.ResNet50-weights.layer4.2.conv2.weight", "codec": "galp", "dtype": "f32", "values": 1048576, "note": "refused"}
+{"id": "control.ResNet50-weights.layer4.2.conv2.weight", "codec": "ndzip-cuda", "dtype": "f32", "values": 1048576, "raw": 4194304, "size": 3779516, "exact": true, "enc_s": 0.000139, "dec_s": 8.6e-05}
+{"id": "control.lognormal.float32_0", "codec": "alp", "dtype": "f32", "values": 262144, "note": "refused"}
+{"id": "control.lognormal.float32_0", "codec": "galp", "dtype": "f32", "values": 262144, "note": "refused"}
+{"id": "control.lognormal.float32_0", "codec": "ndzip-cuda", "dtype": "f32", "values": 262144, "raw": 1048576, "size": 976116, "exact": true, "enc_s": 7.7e-05, "dec_s": 4.8e-05}
+{"id": "control.lognormal.float32_1", "codec": "alp", "dtype": "f32", "values": 262144, "note": "refused"}
+{"id": "control.lognormal.float32_1", "codec": "galp", "dtype": "f32", "values": 262144, "note": "refused"}
+{"id": "control.lognormal.float32_1", "codec": "ndzip-cuda", "dtype": "f32", "values": 262144, "raw": 1048576, "size": 976056, "exact": true, "enc_s": 8.4e-05, "dec_s": 5.4e-05}
+{"id": "control.lognormal.float32_2", "codec": "alp", "dtype": "f32", "values": 262144, "note": "refused"}
+{"id": "control.lognormal.float32_2", "codec": "galp", "dtype": "f32", "values": 262144, "note": "refused"}
+{"id": "control.lognormal.float32_2", "codec": "ndzip-cuda", "dtype": "f32", "values": 262144, "raw": 1048576, "size": 976180, "exact": true, "enc_s": 0.0001, "dec_s": 5.4e-05}
+{"id": "control.lognormal.float32_3", "codec": "alp", "dtype": "f32", "values": 262144, "note": "refused"}
+{"id": "control.lognormal.float32_3", "codec": "galp", "dtype": "f32", "values": 262144, "note": "refused"}
+{"id": "control.lognormal.float32_3", "codec": "ndzip-cuda", "dtype": "f32", "values": 262144, "raw": 1048576, "size": 976120, "exact": true, "enc_s": 0.0001, "dec_s": 5.5e-05}
+{"id": "control.lognormal.float32_4", "codec": "alp", "dtype": "f32", "values": 262144, "note": "refused"}
+{"id": "control.lognormal.float32_4", "codec": "galp", "dtype": "f32", "values": 262144, "note": "refused"}
+{"id": "control.lognormal.float32_4", "codec": "ndzip-cuda", "dtype": "f32", "values": 262144, "raw": 1048576, "size": 976200, "exact": true, "enc_s": 8.55e-05, "dec_s": 5.4e-05}
+{"id": "control.lognormal.float64_0", "codec": "alp", "dtype": "f64", "values": 262144, "note": "refused"}
+{"id": "control.lognormal.float64_0", "codec": "galp", "dtype": "f64", "values": 262144, "note": "refused"}
+{"id": "control.lognormal.float64_0", "codec": "ndzip-cuda", "dtype": "f64", "values": 262144, "raw": 2097152, "size": 1934848, "exact": true, "enc_s": 0.000127, "dec_s": 9.5e-05}
+{"id": "control.lognormal.float64_1", "codec": "alp", "dtype": "f64", "values": 262144, "note": "refused"}
+{"id": "control.lognormal.float64_1", "codec": "galp", "dtype": "f64", "values": 262144, "note": "refused"}
+{"id": "control.lognormal.float64_1", "codec": "ndzip-cuda", "dtype": "f64", "values": 262144, "raw": 2097152, "size": 1934832, "exact": true, "enc_s": 0.000108, "dec_s": 8.3e-05}
+{"id": "control.lognormal.float64_2", "codec": "alp", "dtype": "f64", "values": 262144, "note": "refused"}
+{"id": "control.lognormal.float64_2", "codec": "galp", "dtype": "f64", "values": 262144, "note": "refused"}
+{"id": "control.lognormal.float64_2", "codec": "ndzip-cuda", "dtype": "f64", "values": 262144, "raw": 2097152, "size": 1934848, "exact": true, "enc_s": 0.000101, "dec_s": 7.5e-05}
+{"id": "control.lognormal.float64_3", "codec": "alp", "dtype": "f64", "values": 262144, "note": "refused"}
+{"id": "control.lognormal.float64_3", "codec": "galp", "dtype": "f64", "values": 262144, "note": "refused"}
+{"id": "control.lognormal.float64_3", "codec": "ndzip-cuda", "dtype": "f64", "values": 262144, "raw": 2097152, "size": 1934776, "exact": true, "enc_s": 0.000133, "dec_s": 9.2e-05}
+{"id": "control.lognormal.float64_4", "codec": "alp", "dtype": "f64", "values": 262144, "note": "refused"}
+{"id": "control.lognormal.float64_4", "codec": "galp", "dtype": "f64", "values": 262144, "note": "refused"}
+{"id": "control.lognormal.float64_4", "codec": "ndzip-cuda", "dtype": "f64", "values": 262144, "raw": 2097152, "size": 1934928, "exact": true, "enc_s": 0.0001, "dec_s": 7.3e-05}
+{"id": "control.normal.float32_0", "codec": "alp", "dtype": "f32", "values": 262144, "note": "refused"}
+{"id": "control.normal.float32_0", "codec": "galp", "dtype": "f32", "values": 262144, "note": "refused"}
+{"id": "control.normal.float32_0", "codec": "ndzip-cuda", "dtype": "f32", "values": 262144, "raw": 1048576, "size": 950100, "exact": true, "enc_s": 7.6e-05, "dec_s": 4.7e-05}
+{"id": "control.normal.float32_1", "codec": "alp", "dtype": "f32", "values": 262144, "note": "refused"}
+{"id": "control.normal.float32_1", "codec": "galp", "dtype": "f32", "values": 262144, "note": "refused"}
+{"id": "control.normal.float32_1", "codec": "ndzip-cuda", "dtype": "f32", "values": 262144, "raw": 1048576, "size": 950192, "exact": true, "enc_s": 7.6e-05, "dec_s": 5.1e-05}
+{"id": "control.normal.float32_2", "codec": "alp", "dtype": "f32", "values": 262144, "note": "refused"}
+{"id": "control.normal.float32_2", "codec": "galp", "dtype": "f32", "values": 262144, "note": "refused"}
+{"id": "control.normal.float32_2", "codec": "ndzip-cuda", "dtype": "f32", "values": 262144, "raw": 1048576, "size": 950220, "exact": true, "enc_s": 7.6e-05, "dec_s": 4.8e-05}
+{"id": "control.normal.float32_3", "codec": "alp", "dtype": "f32", "values": 262144, "note": "refused"}
+{"id": "control.normal.float32_3", "codec": "galp", "dtype": "f32", "values": 262144, "note": "refused"}
+{"id": "control.normal.float32_3", "codec": "ndzip-cuda", "dtype": "f32", "values": 262144, "raw": 1048576, "size": 950000, "exact": true, "enc_s": 7.7e-05, "dec_s": 4.8e-05}
+{"id": "control.normal.float32_4", "codec": "alp", "dtype": "f32", "values": 262144, "note": "refused"}
+{"id": "control.normal.float32_4", "codec": "galp", "dtype": "f32", "values": 262144, "note": "refused"}
+{"id": "control.normal.float32_4", "codec": "ndzip-cuda", "dtype": "f32", "values": 262144, "raw": 1048576, "size": 949984, "exact": true, "enc_s": 8e-05, "dec_s": 5.4e-05}
+{"id": "control.normal.float64_0", "codec": "alp", "dtype": "f64", "values": 262144, "note": "refused"}
+{"id": "control.normal.float64_0", "codec": "galp", "dtype": "f64", "values": 262144, "note": "refused"}
+{"id": "control.normal.float64_0", "codec": "ndzip-cuda", "dtype": "f64", "values": 262144, "raw": 2097152, "size": 1910472, "exact": true, "enc_s": 0.000109, "dec_s": 7.8e-05}
+{"id": "control.normal.float64_1", "codec": "alp", "dtype": "f64", "values": 262144, "note": "refused"}
+{"id": "control.normal.float64_1", "codec": "galp", "dtype": "f64", "values": 262144, "note": "refused"}
+{"id": "control.normal.float64_1", "codec": "ndzip-cuda", "dtype": "f64", "values": 262144, "raw": 2097152, "size": 1910376, "exact": true, "enc_s": 9.9e-05, "dec_s": 6.7e-05}
+{"id": "control.normal.float64_2", "codec": "alp", "dtype": "f64", "values": 262144, "note": "refused"}
+{"id": "control.normal.float64_2", "codec": "galp", "dtype": "f64", "values": 262144, "note": "refused"}
+{"id": "control.normal.float64_2", "codec": "ndzip-cuda", "dtype": "f64", "values": 262144, "raw": 2097152, "size": 1910536, "exact": true, "enc_s": 0.000108, "dec_s": 8.3e-05}
+{"id": "control.normal.float64_3", "codec": "alp", "dtype": "f64", "values": 262144, "note": "refused"}
+{"id": "control.normal.float64_3", "codec": "galp", "dtype": "f64", "values": 262144, "note": "refused"}
+{"id": "control.normal.float64_3", "codec": "ndzip-cuda", "dtype": "f64", "values": 262144, "raw": 2097152, "size": 1910088, "exact": true, "enc_s": 8.9e-05, "dec_s": 6.9e-05}
+{"id": "control.normal.float64_4", "codec": "alp", "dtype": "f64", "values": 262144, "note": "refused"}
+{"id": "control.normal.float64_4", "codec": "galp", "dtype": "f64", "values": 262144, "note": "refused"}
+{"id": "control.normal.float64_4", "codec": "ndzip-cuda", "dtype": "f64", "values": 262144, "raw": 2097152, "size": 1909952, "exact": true, "enc_s": 9.7e-05, "dec_s": 7.3e-05}
+{"id": "control.random-walk.float32_0", "codec": "alp", "dtype": "f32", "values": 262144, "note": "refused"}
+{"id": "control.random-walk.float32_0", "codec": "galp", "dtype": "f32", "values": 262144, "note": "refused"}
+{"id": "control.random-walk.float32_0", "codec": "ndzip-cuda", "dtype": "f32", "values": 262144, "raw": 1048576, "size": 670876, "exact": true, "enc_s": 6.6e-05, "dec_s": 4.4e-05}
+{"id": "control.random-walk.float32_1", "codec": "alp", "dtype": "f32", "values": 262144, "note": "refused"}
+{"id": "control.random-walk.float32_1", "codec": "galp", "dtype": "f32", "values": 262144, "note": "refused"}
+{"id": "control.random-walk.float32_1", "codec": "ndzip-cuda", "dtype": "f32", "values": 262144, "raw": 1048576, "size": 714880, "exact": true, "enc_s": 6.45e-05, "dec_s": 4.4e-05}
+{"id": "control.random-walk.float32_2", "codec": "alp", "dtype": "f32", "values": 262144, "note": "refused"}
+{"id": "control.random-walk.float32_2", "codec": "galp", "dtype": "f32", "values": 262144, "note": "refused"}
+{"id": "control.random-walk.float32_2", "codec": "ndzip-cuda", "dtype": "f32", "values": 262144, "raw": 1048576, "size": 658732, "exact": true, "enc_s": 7.7e-05, "dec_s": 5.7e-05}
+{"id": "control.random-walk.float32_3", "codec": "alp", "dtype": "f32", "values": 262144, "note": "refused"}
+{"id": "control.random-walk.float32_3", "codec": "galp", "dtype": "f32", "values": 262144, "note": "refused"}
+{"id": "control.random-walk.float32_3", "codec": "ndzip-cuda", "dtype": "f32", "values": 262144, "raw": 1048576, "size": 723652, "exact": true, "enc_s": 7.3e-05, "dec_s": 4.9e-05}
+{"id": "control.random-walk.float32_4", "codec": "alp", "dtype": "f32", "values": 262144, "note": "refused"}
+{"id": "control.random-walk.float32_4", "codec": "galp", "dtype": "f32", "values": 262144, "note": "refused"}
+{"id": "control.random-walk.float32_4", "codec": "ndzip-cuda", "dtype": "f32", "values": 262144, "raw": 1048576, "size": 644684, "exact": true, "enc_s": 6.2e-05, "dec_s": 3.8e-05}
+{"id": "control.random-walk.float64_0", "codec": "alp", "dtype": "f64", "values": 262144, "note": "refused"}
+{"id": "control.random-walk.float64_0", "codec": "galp", "dtype": "f64", "values": 262144, "note": "refused"}
+{"id": "control.random-walk.float64_0", "codec": "ndzip-cuda", "dtype": "f64", "values": 262144, "raw": 2097152, "size": 1631520, "exact": true, "enc_s": 9.05e-05, "dec_s": 6.7e-05}
+{"id": "control.random-walk.float64_1", "codec": "alp", "dtype": "f64", "values": 262144, "note": "refused"}
+{"id": "control.random-walk.float64_1", "codec": "galp", "dtype": "f64", "values": 262144, "note": "refused"}
+{"id": "control.random-walk.float64_1", "codec": "ndzip-cuda", "dtype": "f64", "values": 262144, "raw": 2097152, "size": 1675648, "exact": true, "enc_s": 8.3e-05, "dec_s": 6.3e-05}
+{"id": "control.random-walk.float64_2", "codec": "alp", "dtype": "f64", "values": 262144, "note": "refused"}
+{"id": "control.random-walk.float64_2", "codec": "galp", "dtype": "f64", "values": 262144, "note": "refused"}
+{"id": "control.random-walk.float64_2", "codec": "ndzip-cuda", "dtype": "f64", "values": 262144, "raw": 2097152, "size": 1618776, "exact": true, "enc_s": 9.4e-05, "dec_s": 6.9e-05}
+{"id": "control.random-walk.float64_3", "codec": "alp", "dtype": "f64", "values": 262144, "note": "refused"}
+{"id": "control.random-walk.float64_3", "codec": "galp", "dtype": "f64", "values": 262144, "note": "refused"}
+{"id": "control.random-walk.float64_3", "codec": "ndzip-cuda", "dtype": "f64", "values": 262144, "raw": 2097152, "size": 1684800, "exact": true, "enc_s": 0.000107, "dec_s": 7.5e-05}
+{"id": "control.random-walk.float64_4", "codec": "alp", "dtype": "f64", "values": 262144, "note": "refused"}
+{"id": "control.random-walk.float64_4", "codec": "galp", "dtype": "f64", "values": 262144, "note": "refused"}
+{"id": "control.random-walk.float64_4", "codec": "ndzip-cuda", "dtype": "f64", "values": 262144, "raw": 2097152, "size": 1604520, "exact": true, "enc_s": 9.4e-05, "dec_s": 6.6e-05}
+{"id": "control.sine-noise.float32_0", "codec": "alp", "dtype": "f32", "values": 262144, "note": "refused"}
+{"id": "control.sine-noise.float32_0", "codec": "galp", "dtype": "f32", "values": 262144, "note": "refused"}
+{"id": "control.sine-noise.float32_0", "codec": "ndzip-cuda", "dtype": "f32", "values": 262144, "raw": 1048576, "size": 779744, "exact": true, "enc_s": 6.4e-05, "dec_s": 4.5e-05}
+{"id": "control.sine-noise.float32_1", "codec": "alp", "dtype": "f32", "values": 262144, "note": "refused"}
+{"id": "control.sine-noise.float32_1", "codec": "galp", "dtype": "f32", "values": 262144, "note": "refused"}
+{"id": "control.sine-noise.float32_1", "codec": "ndzip-cuda", "dtype": "f32", "values": 262144, "raw": 1048576, "size": 779924, "exact": true, "enc_s": 6.25e-05, "dec_s": 3.8e-05}
+{"id": "control.sine-noise.float32_2", "codec": "alp", "dtype": "f32", "values": 262144, "note": "refused"}
+{"id": "control.sine-noise.float32_2", "codec": "galp", "dtype": "f32", "values": 262144, "note": "refused"}
+{"id": "control.sine-noise.float32_2", "codec": "ndzip-cuda", "dtype": "f32", "values": 262144, "raw": 1048576, "size": 779760, "exact": true, "enc_s": 6.2e-05, "dec_s": 4e-05}
+{"id": "control.sine-noise.float32_3", "codec": "alp", "dtype": "f32", "values": 262144, "note": "refused"}
+{"id": "control.sine-noise.float32_3", "codec": "galp", "dtype": "f32", "values": 262144, "note": "refused"}
+{"id": "control.sine-noise.float32_3", "codec": "ndzip-cuda", "dtype": "f32", "values": 262144, "raw": 1048576, "size": 779780, "exact": true, "enc_s": 8.8e-05, "dec_s": 5.7e-05}
+{"id": "control.sine-noise.float32_4", "codec": "alp", "dtype": "f32", "values": 262144, "note": "refused"}
+{"id": "control.sine-noise.float32_4", "codec": "galp", "dtype": "f32", "values": 262144, "note": "refused"}
+{"id": "control.sine-noise.float32_4", "codec": "ndzip-cuda", "dtype": "f32", "values": 262144, "raw": 1048576, "size": 779840, "exact": true, "enc_s": 8.1e-05, "dec_s": 5.4e-05}
+{"id": "control.sine-noise.float64_0", "codec": "alp", "dtype": "f64", "values": 262144, "note": "refused"}
+{"id": "control.sine-noise.float64_0", "codec": "galp", "dtype": "f64", "values": 262144, "note": "refused"}
+{"id": "control.sine-noise.float64_0", "codec": "ndzip-cuda", "dtype": "f64", "values": 262144, "raw": 2097152, "size": 1759984, "exact": true, "enc_s": 8.9e-05, "dec_s": 6.7e-05}
+{"id": "control.sine-noise.float64_1", "codec": "alp", "dtype": "f64", "values": 262144, "note": "refused"}
+{"id": "control.sine-noise.float64_1", "codec": "galp", "dtype": "f64", "values": 262144, "note": "refused"}
+{"id": "control.sine-noise.float64_1", "codec": "ndzip-cuda", "dtype": "f64", "values": 262144, "raw": 2097152, "size": 1760264, "exact": true, "enc_s": 9.1e-05, "dec_s": 6.8e-05}
+{"id": "control.sine-noise.float64_2", "codec": "alp", "dtype": "f64", "values": 262144, "note": "refused"}
+{"id": "control.sine-noise.float64_2", "codec": "galp", "dtype": "f64", "values": 262144, "note": "refused"}
+{"id": "control.sine-noise.float64_2", "codec": "ndzip-cuda", "dtype": "f64", "values": 262144, "raw": 2097152, "size": 1760080, "exact": true, "enc_s": 9.3e-05, "dec_s": 6.8e-05}
+{"id": "control.sine-noise.float64_3", "codec": "alp", "dtype": "f64", "values": 262144, "note": "refused"}
+{"id": "control.sine-noise.float64_3", "codec": "galp", "dtype": "f64", "values": 262144, "note": "refused"}
+{"id": "control.sine-noise.float64_3", "codec": "ndzip-cuda", "dtype": "f64", "values": 262144, "raw": 2097152, "size": 1760208, "exact": true, "enc_s": 0.000101, "dec_s": 8e-05}
+{"id": "control.sine-noise.float64_4", "codec": "alp", "dtype": "f64", "values": 262144, "note": "refused"}
+{"id": "control.sine-noise.float64_4", "codec": "galp", "dtype": "f64", "values": 262144, "note": "refused"}
+{"id": "control.sine-noise.float64_4", "codec": "ndzip-cuda", "dtype": "f64", "values": 262144, "raw": 2097152, "size": 1760168, "exact": true, "enc_s": 0.000132, "dec_s": 9.4e-05}
+{"id": "control.uniform.float32_0", "codec": "alp", "dtype": "f32", "values": 262144, "note": "refused"}
+{"id": "control.uniform.float32_0", "codec": "galp", "dtype": "f32", "values": 262144, "note": "refused"}
+{"id": "control.uniform.float32_0", "codec": "ndzip-cuda", "dtype": "f32", "values": 262144, "raw": 1048576, "size": 944412, "exact": true, "enc_s": 8.6e-05, "dec_s": 6e-05}
+{"id": "control.uniform.float32_1", "codec": "alp", "dtype": "f32", "values": 262144, "note": "refused"}
+{"id": "control.uniform.float32_1", "codec": "galp", "dtype": "f32", "values": 262144, "note": "refused"}
+{"id": "control.uniform.float32_1", "codec": "ndzip-cuda", "dtype": "f32", "values": 262144, "raw": 1048576, "size": 944756, "exact": true, "enc_s": 7.8e-05, "dec_s": 5.5e-05}
+{"id": "control.uniform.float32_2", "codec": "alp", "dtype": "f32", "values": 262144, "note": "refused"}
+{"id": "control.uniform.float32_2", "codec": "galp", "dtype": "f32", "values": 262144, "note": "refused"}
+{"id": "control.uniform.float32_2", "codec": "ndzip-cuda", "dtype": "f32", "values": 262144, "raw": 1048576, "size": 944204, "exact": true, "enc_s": 7.9e-05, "dec_s": 5.5e-05}
+{"id": "control.uniform.float32_3", "codec": "alp", "dtype": "f32", "values": 262144, "note": "refused"}
+{"id": "control.uniform.float32_3", "codec": "galp", "dtype": "f32", "values": 262144, "note": "refused"}
+{"id": "control.uniform.float32_3", "codec": "ndzip-cuda", "dtype": "f32", "values": 262144, "raw": 1048576, "size": 944024, "exact": true, "enc_s": 7.4e-05, "dec_s": 4.9e-05}
+{"id": "control.uniform.float32_4", "codec": "alp", "dtype": "f32", "values": 262144, "note": "refused"}
+{"id": "control.uniform.float32_4", "codec": "galp", "dtype": "f32", "values": 262144, "note": "refused"}
+{"id": "control.uniform.float32_4", "codec": "ndzip-cuda", "dtype": "f32", "values": 262144, "raw": 1048576, "size": 944484, "exact": true, "enc_s": 6.4e-05, "dec_s": 4.3e-05}
+{"id": "control.uniform.float64_0", "codec": "alp", "dtype": "f64", "values": 262144, "note": "refused"}
+{"id": "control.uniform.float64_0", "codec": "galp", "dtype": "f64", "values": 262144, "note": "refused"}
+{"id": "control.uniform.float64_0", "codec": "ndzip-cuda", "dtype": "f64", "values": 262144, "raw": 2097152, "size": 1904760, "exact": true, "enc_s": 9.7e-05, "dec_s": 7.4e-05}
+{"id": "control.uniform.float64_1", "codec": "alp", "dtype": "f64", "values": 262144, "note": "refused"}
+{"id": "control.uniform.float64_1", "codec": "galp", "dtype": "f64", "values": 262144, "note": "refused"}
+{"id": "control.uniform.float64_1", "codec": "ndzip-cuda", "dtype": "f64", "values": 262144, "raw": 2097152, "size": 1905272, "exact": true, "enc_s": 0.00012, "dec_s": 8.65e-05}
+{"id": "control.uniform.float64_2", "codec": "alp", "dtype": "f64", "values": 262144, "note": "refused"}
+{"id": "control.uniform.float64_2", "codec": "galp", "dtype": "f64", "values": 262144, "note": "refused"}
+{"id": "control.uniform.float64_2", "codec": "ndzip-cuda", "dtype": "f64", "values": 262144, "raw": 2097152, "size": 1904880, "exact": true, "enc_s": 9.6e-05, "dec_s": 6.7e-05}
+{"id": "control.uniform.float64_3", "codec": "alp", "dtype": "f64", "values": 262144, "note": "refused"}
+{"id": "control.uniform.float64_3", "codec": "galp", "dtype": "f64", "values": 262144, "note": "refused"}
+{"id": "control.uniform.float64_3", "codec": "ndzip-cuda", "dtype": "f64", "values": 262144, "raw": 2097152, "size": 1904800, "exact": true, "enc_s": 9.2e-05, "dec_s": 6.9e-05}
+{"id": "control.uniform.float64_4", "codec": "alp", "dtype": "f64", "values": 262144, "note": "refused"}
+{"id": "control.uniform.float64_4", "codec": "galp", "dtype": "f64", "values": 262144, "note": "refused"}
+{"id": "control.uniform.float64_4", "codec": "ndzip-cuda", "dtype": "f64", "values": 262144, "raw": 2097152, "size": 1905136, "exact": true, "enc_s": 9.4e-05, "dec_s": 6.8e-05}
+{"id": "finance.Binance-BTCUSDT.close", "codec": "alp", "dtype": "f64", "values": 175680, "raw": 1400832, "size": 686691, "exact": false, "dec_s": 8.8064e-05, "values_left_out": 576}
+{"id": "finance.Binance-BTCUSDT.close", "codec": "galp", "dtype": "f64", "values": 175680, "raw": 1400832, "size": 692163, "exact": false, "dec_s": 2.5696e-05, "values_left_out": 576}
+{"id": "finance.Binance-BTCUSDT.close", "codec": "ndzip-cuda", "dtype": "f64", "values": 175680, "raw": 1405440, "size": 1034480, "exact": true, "enc_s": 6e-05, "dec_s": 4.6e-05}
+{"id": "finance.Binance-BTCUSDT.open", "codec": "alp", "dtype": "f64", "values": 175680, "raw": 1400832, "size": 684821, "exact": false, "dec_s": 7.3728e-05, "values_left_out": 576}
+{"id": "finance.Binance-BTCUSDT.open", "codec": "galp", "dtype": "f64", "values": 175680, "raw": 1400832, "size": 690293, "exact": false, "dec_s": 2.6048000000000002e-05, "values_left_out": 576}
+{"id": "finance.Binance-BTCUSDT.open", "codec": "ndzip-cuda", "dtype": "f64", "values": 175680, "raw": 1405440, "size": 1034488, "exact": true, "enc_s": 5.9e-05, "dec_s": 4.6e-05}
+{"id": "finance.Binance-BTCUSDT.volume", "codec": "alp", "dtype": "f64", "values": 175680, "raw": 1400832, "size": 558889, "exact": false, "dec_s": 3.4816e-05, "values_left_out": 576}
+{"id": "finance.Binance-BTCUSDT.volume", "codec": "galp", "dtype": "f64", "values": 175680, "raw": 1400832, "size": 564361, "exact": false, "dec_s": 2.2528e-05, "values_left_out": 576}
+{"id": "finance.Binance-BTCUSDT.volume", "codec": "ndzip-cuda", "dtype": "f64", "values": 175680, "raw": 1405440, "size": 1264336, "exact": true, "enc_s": 6.4e-05, "dec_s": 5.2e-05}
+{"id": "finance.Binance-ETHUSDT.close", "codec": "alp", "dtype": "f64", "values": 175680, "raw": 1400832, "size": 315993, "exact": false, "dec_s": 2.4959999999999998e-05, "values_left_out": 576}
+{"id": "finance.Binance-ETHUSDT.close", "codec": "galp", "dtype": "f64", "values": 175680, "raw": 1400832, "size": 321465, "exact": false, "dec_s": 2.0416e-05, "values_left_out": 576}
+{"id": "finance.Binance-ETHUSDT.close", "codec": "ndzip-cuda", "dtype": "f64", "values": 175680, "raw": 1405440, "size": 1046776, "exact": true, "enc_s": 6e-05, "dec_s": 4.6e-05}
+{"id": "finance.Binance-ETHUSDT.open", "codec": "alp", "dtype": "f64", "values": 175680, "raw": 1400832, "size": 315993, "exact": false, "dec_s": 2.24e-05, "values_left_out": 576}
+{"id": "finance.Binance-ETHUSDT.open", "codec": "galp", "dtype": "f64", "values": 175680, "raw": 1400832, "size": 321465, "exact": false, "dec_s": 2.048e-05, "values_left_out": 576}
+{"id": "finance.Binance-ETHUSDT.open", "codec": "ndzip-cuda", "dtype": "f64", "values": 175680, "raw": 1405440, "size": 1046888, "exact": true, "enc_s": 5.9e-05, "dec_s": 4.6e-05}
+{"id": "finance.Binance-ETHUSDT.volume", "codec": "alp", "dtype": "f64", "values": 175680, "raw": 1400832, "size": 595635, "exact": false, "dec_s": 3.3632e-05, "values_left_out": 576}
+{"id": "finance.Binance-ETHUSDT.volume", "codec": "galp", "dtype": "f64", "values": 175680, "raw": 1400832, "size": 601107, "exact": false, "dec_s": 2.048e-05, "values_left_out": 576}
+{"id": "finance.Binance-ETHUSDT.volume", "codec": "ndzip-cuda", "dtype": "f64", "values": 175680, "raw": 1405440, "size": 1262848, "exact": true, "enc_s": 6e-05, "dec_s": 4.6e-05}
+{"id": "near.grid-plus-noise.f64", "codec": "alp", "dtype": "f64", "values": 262144, "note": "refused"}
+{"id": "near.grid-plus-noise.f64", "codec": "galp", "dtype": "f64", "values": 262144, "note": "refused"}
+{"id": "near.grid-plus-noise.f64", "codec": "ndzip-cuda", "dtype": "f64", "values": 262144, "raw": 2097152, "size": 1907440, "exact": true, "enc_s": 9.2e-05, "dec_s": 7e-05}
+{"id": "near.log-of-integers.f64", "codec": "alp", "dtype": "f64", "values": 262144, "note": "refused"}
+{"id": "near.log-of-integers.f64", "codec": "galp", "dtype": "f64", "values": 262144, "note": "refused"}
+{"id": "near.log-of-integers.f64", "codec": "ndzip-cuda", "dtype": "f64", "values": 262144, "raw": 2097152, "size": 1828024, "exact": true, "enc_s": 0.000123, "dec_s": 9e-05}
+{"id": "near.sqrt-of-integers.f64", "codec": "alp", "dtype": "f64", "values": 262144, "note": "refused"}
+{"id": "near.sqrt-of-integers.f64", "codec": "galp", "dtype": "f64", "values": 262144, "note": "refused"}
+{"id": "near.sqrt-of-integers.f64", "codec": "ndzip-cuda", "dtype": "f64", "values": 262144, "raw": 2097152, "size": 1874240, "exact": true, "enc_s": 0.000129, "dec_s": 9.6e-05}
+{"id": "near.two-grids.f64", "codec": "alp", "dtype": "f64", "values": 262144, "raw": 2097152, "size": 1675215, "exact": true, "dec_s": 0.00010358399999999999, "values_left_out": 0}
+{"id": "near.two-grids.f64", "codec": "galp", "dtype": "f64", "values": 262144, "raw": 2097152, "size": 1683407, "exact": true, "dec_s": 2.7968e-05, "values_left_out": 0}
+{"id": "near.two-grids.f64", "codec": "ndzip-cuda", "dtype": "f64", "values": 262144, "raw": 2097152, "size": 1913032, "exact": true, "enc_s": 6.7e-05, "dec_s": 4.9e-05}
+{"id": "sensors.UCI-air.AH", "codec": "alp", "dtype": "f64", "values": 9357, "raw": 73728, "size": 24253, "exact": false, "dec_s": 2.9728e-05, "values_left_out": 141}
+{"id": "sensors.UCI-air.AH", "codec": "galp", "dtype": "f64", "values": 9357, "raw": 73728, "size": 24541, "exact": false, "dec_s": 1.8432e-05, "values_left_out": 141}
+{"id": "sensors.UCI-air.AH", "codec": "ndzip-cuda", "dtype": "f64", "values": 9357, "raw": 74856, "size": 64752, "exact": true, "enc_s": 3.4e-05, "dec_s": 2.3e-05}
+{"id": "sensors.UCI-air.C6H6_GT_", "codec": "alp", "dtype": "f64", "values": 9357, "raw": 73728, "size": 13667, "exact": false, "dec_s": 2.2528e-05, "values_left_out": 141}
+{"id": "sensors.UCI-air.C6H6_GT_", "codec": "galp", "dtype": "f64", "values": 9357, "raw": 73728, "size": 13955, "exact": false, "dec_s": 2.0416e-05, "values_left_out": 141}
+{"id": "sensors.UCI-air.C6H6_GT_", "codec": "ndzip-cuda", "dtype": "f64", "values": 9357, "raw": 74856, "size": 67208, "exact": true, "enc_s": 3.6e-05, "dec_s": 2.6e-05}
+{"id": "sensors.UCI-air.CO_GT_", "codec": "alp", "dtype": "f64", "values": 9357, "raw": 73728, "size": 13795, "exact": false, "dec_s": 2.0704e-05, "values_left_out": 141}
+{"id": "sensors.UCI-air.CO_GT_", "codec": "galp", "dtype": "f64", "values": 9357, "raw": 73728, "size": 14083, "exact": false, "dec_s": 1.856e-05, "values_left_out": 141}
+{"id": "sensors.UCI-air.CO_GT_", "codec": "ndzip-cuda", "dtype": "f64", "values": 9357, "raw": 74856, "size": 65184, "exact": true, "enc_s": 3.3e-05, "dec_s": 2.3e-05}
+{"id": "sensors.UCI-air.NMHC_GT_", "codec": "alp", "dtype": "f64", "values": 9357, "raw": 73728, "size": 2915, "exact": false, "dec_s": 1.8880000000000002e-05, "values_left_out": 141}
+{"id": "sensors.UCI-air.NMHC_GT_", "codec": "galp", "dtype": "f64", "values": 9357, "raw": 73728, "size": 3203, "exact": false, "dec_s": 1.7184e-05, "values_left_out": 141}
+{"id": "sensors.UCI-air.NMHC_GT_", "codec": "ndzip-cuda", "dtype": "f64", "values": 9357, "raw": 74856, "size": 18496, "exact": true, "enc_s": 2.5e-05, "dec_s": 1.8e-05}
+{"id": "sensors.UCI-air.NO2_GT_", "codec": "alp", "dtype": "f64", "values": 9357, "raw": 73728, "size": 10595, "exact": false, "dec_s": 2.048e-05, "values_left_out": 141}
+{"id": "sensors.UCI-air.NO2_GT_", "codec": "galp", "dtype": "f64", "values": 9357, "raw": 73728, "size": 10883, "exact": false, "dec_s": 1.8016e-05, "values_left_out": 141}
+{"id": "sensors.UCI-air.NO2_GT_", "codec": "ndzip-cuda", "dtype": "f64", "values": 9357, "raw": 74856, "size": 63888, "exact": true, "enc_s": 3.35e-05, "dec_s": 2.3e-05}
+{"id": "sensors.UCI-air.NOx_GT_", "codec": "alp", "dtype": "f64", "values": 9357, "raw": 73728, "size": 13439, "exact": false, "dec_s": 4.5184e-05, "values_left_out": 141}
+{"id": "sensors.UCI-air.NOx_GT_", "codec": "galp", "dtype": "f64", "values": 9357, "raw": 73728, "size": 13727, "exact": false, "dec_s": 2.192e-05, "values_left_out": 141}
+{"id": "sensors.UCI-air.NOx_GT_", "codec": "ndzip-cuda", "dtype": "f64", "values": 9357, "raw": 74856, "size": 64312, "exact": true, "enc_s": 3.5e-05, "dec_s": 2.3e-05}
+{"id": "sensors.UCI-air.PT08.S1_CO_", "codec": "alp", "dtype": "f64", "values": 9357, "raw": 73728, "size": 13027, "exact": false, "dec_s": 2.1728e-05, "values_left_out": 141}
+{"id": "sensors.UCI-air.PT08.S1_CO_", "codec": "galp", "dtype": "f64", "values": 9357, "raw": 73728, "size": 13315, "exact": false, "dec_s": 1.808e-05, "values_left_out": 141}
+{"id": "sensors.UCI-air.PT08.S1_CO_", "codec": "ndzip-cuda", "dtype": "f64", "values": 9357, "raw": 74856, "size": 65128, "exact": true, "enc_s": 3.4e-05, "dec_s": 2.3e-05}
+{"id": "sensors.UCI-air.PT08.S2_NMHC_", "codec": "alp", "dtype": "f64", "values": 9357, "raw": 73728, "size": 13027, "exact": false, "dec_s": 2.048e-05, "values_left_out": 141}
+{"id": "sensors.UCI-air.PT08.S2_NMHC_", "codec": "galp", "dtype": "f64", "values": 9357, "raw": 73728, "size": 13315, "exact": false, "dec_s": 1.8336000000000002e-05, "values_left_out": 141}
+{"id": "sensors.UCI-air.PT08.S2_NMHC_", "codec": "ndzip-cuda", "dtype": "f64", "values": 9357, "raw": 74856, "size": 65776, "exact": true, "enc_s": 3.3e-05, "dec_s": 2.5e-05}
+{"id": "sensors.UCI-air.PT08.S3_NOx_", "codec": "alp", "dtype": "f64", "values": 9357, "raw": 73728, "size": 13411, "exact": false, "dec_s": 2.1152e-05, "values_left_out": 141}
+{"id": "sensors.UCI-air.PT08.S3_NOx_", "codec": "galp", "dtype": "f64", "values": 9357, "raw": 73728, "size": 13699, "exact": false, "dec_s": 1.8464e-05, "values_left_out": 141}
+{"id": "sensors.UCI-air.PT08.S3_NOx_", "codec": "ndzip-cuda", "dtype": "f64", "values": 9357, "raw": 74856, "size": 65728, "exact": true, "enc_s": 3.5e-05, "dec_s": 2.6e-05}
+{"id": "sensors.UCI-air.PT08.S4_NO2_", "codec": "alp", "dtype": "f64", "values": 9357, "raw": 73728, "size": 13923, "exact": false, "dec_s": 2.0256e-05, "values_left_out": 141}
+{"id": "sensors.UCI-air.PT08.S4_NO2_", "codec": "galp", "dtype": "f64", "values": 9357, "raw": 73728, "size": 14211, "exact": false, "dec_s": 1.9808e-05, "values_left_out": 141}
+{"id": "sensors.UCI-air.PT08.S4_NO2_", "codec": "ndzip-cuda", "dtype": "f64", "values": 9357, "raw": 74856, "size": 65384, "exact": true, "enc_s": 3.6e-05, "dec_s": 2.4e-05}
+{"id": "sensors.UCI-air.PT08.S5_O3_", "codec": "alp", "dtype": "f64", "values": 9357, "raw": 73728, "size": 13923, "exact": false, "dec_s": 2.2176000000000002e-05, "values_left_out": 141}
+{"id": "sensors.UCI-air.PT08.S5_O3_", "codec": "galp", "dtype": "f64", "values": 9357, "raw": 73728, "size": 14211, "exact": false, "dec_s": 1.8048e-05, "values_left_out": 141}
+{"id": "sensors.UCI-air.PT08.S5_O3_", "codec": "ndzip-cuda", "dtype": "f64", "values": 9357, "raw": 74856, "size": 65984, "exact": true, "enc_s": 3.3e-05, "dec_s": 2.4e-05}
+{"id": "sensors.UCI-air.RH", "codec": "alp", "dtype": "f64", "values": 9357, "raw": 73728, "size": 13667, "exact": false, "dec_s": 2.2975999999999998e-05, "values_left_out": 141}
+{"id": "sensors.UCI-air.RH", "codec": "galp", "dtype": "f64", "values": 9357, "raw": 73728, "size": 13955, "exact": false, "dec_s": 1.8464e-05, "values_left_out": 141}
+{"id": "sensors.UCI-air.RH", "codec": "ndzip-cuda", "dtype": "f64", "values": 9357, "raw": 74856, "size": 65400, "exact": true, "enc_s": 3.4e-05, "dec_s": 2.2e-05}
+{"id": "sensors.UCI-air.T", "codec": "alp", "dtype": "f64", "values": 9357, "raw": 73728, "size": 13539, "exact": false, "dec_s": 2.048e-05, "values_left_out": 141}
+{"id": "sensors.UCI-air.T", "codec": "galp", "dtype": "f64", "values": 9357, "raw": 73728, "size": 13827, "exact": false, "dec_s": 1.8752000000000003e-05, "values_left_out": 141}
+{"id": "sensors.UCI-air.T", "codec": "ndzip-cuda", "dtype": "f64", "values": 9357, "raw": 74856, "size": 65120, "exact": true, "enc_s": 3.4e-05, "dec_s": 2.3e-05}
+{"id": "sensors.UCI-power.Global_active_power", "codec": "alp", "dtype": "f64", "values": 262144, "raw": 2097152, "size": 441396, "exact": true, "dec_s": 3.4816e-05, "values_left_out": 0}
+{"id": "sensors.UCI-power.Global_active_power", "codec": "galp", "dtype": "f64", "values": 262144, "raw": 2097152, "size": 449588, "exact": true, "dec_s": 2.0512e-05, "values_left_out": 0}
+{"id": "sensors.UCI-power.Global_active_power", "codec": "ndzip-cuda", "dtype": "f64", "values": 262144, "raw": 2097152, "size": 1802512, "exact": true, "enc_s": 6.7e-05, "dec_s": 4.7e-05}
+{"id": "sensors.UCI-power.Global_intensity", "codec": "alp", "dtype": "f64", "values": 262144, "raw": 2097152, "size": 271458, "exact": true, "dec_s": 3.536e-05, "values_left_out": 0}
+{"id": "sensors.UCI-power.Global_intensity", "codec": "galp", "dtype": "f64", "values": 262144, "raw": 2097152, "size": 279650, "exact": true, "dec_s": 2.224e-05, "values_left_out": 0}
+{"id": "sensors.UCI-power.Global_intensity", "codec": "ndzip-cuda", "dtype": "f64", "values": 262144, "raw": 2097152, "size": 1762080, "exact": true, "enc_s": 6.4e-05, "dec_s": 4.7e-05}
+{"id": "sensors.UCI-power.Global_reactive_power", "codec": "alp", "dtype": "f64", "values": 262144, "raw": 2097152, "size": 318882, "exact": true, "dec_s": 3.1584e-05, "values_left_out": 0}
+{"id": "sensors.UCI-power.Global_reactive_power", "codec": "galp", "dtype": "f64", "values": 262144, "raw": 2097152, "size": 327074, "exact": true, "dec_s": 2.0544e-05, "values_left_out": 0}
+{"id": "sensors.UCI-power.Global_reactive_power", "codec": "ndzip-cuda", "dtype": "f64", "values": 262144, "raw": 2097152, "size": 2089480, "exact": true, "enc_s": 6.7e-05, "dec_s": 4.6e-05}
+{"id": "sensors.UCI-power.Sub_metering_1", "codec": "alp", "dtype": "f64", "values": 262144, "raw": 2097152, "size": 136024, "exact": true, "dec_s": 4.8608e-05, "values_left_out": 0}
+{"id": "sensors.UCI-power.Sub_metering_1", "codec": "galp", "dtype": "f64", "values": 262144, "raw": 2097152, "size": 144216, "exact": true, "dec_s": 2.0864000000000002e-05, "values_left_out": 0}
+{"id": "sensors.UCI-power.Sub_metering_1", "codec": "ndzip-cuda", "dtype": "f64", "values": 262144, "raw": 2097152, "size": 360232, "exact": true, "enc_s": 4.2e-05, "dec_s": 3.2e-05}
+{"id": "sensors.UCI-power.Sub_metering_2", "codec": "alp", "dtype": "f64", "values": 262144, "raw": 2097152, "size": 125488, "exact": true, "dec_s": 3.8592e-05, "values_left_out": 0}
+{"id": "sensors.UCI-power.Sub_metering_2", "codec": "galp", "dtype": "f64", "values": 262144, "raw": 2097152, "size": 133680, "exact": true, "dec_s": 2.048e-05, "values_left_out": 0}
+{"id": "sensors.UCI-power.Sub_metering_2", "codec": "ndzip-cuda", "dtype": "f64", "values": 262144, "raw": 2097152, "size": 1457640, "exact": true, "enc_s": 5.7e-05, "dec_s": 4.25e-05}
+{"id": "sensors.UCI-power.Sub_metering_3", "codec": "alp", "dtype": "f64", "values": 262144, "raw": 2097152, "size": 176626, "exact": true, "dec_s": 3.8144e-05, "values_left_out": 0}
+{"id": "sensors.UCI-power.Sub_metering_3", "codec": "galp", "dtype": "f64", "values": 262144, "raw": 2097152, "size": 184818, "exact": true, "dec_s": 2.0384e-05, "values_left_out": 0}
+{"id": "sensors.UCI-power.Sub_metering_3", "codec": "ndzip-cuda", "dtype": "f64", "values": 262144, "raw": 2097152, "size": 1302440, "exact": true, "enc_s": 5.4e-05, "dec_s": 4.1e-05}
+{"id": "sensors.UCI-power.Voltage", "codec": "alp", "dtype": "f64", "values": 262144, "raw": 2097152, "size": 363362, "exact": true, "dec_s": 3.3119999999999995e-05, "values_left_out": 0}
+{"id": "sensors.UCI-power.Voltage", "codec": "galp", "dtype": "f64", "values": 262144, "raw": 2097152, "size": 371554, "exact": true, "dec_s": 2.0223999999999998e-05, "values_left_out": 0}
+{"id": "sensors.UCI-power.Voltage", "codec": "ndzip-cuda", "dtype": "f64", "values": 262144, "raw": 2097152, "size": 1620392, "exact": true, "enc_s": 6.2e-05, "dec_s": 4.9e-05}
+{"id": "lidar.Autzen.x", "codec": "alp", "dtype": "f64", "values": 1048576, "raw": 8388608, "size": 3123434, "exact": true, "dec_s": 0.00014460799999999998, "values_left_out": 0}
+{"id": "lidar.Autzen.x", "codec": "galp", "dtype": "f64", "values": 1048576, "raw": 8388608, "size": 3156202, "exact": true, "dec_s": 7.7824e-05, "values_left_out": 0}
+{"id": "lidar.Autzen.x", "codec": "ndzip-cuda", "dtype": "f64", "values": 1048576, "raw": 8388608, "size": 5168528, "exact": true, "enc_s": 0.000217, "dec_s": 0.000151}
+{"id": "lidar.Autzen.y", "codec": "alp", "dtype": "f64", "values": 1048576, "raw": 8388608, "size": 2391790, "exact": true, "dec_s": 7.7536e-05, "values_left_out": 0}
+{"id": "lidar.Autzen.y", "codec": "galp", "dtype": "f64", "values": 1048576, "raw": 8388608, "size": 2424558, "exact": true, "dec_s": 6.7488e-05, "values_left_out": 0}
+{"id": "lidar.Autzen.y", "codec": "ndzip-cuda", "dtype": "f64", "values": 1048576, "raw": 8388608, "size": 5470160, "exact": true, "enc_s": 0.000218, "dec_s": 0.000151}
+{"id": "lidar.Autzen.z", "codec": "alp", "dtype": "f64", "values": 1048576, "raw": 8388608, "size": 2362230, "exact": true, "dec_s": 8.8064e-05, "values_left_out": 0}
+{"id": "lidar.Autzen.z", "codec": "galp", "dtype": "f64", "values": 1048576, "raw": 8388608, "size": 2394998, "exact": true, "dec_s": 6.902400000000001e-05, "values_left_out": 0}
+{"id": "lidar.Autzen.z", "codec": "ndzip-cuda", "dtype": "f64", "values": 1048576, "raw": 8388608, "size": 6642096, "exact": true, "enc_s": 0.0002415, "dec_s": 0.000149}
+{"id": "weather.ECMWF-open.10u_sfc", "codec": "alp", "dtype": "f32", "values": 1038240, "raw": 4149248, "size": 5158517, "exact": false, "dec_s": 9.728e-05, "values_left_out": 928}
+{"id": "weather.ECMWF-open.10u_sfc", "codec": "galp", "dtype": "f32", "values": 1038240, "raw": 4149248, "size": 5223352, "exact": false, "dec_s": 4.7136e-05, "values_left_out": 928}
+{"id": "weather.ECMWF-open.10u_sfc", "codec": "ndzip-cuda", "dtype": "f32", "values": 1038240, "raw": 4152960, "size": 3440600, "exact": true, "enc_s": 0.000138, "dec_s": 8.5e-05}
+{"id": "weather.ECMWF-open.2t_sfc", "codec": "alp", "dtype": "f32", "values": 1038240, "raw": 4149248, "size": 3411310, "exact": false, "dec_s": 6.3488e-05, "values_left_out": 928}
+{"id": "weather.ECMWF-open.2t_sfc", "codec": "galp", "dtype": "f32", "values": 1038240, "raw": 4149248, "size": 3476142, "exact": false, "dec_s": 3.6288e-05, "values_left_out": 928}
+{"id": "weather.ECMWF-open.2t_sfc", "codec": "ndzip-cuda", "dtype": "f32", "values": 1038240, "raw": 4152960, "size": 2493480, "exact": true, "enc_s": 0.00013, "dec_s": 8.3e-05}
+{"id": "weather.ECMWF-open.msl_sfc", "codec": "alp", "dtype": "f32", "values": 1038240, "raw": 4149248, "size": 1959603, "exact": false, "dec_s": 3.0720000000000004e-05, "values_left_out": 928}
+{"id": "weather.ECMWF-open.msl_sfc", "codec": "galp", "dtype": "f32", "values": 1038240, "raw": 4149248, "size": 2024435, "exact": false, "dec_s": 2.8672e-05, "values_left_out": 928}
+{"id": "weather.ECMWF-open.msl_sfc", "codec": "ndzip-cuda", "dtype": "f32", "values": 1038240, "raw": 4152960, "size": 2075984, "exact": true, "enc_s": 0.000123, "dec_s": 8e-05}
+{"id": "weather.ECMWF-open.q_700", "codec": "alp", "dtype": "f32", "values": 1038240, "raw": 4149248, "size": 6856244, "exact": false, "dec_s": 0.00013312, "values_left_out": 928}
+{"id": "weather.ECMWF-open.q_700", "codec": "galp", "dtype": "f32", "values": 1038240, "raw": 4149248, "size": 6921077, "exact": false, "dec_s": 0.000128448, "values_left_out": 928}
+{"id": "weather.ECMWF-open.q_700", "codec": "ndzip-cuda", "dtype": "f32", "values": 1038240, "raw": 4152960, "size": 3158884, "exact": true, "enc_s": 0.0001655, "dec_s": 0.0001005}
+{"id": "weather.ECMWF-open.r_850", "codec": "alp", "dtype": "f32", "values": 1038240, "raw": 4149248, "size": 3680265, "exact": false, "dec_s": 6.3488e-05, "values_left_out": 928}
+{"id": "weather.ECMWF-open.r_850", "codec": "galp", "dtype": "f32", "values": 1038240, "raw": 4149248, "size": 3745096, "exact": false, "dec_s": 3.6672000000000004e-05, "values_left_out": 928}
+{"id": "weather.ECMWF-open.r_850", "codec": "ndzip-cuda", "dtype": "f32", "values": 1038240, "raw": 4152960, "size": 3081068, "exact": true, "enc_s": 0.000134, "dec_s": 8.3e-05}
+{"id": "weather.ECMWF-open.skt_sfc", "codec": "alp", "dtype": "f32", "values": 1038240, "raw": 4149248, "size": 1987225, "exact": false, "dec_s": 3.84e-05, "values_left_out": 928}
+{"id": "weather.ECMWF-open.skt_sfc", "codec": "galp", "dtype": "f32", "values": 1038240, "raw": 4149248, "size": 2052057, "exact": false, "dec_s": 2.8672e-05, "values_left_out": 928}
+{"id": "weather.ECMWF-open.skt_sfc", "codec": "ndzip-cuda", "dtype": "f32", "values": 1038240, "raw": 4152960, "size": 2494572, "exact": true, "enc_s": 0.000129, "dec_s": 8.1e-05}
+{"id": "weather.ECMWF-open.t_850", "codec": "alp", "dtype": "f32", "values": 1038240, "raw": 4149248, "size": 3211980, "exact": false, "dec_s": 6.758400000000001e-05, "values_left_out": 928}
+{"id": "weather.ECMWF-open.t_850", "codec": "galp", "dtype": "f32", "values": 1038240, "raw": 4149248, "size": 3276810, "exact": false, "dec_s": 3.6864e-05, "values_left_out": 928}
+{"id": "weather.ECMWF-open.t_850", "codec": "ndzip-cuda", "dtype": "f32", "values": 1038240, "raw": 4152960, "size": 2372512, "exact": true, "enc_s": 0.000137, "dec_s": 8.4e-05}
+{"id": "weather.ECMWF-open.tp_sfc", "codec": "alp", "dtype": "f32", "values": 1038240, "raw": 4149248, "size": 4215413, "exact": false, "dec_s": 0.00013167999999999999, "values_left_out": 928}
+{"id": "weather.ECMWF-open.tp_sfc", "codec": "galp", "dtype": "f32", "values": 1038240, "raw": 4149248, "size": 4280245, "exact": false, "dec_s": 7.167999999999999e-05, "values_left_out": 928}
+{"id": "weather.ECMWF-open.tp_sfc", "codec": "ndzip-cuda", "dtype": "f32", "values": 1038240, "raw": 4152960, "size": 3174372, "exact": true, "enc_s": 0.000125, "dec_s": 7e-05}
+{"id": "weather.ECMWF-open.u_250", "codec": "alp", "dtype": "f32", "values": 1038240, "raw": 4149248, "size": 5152374, "exact": false, "dec_s": 0.00011609600000000001, "values_left_out": 928}
+{"id": "weather.ECMWF-open.u_250", "codec": "galp", "dtype": "f32", "values": 1038240, "raw": 4149248, "size": 5217205, "exact": false, "dec_s": 4.6080000000000006e-05, "values_left_out": 928}
+{"id": "weather.ECMWF-open.u_250", "codec": "ndzip-cuda", "dtype": "f32", "values": 1038240, "raw": 4152960, "size": 3082812, "exact": true, "enc_s": 0.000134, "dec_s": 8.3e-05}
+{"id": "weather.ECMWF-open.z_500", "codec": "alp", "dtype": "f32", "values": 1038240, "raw": 4149248, "size": 5493539, "exact": false, "dec_s": 0.000100064, "values_left_out": 928}
+{"id": "weather.ECMWF-open.z_500", "codec": "galp", "dtype": "f32", "values": 1038240, "raw": 4149248, "size": 5558373, "exact": false, "dec_s": 5.7024e-05, "values_left_out": 928}
+{"id": "weather.ECMWF-open.z_500", "codec": "ndzip-cuda", "dtype": "f32", "values": 1038240, "raw": 4152960, "size": 1892292, "exact": true, "enc_s": 0.000122, "dec_s": 8e-05}
+{"id": "weather.GFS.GUST_surface", "codec": "alp", "dtype": "f32", "values": 1038240, "raw": 4149248, "size": 5202082, "exact": false, "dec_s": 9.635199999999999e-05, "values_left_out": 928}
+{"id": "weather.GFS.GUST_surface", "codec": "galp", "dtype": "f32", "values": 1038240, "raw": 4149248, "size": 5266913, "exact": false, "dec_s": 4.768e-05, "values_left_out": 928}
+{"id": "weather.GFS.GUST_surface", "codec": "ndzip-cuda", "dtype": "f32", "values": 1038240, "raw": 4152960, "size": 3206044, "exact": true, "enc_s": 0.000138, "dec_s": 8.5e-05}
+{"id": "weather.GFS.HGT_500_mb", "codec": "alp", "dtype": "f32", "values": 1038240, "raw": 4149248, "size": 2595822, "exact": false, "dec_s": 5.3247999999999996e-05, "values_left_out": 928}
+{"id": "weather.GFS.HGT_500_mb", "codec": "galp", "dtype": "f32", "values": 1038240, "raw": 4149248, "size": 2660654, "exact": false, "dec_s": 3.4816e-05, "values_left_out": 928}
+{"id": "weather.GFS.HGT_500_mb", "codec": "ndzip-cuda", "dtype": "f32", "values": 1038240, "raw": 4152960, "size": 1949756, "exact": true, "enc_s": 0.000123, "dec_s": 7.85e-05}
+{"id": "weather.GFS.PRATE_surface", "codec": "alp", "dtype": "f32", "values": 1038240, "raw": 4149248, "size": 1836159, "exact": false, "dec_s": 4.3136e-05, "values_left_out": 928}
+{"id": "weather.GFS.PRATE_surface", "codec": "galp", "dtype": "f32", "values": 1038240, "raw": 4149248, "size": 1900991, "exact": false, "dec_s": 2.848e-05, "values_left_out": 928}
+{"id": "weather.GFS.PRATE_surface", "codec": "ndzip-cuda", "dtype": "f32", "values": 1038240, "raw": 4152960, "size": 3213740, "exact": true, "enc_s": 0.000123, "dec_s": 6.6e-05}
+{"id": "weather.GFS.PRMSL_mean_sea_level", "codec": "alp", "dtype": "f32", "values": 1038240, "raw": 4149248, "size": 4250395, "exact": false, "dec_s": 7.5776e-05, "values_left_out": 928}
+{"id": "weather.GFS.PRMSL_mean_sea_level", "codec": "galp", "dtype": "f32", "values": 1038240, "raw": 4149248, "size": 4315229, "exact": false, "dec_s": 4.5056e-05, "values_left_out": 928}
+{"id": "weather.GFS.PRMSL_mean_sea_level", "codec": "ndzip-cuda", "dtype": "f32", "values": 1038240, "raw": 4152960, "size": 2020904, "exact": true, "enc_s": 0.000134, "dec_s": 8.6e-05}
+{"id": "weather.GFS.RH_2_m_above_ground", "codec": "alp", "dtype": "f32", "values": 1038240, "raw": 4149248, "size": 1222067, "exact": false, "dec_s": 2.832e-05, "values_left_out": 928}
+{"id": "weather.GFS.RH_2_m_above_ground", "codec": "galp", "dtype": "f32", "values": 1038240, "raw": 4149248, "size": 1286899, "exact": false, "dec_s": 2.6623999999999998e-05, "values_left_out": 928}
+{"id": "weather.GFS.RH_2_m_above_ground", "codec": "ndzip-cuda", "dtype": "f32", "values": 1038240, "raw": 4152960, "size": 2912836, "exact": true, "enc_s": 0.000133, "dec_s": 8.1e-05}
+{"id": "weather.GFS.RH_500_mb", "codec": "alp", "dtype": "f32", "values": 1038240, "raw": 4149248, "size": 1286461, "exact": false, "dec_s": 3.5456e-05, "values_left_out": 928}
+{"id": "weather.GFS.RH_500_mb", "codec": "galp", "dtype": "f32", "values": 1038240, "raw": 4149248, "size": 1351293, "exact": false, "dec_s": 2.6623999999999998e-05, "values_left_out": 928}
+{"id": "weather.GFS.RH_500_mb", "codec": "ndzip-cuda", "dtype": "f32", "values": 1038240, "raw": 4152960, "size": 3071968, "exact": true, "enc_s": 0.00013, "dec_s": 7.9e-05}
+{"id": "weather.GFS.SOILW_0-0.1_m_below_ground", "codec": "alp", "dtype": "f32", "values": 1038240, "raw": 4149248, "size": 1823129, "exact": false, "dec_s": 0.0001032, "values_left_out": 928}
+{"id": "weather.GFS.SOILW_0-0.1_m_below_ground", "codec": "galp", "dtype": "f32", "values": 1038240, "raw": 4149248, "size": 1887961, "exact": false, "dec_s": 3.2767999999999995e-05, "values_left_out": 928}
+{"id": "weather.GFS.SOILW_0-0.1_m_below_ground", "codec": "ndzip-cuda", "dtype": "f32", "values": 1038240, "raw": 4152960, "size": 1409664, "exact": true, "enc_s": 8e-05, "dec_s": 5.15e-05}
+{"id": "weather.GFS.TMP_2_m_above_ground", "codec": "alp", "dtype": "f32", "values": 1038240, "raw": 4149248, "size": 4321197, "exact": false, "dec_s": 8.8064e-05, "values_left_out": 928}
+{"id": "weather.GFS.TMP_2_m_above_ground", "codec": "galp", "dtype": "f32", "values": 1038240, "raw": 4149248, "size": 4386032, "exact": false, "dec_s": 4.112e-05, "values_left_out": 928}
+{"id": "weather.GFS.TMP_2_m_above_ground", "codec": "ndzip-cuda", "dtype": "f32", "values": 1038240, "raw": 4152960, "size": 2281396, "exact": true, "enc_s": 0.000129, "dec_s": 8.2e-05}
+{"id": "weather.GFS.TMP_500_mb", "codec": "alp", "dtype": "f32", "values": 1038240, "raw": 4149248, "size": 3864630, "exact": false, "dec_s": 6.7552e-05, "values_left_out": 928}
+{"id": "weather.GFS.TMP_500_mb", "codec": "galp", "dtype": "f32", "values": 1038240, "raw": 4149248, "size": 3929461, "exact": false, "dec_s": 3.7471999999999996e-05, "values_left_out": 928}
+{"id": "weather.GFS.TMP_500_mb", "codec": "ndzip-cuda", "dtype": "f32", "values": 1038240, "raw": 4152960, "size": 2228340, "exact": true, "enc_s": 0.000125, "dec_s": 8.2e-05}
+{"id": "weather.GFS.TMP_surface", "codec": "alp", "dtype": "f32", "values": 1038240, "raw": 4149248, "size": 4429205, "exact": false, "dec_s": 9.3952e-05, "values_left_out": 928}
+{"id": "weather.GFS.TMP_surface", "codec": "galp", "dtype": "f32", "values": 1038240, "raw": 4149248, "size": 4494035, "exact": false, "dec_s": 3.984e-05, "values_left_out": 928}
+{"id": "weather.GFS.TMP_surface", "codec": "ndzip-cuda", "dtype": "f32", "values": 1038240, "raw": 4152960, "size": 2324604, "exact": true, "enc_s": 0.000127, "dec_s": 8.3e-05}
+{"id": "weather.GFS.UGRD_850_mb", "codec": "alp", "dtype": "f32", "values": 1038240, "note": "refused"}
+{"id": "weather.GFS.UGRD_850_mb", "codec": "galp", "dtype": "f32", "values": 1038240, "note": "refused"}
+{"id": "weather.GFS.UGRD_850_mb", "codec": "ndzip-cuda", "dtype": "f32", "values": 1038240, "raw": 4152960, "size": 3272468, "exact": true, "enc_s": 0.000135, "dec_s": 8.4e-05}
+{"id": "weather.GFS.VIS_surface", "codec": "alp", "dtype": "f32", "values": 1038240, "raw": 4149248, "size": 4532186, "exact": false, "dec_s": 0.00011286400000000001, "values_left_out": 928}
+{"id": "weather.GFS.VIS_surface", "codec": "galp", "dtype": "f32", "values": 1038240, "raw": 4149248, "size": 4597016, "exact": false, "dec_s": 4.4384e-05, "values_left_out": 928}
+{"id": "weather.GFS.VIS_surface", "codec": "ndzip-cuda", "dtype": "f32", "values": 1038240, "raw": 4152960, "size": 2335172, "exact": true, "enc_s": 0.00012, "dec_s": 6.6e-05}

@@ -1,0 +1,89 @@
+{"table": "building-energy", "cols": ["X2", "X3", "X4"], "rows": 768, "share": 1.0, "wide": 0.0}
+{"table": "building-energy", "cols": ["X1", "X2"], "rows": 768, "share": 1.0, "wide": 0.871188922532398}
+{"table": "building-energy", "cols": ["X4", "X5"], "rows": 768, "share": 0.5833333333333334, "wide": 33.40909090909022}
+{"table": "finngen-t2d-gwas", "cols": ["pval", "mlogp"], "rows": 300000, "share": 1.0, "wide": 0.563563577437401}
+{"table": "finngen-t2d-gwas", "cols": ["pval", "beta", "sebeta"], "rows": 300000, "share": 0.9805733333333333, "wide": 0.7202297666530281}
+{"table": "grid-stability", "cols": ["p1", "p2", "p3", "p4"], "rows": 10000, "share": 1.0, "wide": 0.0003909786813729525}
+{"table": "household-power", "cols": ["Global_active_power", "Global_reactive_power", "Voltage", "Global_intensity"], "rows": 296225, "share": 0.39657017469828676, "wide": 3.025343079713483}
+{"table": "jpl-fireballs", "cols": ["vel", "vx", "vy", "vz"], "rows": 363, "share": 0.9752066115702479, "wide": 0.3757902621722868}
+{"table": "jpl-fireballs", "cols": ["impact-e", "energy"], "rows": 1074, "share": 0.0, "wide": 1422.3402400635746}
+{"table": "mlb-hitting", "cols": ["avg", "hits", "atBats"], "rows": 8446, "share": 1.0, "wide": 0.16957773381657856}
+{"table": "mlb-hitting", "cols": ["obp", "hits", "baseOnBalls", "hitByPitch", "atBats", "sacFlies"], "rows": 8470, "share": 1.0, "wide": 0.08976350378672986}
+{"table": "mlb-hitting", "cols": ["slg", "totalBases", "atBats"], "rows": 8446, "share": 1.0, "wide": 0.15068877037588752}
+{"table": "mlb-hitting", "cols": ["ops", "obp", "slg"], "rows": 10585, "share": 1.0, "wide": 3.700743415417322e-14}
+{"table": "mlb-hitting", "cols": ["totalBases", "hits", "doubles", "triples", "homeRuns"], "rows": 10585, "share": 1.0, "wide": 0.0}
+{"table": "mlb-hitting", "cols": ["babip", "hits", "homeRuns", "atBats", "strikeOuts", "sacFlies"], "rows": 7971, "share": 1.0, "wide": 0.07194217288333846}
+{"table": "mlb-hitting", "cols": ["atBatsPerHomeRun", "atBats", "homeRuns"], "rows": 5209, "share": 1.0, "wide": 0.005679517795375322}
+{"table": "mlb-hitting", "cols": ["stolenBasePercentage", "stolenBases", "caughtStealing"], "rows": 4389, "share": 1.0, "wide": 0.009446268723854716}
+{"table": "mlb-hitting", "cols": ["caughtStealingPercentage", "caughtStealing", "stolenBases"], "rows": 4389, "share": 1.0, "wide": 0.009446268723854716}
+{"table": "mlb-hitting", "cols": ["groundOutsToAirouts", "groundOuts", "airOuts"], "rows": 7170, "share": 1.0, "wide": 0.2571769495332309}
+{"table": "mlb-hitting", "cols": ["plateAppearances", "atBats", "baseOnBalls", "hitByPitch", "sacFlies", "sacBunts", "catchersInterference"], "rows": 10585, "share": 1.0, "wide": 0.0}
+{"table": "mlb-pitching", "cols": ["era", "earnedRuns", "outs"], "rows": 8083, "share": 1.0, "wide": 0.05823525273566484}
+{"table": "mlb-pitching", "cols": ["strikeoutsPer9Inn", "strikeOuts", "outs"], "rows": 8083, "share": 1.0, "wide": 0.05164559626850438}
+{"table": "mlb-pitching", "cols": ["walksPer9Inn", "baseOnBalls", "outs"], "rows": 8083, "share": 1.0, "wide": 0.06111709031270842}
+{"table": "mlb-pitching", "cols": ["hitsPer9Inn", "hits", "outs"], "rows": 8083, "share": 1.0, "wide": 0.05069952684540704}
+{"table": "mlb-pitching", "cols": ["runsScoredPer9", "runs", "outs"], "rows": 8083, "share": 1.0, "wide": 0.05644475144896098}
+{"table": "mlb-pitching", "cols": ["homeRunsPer9", "homeRuns", "outs"], "rows": 8083, "share": 1.0, "wide": 0.06359800687835047}
+{"table": "mlb-pitching", "cols": ["whip", "baseOnBalls", "hits", "outs"], "rows": 8083, "share": 1.0, "wide": 0.19188949636247815}
+{"table": "mlb-pitching", "cols": ["pitchesPerInning", "numberOfPitches", "outs"], "rows": 8083, "share": 1.0, "wide": 0.08628282313207339}
+{"table": "mlb-pitching", "cols": ["inningsPitched", "outs"], "rows": 8095, "share": 1.0, "wide": 5.68989300120328e-14}
+{"table": "mlb-pitching", "cols": ["strikeoutWalkRatio", "strikeOuts", "baseOnBalls"], "rows": 7648, "share": 1.0, "wide": 0.06124638882622012}
+{"table": "mlb-pitching", "cols": ["winPercentage", "wins", "losses"], "rows": 6259, "share": 1.0, "wide": 0.0076536287990037555}
+{"table": "mlb-pitching", "cols": ["strikePercentage", "strikes", "numberOfPitches"], "rows": 8095, "share": 1.0, "wide": 0.7012551665652434}
+{"table": "mlb-pitching", "cols": ["avg", "hits", "atBats"], "rows": 8092, "share": 1.0, "wide": 0.15068150939381875}
+{"table": "mlb-pitching", "cols": ["slg", "totalBases", "atBats"], "rows": 8092, "share": 1.0, "wide": 0.13860027176523465}
+{"table": "mlb-pitching", "cols": ["ops", "obp", "slg"], "rows": 8095, "share": 1.0, "wide": 3.700743415417322e-14}
+{"table": "mlb-pitching", "cols": ["totalBases", "hits", "doubles", "triples", "homeRuns"], "rows": 8095, "share": 1.0, "wide": 0.0}
+{"table": "mlb-pitching", "cols": ["stolenBasePercentage", "stolenBases", "caughtStealing"], "rows": 5972, "share": 1.0, "wide": 0.005667761234313304}
+{"table": "mlb-pitching", "cols": ["caughtStealingPercentage", "caughtStealing", "stolenBases"], "rows": 5972, "share": 1.0, "wide": 0.0056677612343132905}
+{"table": "mlb-pitching", "cols": ["groundOutsToAirouts", "groundOuts", "airOuts"], "rows": 7961, "share": 1.0, "wide": 0.22884760961975614}
+{"table": "nhanes-albumin-creatinine", "cols": ["URXUMS", "URXUMA"], "rows": 7632, "share": 1.0, "wide": 0.0}
+{"table": "nhanes-albumin-creatinine", "cols": ["URXCRS", "URXUCR"], "rows": 7632, "share": 1.0, "wide": 4.110710516487811e-14}
+{"table": "nhanes-albumin-creatinine", "cols": ["URDACT", "URXUMA", "URXUCR"], "rows": 7632, "share": 1.0, "wide": 0.07206914402679371}
+{"table": "nhanes-si-units", "cols": ["LBDTCSI", "LBXTC"], "rows": 6738, "share": 1.0, "wide": 0.2509760178471961}
+{"table": "nhanes-si-units", "cols": ["LBDHDDSI", "LBDHDD"], "rows": 6738, "share": 1.0, "wide": 0.2453987730061327}
+{"table": "nhanes-si-units", "cols": ["LBDGLUSI", "LBXGLU"], "rows": 2891, "share": 1.0, "wide": 0.13768890245766138}
+{"table": "nhanes-si-units", "cols": ["LBDINSI", "LBXIN"], "rows": 2825, "share": 1.0, "wide": 4.060244204342177e-13}
+{"table": "nhanes-si-units", "cols": ["LBXVIDMS", "LBXVD2MS", "LBXVD3MS"], "rows": 7409, "share": 0.9995950870562829, "wide": 0.4761904761905664}
+{"table": "nist-fluids", "cols": ["Volume (l/mol)", "Density (mol/l)"], "rows": 4273, "share": 0.8050549964895858, "wide": 1.765881800936391}
+{"table": "nist-fluids", "cols": ["Enthalpy (kJ/mol)", "Internal Energy (kJ/mol)", "Pressure (MPa)", "Volume (l/mol)"], "rows": 4273, "share": 1.0, "wide": 4.898871115748988e-09}
+{"table": "owid-energy", "cols": ["fossil_fuel_consumption", "coal_consumption", "oil_consumption", "gas_consumption"], "rows": 6405, "share": 0.9937548790007806, "wide": 0.5000000000071054}
+{"table": "owid-energy", "cols": ["renewables_consumption", "hydro_consumption", "solar_consumption", "wind_consumption", "biofuel_consumption", "other_renewable_consumption"], "rows": 6405, "share": 1.0, "wide": 0.3333333333333475}
+{"table": "owid-energy", "cols": ["low_carbon_consumption", "renewables_consumption", "nuclear_consumption"], "rows": 6405, "share": 1.0, "wide": 0.6666666665011891}
+{"table": "owid-energy", "cols": ["fossil_electricity", "coal_electricity", "gas_electricity", "oil_electricity"], "rows": 6965, "share": 1.0, "wide": 3.552713678803732e-12}
+{"table": "owid-energy", "cols": ["renewables_electricity", "hydro_electricity", "solar_electricity", "wind_electricity", "other_renewable_electricity"], "rows": 9397, "share": 1.0, "wide": 2.1895528868307464e-12}
+{"table": "owid-energy", "cols": ["low_carbon_electricity", "renewables_electricity", "nuclear_electricity"], "rows": 9529, "share": 1.0, "wide": 9.473903143624714e-12}
+{"table": "owid-energy", "cols": ["electricity_generation", "fossil_electricity", "low_carbon_electricity"], "rows": 7208, "share": 0.9163429522752498, "wide": 1.2992781454628243e-10}
+{"table": "owid-energy", "cols": ["electricity_demand", "electricity_generation", "net_elec_imports"], "rows": 6056, "share": 1.0, "wide": 9.47390314347213e-13}
+{"table": "owid-energy", "cols": ["fossil_share_energy", "fossil_fuel_consumption", "primary_energy_consumption"], "rows": 6379, "share": 0.07618749020222605, "wide": 1524.1507726911088}
+{"table": "owid-energy", "cols": ["coal_share_energy", "coal_consumption", "primary_energy_consumption"], "rows": 6379, "share": 0.17557610910801066, "wide": 345.15181809389594}
+{"table": "owid-energy", "cols": ["renewables_share_energy", "renewables_consumption", "primary_energy_consumption"], "rows": 6379, "share": 0.1711867063803104, "wide": 636.5942619253052}
+{"table": "owid-energy", "cols": ["low_carbon_share_energy", "low_carbon_consumption", "primary_energy_consumption"], "rows": 6379, "share": 0.16209437215864556, "wide": 703.8799064870315}
+{"table": "owid-energy", "cols": ["fossil_share_elec", "fossil_electricity", "electricity_generation"], "rows": 7182, "share": 1.0, "wide": 0.23026280994899798}
+{"table": "owid-energy", "cols": ["coal_share_elec", "coal_electricity", "electricity_generation"], "rows": 7142, "share": 1.0, "wide": 0.2585211117322717}
+{"table": "owid-energy", "cols": ["gas_share_elec", "gas_electricity", "electricity_generation"], "rows": 6999, "share": 1.0, "wide": 0.26051157267893793}
+{"table": "owid-energy", "cols": ["renewables_share_elec", "renewables_electricity", "electricity_generation"], "rows": 7872, "share": 1.0, "wide": 0.43546969850456885}
+{"table": "owid-energy", "cols": ["low_carbon_share_elec", "low_carbon_electricity", "electricity_generation"], "rows": 7872, "share": 1.0, "wide": 0.376525205446455}
+{"table": "owid-energy", "cols": ["nuclear_share_elec", "nuclear_electricity", "electricity_generation"], "rows": 7718, "share": 1.0, "wide": 0.4102340903499212}
+{"table": "owid-energy", "cols": ["hydro_share_elec", "hydro_electricity", "electricity_generation"], "rows": 7777, "share": 1.0, "wide": 0.4385497105528629}
+{"table": "owid-energy", "cols": ["net_elec_imports_share_demand", "net_elec_imports", "electricity_demand"], "rows": 6032, "share": 1.0, "wide": 0.09328088146740532}
+{"table": "owid-energy", "cols": ["energy_per_capita", "primary_energy_consumption", "population"], "rows": 11086, "share": 0.9843947320945337, "wide": 0.8718566203476491}
+{"table": "owid-energy", "cols": ["fossil_energy_per_capita", "fossil_fuel_consumption", "population"], "rows": 5145, "share": 0.9587949465500486, "wide": 0.89149872230092}
+{"table": "owid-energy", "cols": ["coal_cons_per_capita", "coal_consumption", "population"], "rows": 5145, "share": 0.9972789115646259, "wide": 0.854645197801875}
+{"table": "owid-energy", "cols": ["per_capita_electricity", "electricity_generation", "population"], "rows": 7071, "share": 1.0, "wide": 0.02433493147524351}
+{"table": "owid-energy", "cols": ["fossil_elec_per_capita", "fossil_electricity", "population"], "rows": 6526, "share": 1.0, "wide": 0.012942378495085607}
+{"table": "owid-energy", "cols": ["renewables_elec_per_capita", "renewables_electricity", "population"], "rows": 8596, "share": 1.0, "wide": 0.35025253216313645}
+{"table": "owid-energy", "cols": ["electricity_demand_per_capita", "electricity_demand", "population"], "rows": 6056, "share": 1.0, "wide": 0.005631524525920593}
+{"table": "owid-energy", "cols": ["energy_per_gdp", "primary_energy_consumption", "gdp"], "rows": 7882, "share": 1.0, "wide": 0.8706869621281749}
+{"table": "owid-energy", "cols": ["carbon_intensity_elec", "greenhouse_gas_emissions", "electricity_generation"], "rows": 6002, "share": 1.0, "wide": 0.09156213879046445}
+{"table": "skempi-binding", "cols": ["Affinity_mut_parsed", "koff_mut_parsed", "kon_mut_parsed"], "rows": 1844, "share": 0.4750542299349241, "wide": 25.115355479751234}
+{"table": "skempi-binding", "cols": ["dH_mut (kcal mol^(-1))", "Temperature", "dS_mut (cal mol^(-1) K^(-1))", "Affinity_mut_parsed"], "rows": 442, "share": 0.830316742081448, "wide": 1.4586282563057396}
+{"table": "skempi-binding", "cols": ["Affinity_wt_parsed", "koff_wt_parsed", "kon_wt_parsed"], "rows": 1828, "share": 0.47319474835886216, "wide": 22.610024577593908}
+{"table": "skempi-binding", "cols": ["dH_wt (kcal mol^(-1))", "Temperature", "dS_wt (cal mol^(-1) K^(-1))", "Affinity_wt_parsed"], "rows": 443, "share": 0.7607223476297968, "wide": 1.6309264732943727}
+{"table": "surfrad-radiation", "cols": ["netsolar", "dw_solar", "uw_solar"], "rows": 43096, "share": 0.022299053276406165, "wide": 116.00000000006168}
+{"table": "surfrad-radiation", "cols": ["netir", "dw_ir", "uw_ir"], "rows": 43115, "share": 0.9752058448335846, "wide": 0.6666666666666666}
+{"table": "surfrad-radiation", "cols": ["totalnet", "netsolar", "netir"], "rows": 43111, "share": 1.0, "wide": 0.6666666666665404}
+{"table": "surfrad-radiation", "cols": ["dt", "hour", "min"], "rows": 43200, "share": 1.0, "wide": 0.0006550933508041641}
+{"table": "surfrad-radiation", "cols": ["dw_solar", "direct_n", "zen", "diffuse"], "rows": 42508, "share": 0.005316646278347605, "wide": 103.90499396392438}
+{"table": "torres-binaries", "cols": ["logg", "Mass", "Rad"], "rows": 190, "share": 0.9842105263157894, "wide": 0.6805973170920288}
+{"table": "torres-binaries", "cols": ["logL", "Rad", "Teff"], "rows": 190, "share": 0.9105263157894737, "wide": 0.9809283472678935}

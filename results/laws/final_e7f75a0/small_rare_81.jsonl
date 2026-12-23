@@ -1,0 +1,27 @@
+{"kind": "rare", "seed": 81, "n": 100, "p": 0.1, "laws": [["total = a + b", 0.89, 100, true]]}
+{"kind": "rare", "seed": 82, "n": 300, "p": 0.1, "laws": [["total = a + b", 0.95, 300, true]]}
+{"kind": "rare", "seed": 83, "n": 2000, "p": 0.1, "laws": [["total = a + b", 0.9655, 2000, true]]}
+{"kind": "rare", "seed": 84, "n": 100, "p": 0.3, "laws": [["total = a + b", 0.89, 100, true]]}
+{"kind": "rare", "seed": 85, "n": 300, "p": 0.3, "laws": [["total = a + b + c", 1.0, 300, true]]}
+{"kind": "rare", "seed": 86, "n": 2000, "p": 0.3, "laws": [["total = a + b", 0.855, 2000, true]]}
+{"kind": "rare", "seed": 87, "n": 100, "p": 0.5, "laws": []}
+{"kind": "rare", "seed": 88, "n": 300, "p": 0.5, "laws": [["total = a + b + c", 1.0, 300, true]]}
+{"kind": "rare", "seed": 89, "n": 2000, "p": 0.5, "laws": [["total = a + b + c", 1.0, 2000, true]]}
+{"kind": "rare", "seed": 90, "n": 100, "p": 0.1, "laws": [["total = a + b", 0.96, 100, true]]}
+{"kind": "rare", "seed": 91, "n": 300, "p": 0.1, "laws": [["total = a + b", 0.9567, 300, true]]}
+{"kind": "rare", "seed": 92, "n": 2000, "p": 0.1, "laws": [["total = a + b", 0.9585, 2000, true]]}
+{"kind": "rare", "seed": 93, "n": 100, "p": 0.3, "laws": [["total = a + b + c", 1.0, 100, true]]}
+{"kind": "rare", "seed": 94, "n": 300, "p": 0.3, "laws": [["total = a + b", 0.8867, 300, true]]}
+{"kind": "rare", "seed": 95, "n": 2000, "p": 0.3, "laws": [["total = a + b + c", 1.0, 2000, true]]}
+{"kind": "rare", "seed": 96, "n": 100, "p": 0.5, "laws": [["total = a + b + c", 1.0, 100, true]]}
+{"kind": "rare", "seed": 97, "n": 300, "p": 0.5, "laws": [["total = a + b + c", 1.0, 300, true]]}
+{"kind": "rare", "seed": 98, "n": 2000, "p": 0.5, "laws": [["total = a + b + c", 1.0, 2000, true]]}
+{"kind": "rare", "seed": 99, "n": 100, "p": 0.1, "laws": [["total = a + b", 0.93, 100, true]]}
+{"kind": "rare", "seed": 100, "n": 300, "p": 0.1, "laws": [["total = a + b", 0.96, 300, true]]}
+{"kind": "rare", "seed": 101, "n": 2000, "p": 0.1, "laws": [["total = a + b", 0.947, 2000, true]]}
+{"kind": "rare", "seed": 102, "n": 100, "p": 0.3, "laws": [["total = a + b + c", 1.0, 100, true]]}
+{"kind": "rare", "seed": 103, "n": 300, "p": 0.3, "laws": [["total = a + b + c", 1.0, 300, true]]}
+{"kind": "rare", "seed": 104, "n": 2000, "p": 0.3, "laws": [["total = a + b + c", 1.0, 2000, true]]}
+{"kind": "rare", "seed": 105, "n": 100, "p": 0.5, "laws": []}
+{"kind": "rare", "seed": 106, "n": 300, "p": 0.5, "laws": [["total = a + b + c", 1.0, 300, true]]}
+{"kind": "rare", "seed": 107, "n": 2000, "p": 0.5, "laws": [["total = a + b + c", 1.0, 2000, true]]}

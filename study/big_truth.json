@@ -1,0 +1,13 @@
+{"jpl-asteroids": [["q","a","e"],["ad","a","e"],["per","a"],["n","per"],["per_y","per"],["moid","moid_ld"],["ma","n","tp"],["t_jup","a","e","i"]],
+"satellites": [["PERIOD","APOGEE","PERIGEE"]],
+"omni-solar-wind": [["pressure","Np","V"],["E_field","V","Bz_gsm"],["B_vec","Bx","By_gse","Bz_gse"],["B_vec","Bx","By_gsm","Bz_gsm"],["B_lat","Bz_gse","B_vec"],["B_lon","By_gse","Bx"],["By_gse","Bz_gse","By_gsm","Bz_gsm"],["s_Bv","s_Bx","s_By","s_Bz"],["mach_A","V","Np","B_mag"],["beta","Tp","Np","B_mag"]],
+"gaia-dr3-stars": [["parallax_over_error","parallax","parallax_error"],["pm","pmra","pmdec"],["phot_g_mean_flux_over_error","phot_g_mean_flux","phot_g_mean_flux_error"],["phot_bp_mean_flux_over_error","phot_bp_mean_flux","phot_bp_mean_flux_error"],["phot_rp_mean_flux_over_error","phot_rp_mean_flux","phot_rp_mean_flux_error"],["phot_g_mean_mag","phot_g_mean_flux"],["phot_bp_mean_mag","phot_bp_mean_flux"],["phot_rp_mean_mag","phot_rp_mean_flux"],["bp_rp","phot_bp_mean_mag","phot_rp_mean_mag"],["bp_g","phot_bp_mean_mag","phot_g_mean_mag"],["g_rp","phot_g_mean_mag","phot_rp_mean_mag"],["phot_bp_rp_excess_factor","phot_bp_mean_flux","phot_rp_mean_flux","phot_g_mean_flux"],["astrometric_n_obs_al","astrometric_n_good_obs_al","astrometric_n_bad_obs_al"]],
+"sdss-galaxies": [["cz","dec"],["cx","dec","ra"],["cy","dec","ra"],["dered_r","r","extinction_r"]],
+"phone-motion": [["gravity.x","gravity.y","gravity.z"],["gravity.y","attitude.pitch"],["gravity.x","attitude.pitch","attitude.roll"],["gravity.z","attitude.pitch","attitude.roll"]],
+"ukb-height-gwas": [["tstat","beta","se"],["AC","minor_AF"]],
+"steel-plant-power": [["Lagging_Current_Power_Factor","Usage_kWh","Lagging_Current_Reactive.Power_kVarh"],["Leading_Current_Power_Factor","Usage_kWh","Leading_Current_Reactive_Power_kVarh"]],
+"chembl-ic50": [["pchembl","value_nM"]],
+"dry-beans": [["AspectRation","MajorAxisLength","MinorAxisLength"],["Eccentricity","MajorAxisLength","MinorAxisLength"],["EquivDiameter","Area"],["Solidity","Area","ConvexArea"],["roundness","Area","Perimeter"],["Compactness","EquivDiameter","MajorAxisLength"],["ShapeFactor1","MajorAxisLength","Area"],["ShapeFactor2","MinorAxisLength","Area"],["ShapeFactor3","Area","MajorAxisLength"],["ShapeFactor4","Area","MajorAxisLength","MinorAxisLength"]],
+"qm9-full": [["gap","homo","lumo"],["h298","u298"]],
+"owid-covid": "names", "owid-co2": "names",
+"breast-cells": [], "ncbi-genomes": [], "usgs-quakes-big": [], "htru2-pulsars": [], "wind-turbine": []}

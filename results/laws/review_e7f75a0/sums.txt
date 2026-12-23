@@ -1,0 +1,17 @@
+('a+b', 'found') 70
+('a+b+c', 'MISSED') 1
+('a+b+c', 'found') 65
+('a+b, extra noise col', 'found') 66
+('a+b-c', 'found') 66
+('a-b', 'found') 66
+('a-b, extra col', 'MISSED') 1
+('a-b, extra col', 'found') 65
+('all', 'MISSED') 2
+('all', 'found') 398
+('all', 'found but rows<n (largest amount taken as missing code)') 195
+('all', 'tables with another law') 2
+   (101, 'a-b, extra col', 46, [30, 60, 90], [])
+   (130, 'a+b-c', 85, [0.5, 1, 2], [('a = -b + c + y', 1.0, 85, True), ('a = c + y - 1', 0.671, 85, True)])
+   (194, 'a+b+c', 81, [100, 200, 300], [])
+   (268, 'a+b+c', 58, [0.5, 1, 2], [('y = a + b + c', 1.0, 58, True), ('y = a + b + 1', 0.672, 58, True)])
+sec 50

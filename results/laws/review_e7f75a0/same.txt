@@ -1,0 +1,8 @@
+round: [1, 1, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 0, 1, 0, 1, 0, 0, 0] whole: [0, 0, 1, 0, 0, 1, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+  differ 36 40 (((0, 'id'),), ((4, 'id'),)) False [(2, 1, [-1.0, 1.0], np.float64(-10.0), 0.525, np.float64(14.8)), None]
+  differ 36 40 (((0, 'id'),), ((4, 'id'),)) True [(2, 1, [-1.0, 1.0], np.float64(-10.0), 0.525, np.float64(14.8)), None]
+DIFFER found/none 2
+both none 968
+round same 760
+same law 710
+sec 18

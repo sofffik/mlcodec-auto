@@ -1,0 +1,1 @@
+curves: 24 tables, with an exact law 0, with an approximate law 0

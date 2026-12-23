@@ -1,0 +1,3 @@
+   decay2 n 80 noise 0 digits 3 [('sqrt(y) = -0.04776 * x + 0.51 * 1/y + 0.489', 'level 2', 0.99, 'wide 1.0')]
+   gauss n 80 noise 0 digits 4 [('ln|y| = 1.414 * x - 0.0503 * x^2 - 9.9373', 'level 2', 1.0, 'wide 1.0')]
+curves: 24 tables, with an exact law 2, with an approximate law 0

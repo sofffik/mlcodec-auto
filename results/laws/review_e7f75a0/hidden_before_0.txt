@@ -1,0 +1,5 @@
+('a, c, y=a+b (b hidden)', 'tables') 100
+('a, y=a+b (b hidden)', 'tables') 100
+('a, y=a+b+c (b, c hidden)', 'tables') 100
+('two independent 1-digit columns', 'tables') 100
+sec 7

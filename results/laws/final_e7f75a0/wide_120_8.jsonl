@@ -1,0 +1,4 @@
+{"cols": 120, "rows": 5000, "seed": 8, "sec": 397.4, "copies": 5, "exact": [], "approx": [], "twin": 0}
+{"cols": 120, "rows": 1000, "seed": 9, "sec": 353.6, "copies": 7, "exact": [], "approx": [], "twin": 0}
+{"cols": 120, "rows": 200, "seed": 10, "sec": 270.5, "copies": 9, "exact": [], "approx": [], "twin": 0}
+{"cols": 120, "rows": 200, "seed": 11, "sec": 279.2, "copies": 13, "exact": [], "approx": [], "twin": 0}

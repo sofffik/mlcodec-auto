@@ -1,0 +1,4 @@
+The one run of list 3: commit 0e384aa.
+sha256 over mlcodec_auto/*.py and src_c/*.c (sorted, concatenated), as printed on the machine before the run and equal to the local copy:
+9e90b389b87e0e4d636250a0f86e2965402800b675b221b4a90bb43061605fc2
+Stages (UTC): start 10:36:52, package 10:37:11, baselines 10:38:10, ALP 10:38:30, trained OpenZL (3 jobs) 11:03:01, 2026-12-22.

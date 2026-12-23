@@ -1,0 +1,12 @@
+{"exoplanet-koi": [["koi_time0","koi_time0bk"],["koi_prad","koi_ror","koi_srad"],["koi_insol","koi_teq"],["koi_sma","koi_period","koi_smass"],["koi_slogg","koi_smass","koi_srad"],["koi_srho","koi_dor","koi_period"],["koi_dicco_msky","koi_dicco_mra","koi_dicco_mdec"],["koi_dikco_msky","koi_dikco_mra","koi_dikco_mdec"],["koi_kepmag","koi_gmag","koi_rmag"]],
+"jpl-close-approaches": [["dist","v_rel","v_inf"]],
+"deseq2-results": [["stat","log2FoldChange","lfcSE"]],
+"protein-tertiary-structure": [["F1","F2","F3"]],
+"indian-liver-patients": [["Albumin","Albumin_and_Globulin_Ratio","Total_Protiens"]],
+"global-cmt": [["M0","magnitude"]],
+"materials-properties": [["density","volume","n_atoms","mean_atomic_mass"],["a","b","c","volume"]],
+"openngc-ngc": [["RadVel","Redshift"]],
+"appliances-energy": [["rv1","rv2"],["Tdewpoint","T_out","RH_out"]],
+"air-quality": [["AH","T","RH"]],
+"meteostat-weather": [["dwpt","temp","rhum"]],
+"abalone": [], "aqsoldb-solubility": [], "concrete-compressive-strength": [], "heart-failure": [], "meteorite-landings": [], "ndbc-buoy-46042-2019": [], "owid-crop-yields": [], "periodic-table": [], "predictive-maintenance": [], "qsar-fish-toxicity": [], "silso-sunspots": [], "wine-quality": []}

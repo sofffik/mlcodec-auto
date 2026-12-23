@@ -1,0 +1,6 @@
+python study/memory.py COLUMNS ROWS, laptop with Windows, 4 threads (MLCODEC_AUTO_THREADS=4), version e7f75a0; random tables with two decimals and two planted laws, both found each time
+10 columns x 1000 rows: table 0 MB, before 47 MB, peak 80 MB, extra 34 MB, 0.7 s
+10 columns x 100000 rows: table 8 MB, before 56 MB, peak 177 MB, extra 121 MB, 1.0 s
+20 columns x 100000 rows: table 16 MB, before 63 MB, peak 351 MB, extra 288 MB, 4.1 s
+20 columns x 1000000 rows: table 160 MB, before 207 MB, peak 1389 MB, extra 1182 MB, 10.4 s
+60 columns x 100000 rows: table 48 MB, before 95 MB, peak 1612 MB, extra 1517 MB, 38.7 s

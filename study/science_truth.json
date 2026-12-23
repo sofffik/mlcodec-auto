@@ -1,0 +1,12 @@
+{"nhanes-blood": [["LBDLYMNO","LBXWBCSI","LBXLYPCT"],["LBDMONO","LBXWBCSI","LBXMOPCT"],["LBDNENO","LBXWBCSI","LBXNEPCT"],["LBDEONO","LBXWBCSI","LBXEOPCT"],["LBDBANO","LBXWBCSI","LBXBAPCT"],["LBXHCT","LBXRBCSI","LBXMCVSI"],["LBXMCHSI","LBXHGB","LBXRBCSI"],["LBXMC","LBXHGB","LBXHCT"],["LBXLYPCT","LBXMOPCT","LBXNEPCT","LBXEOPCT","LBXBAPCT"]],
+"nhanes-body": [["BMXBMI","BMXWT","BMXHT"]],
+"nhanes-lipids": [["LBXTR","LBDTRSI"],["LBDLDL","LBDLDLSI"],["LBDLDLM","LBDLDMSI"],["LBDLDLN","LBDLDNSI"]],
+"nhanes-iron": [["LBDTIB","LBXIRN","LBXUIB"],["LBDPCT","LBXIRN","LBDTIB"],["LBXIRN","LBDIRNSI"],["LBXUIB","LBDUIBSI"],["LBDTIB","LBDTIBSI"]],
+"nhanes-biochem": [["LBXSGB","LBXSTP","LBXSAL"],["LBXSAL","LBDSALSI"],["LBXSBU","LBDSBUSI"],["LBXSCR","LBDSCRSI"],["LBXSGB","LBDSGBSI"],["LBXSGL","LBDSGLSI"],["LBXSIR","LBDSIRSI"],["LBXSPH","LBDSPHSI"],["LBXSTB","LBDSTBSI"],["LBXSCA","LBDSCASI"],["LBXSCH","LBDSCHSI"],["LBXSTP","LBDSTPSI"],["LBXSTR","LBDSTRSI"],["LBXSUA","LBDSUASI"]],
+"gnomad-genes": [["oe_mis","obs_mis","exp_mis"],["oe_syn","obs_syn","exp_syn"],["oe_lof","obs_lof","exp_lof"],["gene_length","start_position","end_position"]],
+"pdb-crystals": [["matthews","solvent_percent"]],
+"ame2020-nuclei": [["A","N","Z"],["NZ","N","Z"],["mass_u","A","mass_excess"],["binding_per_A","mass_excess","N","Z","A"]],
+"exoplanets": [["pl_rade","pl_radj"],["pl_bmasse","pl_bmassj"],["pl_dens","pl_bmasse","pl_rade"],["sy_dist","sy_plx"],["st_lum","st_teff","st_rad"],["st_logg","st_mass","st_rad"],["st_dens","st_mass","st_rad"],["pl_orbsmax","pl_orbper","st_mass"]],
+"hyg-stars": [["ra","rarad"],["dec","decrad"],["absmag","lum"],["absmag","mag","dist"],["dist","x","y","z"],["dec","z","dist"],["ra","x","y"]],
+"cern-dielectron": [["pt1","px1","py1"],["pt2","px2","py2"],["eta1","pz1","pt1"],["eta2","pz2","pt2"],["phi1","px1","py1"],["phi2","px2","py2"],["E1","pt1","pz1"],["E2","pt2","pz2"],["M","pt1","pt2","eta1","eta2","phi1","phi2"]],
+"iris": [], "penguins": [], "giant-height": [], "ucsc-refgene": [], "esol-molecules": []}

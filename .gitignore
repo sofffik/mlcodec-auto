@@ -1,0 +1,7 @@
+__pycache__/
+*.npy
+arrays/
+mlcodec_auto/_lib/
+build/
+dist/
+*.egg-info/

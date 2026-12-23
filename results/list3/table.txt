@@ -1,0 +1,25 @@
+group    dataset           arr     mca | best baseline     bits | ratio  vs per-array best
+astro    KOI                 8   17.18 | pcodec12         20.97 | 0.820  0.902
+finance  FRED                6    9.13 | pcodec12         11.01 | 0.830  0.843
+medical  apnea-ecg           1    5.07 | openzl-trained    5.70 | 0.889  0.889
+energy   OPSD               12    9.23 | openzl-trained   10.33 | 0.893  0.919
+geo      COOPS-tides         2    4.29 | openzl-trained    4.72 | 0.908  0.920
+medical  BIDMC               5    3.35 | openzl-trained    3.66 | 0.914  0.914
+sensors  Beijing-air        10    5.24 | openzl-trained    5.71 | 0.918  0.918
+physics  MAGIC              10   17.81 | pcodec12         19.09 | 0.933  0.944
+sensors  ETT                 7    5.30 | openzl-trained    5.65 | 0.937  0.937
+chemistry QM9                 9   13.87 | pcodec12         14.78 | 0.938  0.965
+audio    ESC-50              1   10.06 | pcodec12         10.54 | 0.954  0.954
+geo      WorldClim           3    4.28 | openzl-trained    4.48 | 0.957  0.957
+geo      CMIP6-tas           1   14.78 | fpzip            15.43 | 0.958  0.958
+sensors  Jena-climate       14    6.48 | openzl-trained    6.76 | 0.959  0.959
+geo      ASOS-metar          6    4.71 | openzl-trained    4.86 | 0.968  0.968
+seismic  GEOFON              1    7.95 | openzl-trained    8.02 | 0.992  0.992
+geo      HadCRUT5            1   43.41 | openzl-trained   43.78 | 0.992  0.992
+ml       fastText            1   12.39 | openzl-trained   12.43 | 0.997  0.997
+ml       ViT-weights         4   26.60 | pcodec12         26.59 | 1.000  1.000
+geo      NWIS-river          2    1.93 | openzl-trained    1.84 | 1.046  1.046
+geo      OpenFlights         3   39.54 | pcodec12         30.85 | 1.282  1.311
+all real                                 21 datasets | median 0.9544 | geometric mean 0.9526 | better by > 0.5 %: 17, worse by > 0.5 %: 2 | worst 1.282
+without weather, astro, medical, lidar    4 datasets | median 0.9276 | geometric mean 0.9096 | better by > 0.5 %: 4, worse by > 0.5 %: 0 | worst 0.959
+failed runs: {'ndzip: NOT EXACT': 16}

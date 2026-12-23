@@ -1,0 +1,27 @@
+group    dataset           arr     mca | best baseline     bits | ratio  vs per-array best
+medical  MIMIC-wave          4    1.74 | openzl-trained    2.15 | 0.810  0.845
+geo      Argo                6    3.94 | openzl-trained    4.86 | 0.812  0.847
+sensors  HAR-inertial        6   12.99 | openzl-trained   15.98 | 0.813  0.813
+geo      OISST               4    1.56 | openzl-trained    1.88 | 0.829  0.829
+chemistry MD17-ethanol        3   21.80 | openzl-trained   26.17 | 0.833  0.893
+geo      USGS-quakes         7   13.52 | openzl-trained   15.91 | 0.850  0.875
+finance  ECB-FX              8    8.91 | openzl-trained   10.11 | 0.881  0.902
+audio    LibriSpeech         1   10.11 | pcodec12         10.89 | 0.928  0.928
+medical  gait                8    4.06 | openzl-trained    4.37 | 0.929  0.929
+physics  CERN-dimuon         8   17.85 | pcodec12         18.88 | 0.946  0.955
+geo      GSOD                9    5.42 | openzl-trained    5.70 | 0.950  0.950
+chemistry Superconductivity  16   21.86 | openzl-trained   22.87 | 0.956  0.985
+geo      GOES16-ABI          2    6.32 | openzl-trained    6.61 | 0.957  0.957
+geo      3DEP-elevation      1   12.34 | fpzip            12.79 | 0.965  0.965
+physics  LIGO-strain         2   48.53 | openzl-trained   50.14 | 0.968  0.968
+ml       GloVe               1   18.15 | openzl-trained   18.59 | 0.976  0.976
+sensors  NAB                 7   17.16 | pcodec8          17.34 | 0.990  1.001
+seismic  IRIS-velocity       1    4.63 | openzl-trained    4.67 | 0.991  0.991
+ml       MiniLM-embeddings   4   26.57 | pcodec12         26.55 | 1.000  1.000
+ml       whisper-tiny        4   13.41 | openzl-trained   13.37 | 1.003  1.005
+astro    TESS                4   12.21 | openzl-trained   12.14 | 1.005  1.005
+physics  HEP-SUSY           16   24.20 | openzl-trained   22.55 | 1.073  1.073
+sensors  Appliances         16    8.29 | openzl-trained    7.23 | 1.147  1.147
+all real                                 23 datasets | median 0.9556 | geometric mean 0.9358 | better by > 0.5 %: 18, worse by > 0.5 %: 3 | worst 1.147
+without weather, astro, medical, lidar    4 datasets | median 0.9353 | geometric mean 0.9498 | better by > 0.5 %: 3, worse by > 0.5 %: 1 | worst 1.147
+failed runs: {'ndzip: NOT EXACT': 12}

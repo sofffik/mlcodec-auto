@@ -1,0 +1,10 @@
+{"cols": 60, "rows": 22, "seed": 10, "sec": 88.0, "laws": [], "twin": 0}
+{"cols": 60, "rows": 29, "seed": 11, "sec": 80.0, "laws": [], "twin": 0}
+{"cols": 60, "rows": 29, "seed": 12, "sec": 84.7, "laws": [], "twin": 0}
+{"cols": 60, "rows": 20, "seed": 13, "sec": 78.2, "laws": [], "twin": 0}
+{"cols": 60, "rows": 37, "seed": 14, "sec": 82.5, "laws": [], "twin": 0}
+{"cols": 60, "rows": 24, "seed": 15, "sec": 82.4, "laws": [], "twin": 0}
+{"cols": 60, "rows": 26, "seed": 16, "sec": 90.6, "laws": [], "twin": 0}
+{"cols": 60, "rows": 38, "seed": 17, "sec": 75.7, "laws": [], "twin": 0}
+{"cols": 60, "rows": 40, "seed": 18, "sec": 82.8, "laws": [{"formula": "c48 = 0.1 * c51", "exact": true, "share": 0.65, "new_rows": 0.701, "bits": 10.2, "kinds": ["powers, 1 digit"]}], "twin": 0}
+{"cols": 60, "rows": 34, "seed": 19, "sec": 80.1, "laws": [], "twin": 0}

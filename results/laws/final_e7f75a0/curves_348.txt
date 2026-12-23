@@ -1,0 +1,2 @@
+   magnus n 3000 noise 0 digits 1 [('x = 13.9 * ln|y| - 23.35 * cos(x deg) - 1.84', 'level 2', 0.99, 'wide 1.0')]
+curves: 24 tables, with an exact law 1, with an approximate law 0

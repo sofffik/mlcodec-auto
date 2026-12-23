@@ -1,0 +1,17 @@
+study/wide_few.py tables, one search each, laptop with Windows, 4 threads, the two versions in turn; 'before' is the code of 64956be
+before columns 28 rows 35 seed 0: 6.4 s, laws 0
+now columns 28 rows 35 seed 0: 12.7 s, laws 0
+before columns 28 rows 35 seed 0: 6.3 s, laws 0
+now columns 28 rows 35 seed 0: 12.8 s, laws 0
+before columns 28 rows 34 seed 1: 7.3 s, laws 1
+now columns 28 rows 34 seed 1: 14.5 s, laws 0
+before columns 28 rows 34 seed 1: 7.7 s, laws 1
+now columns 28 rows 34 seed 1: 14.8 s, laws 0
+before columns 28 rows 24 seed 2: 6.9 s, laws 0
+now columns 28 rows 24 seed 2: 19.2 s, laws 0
+before columns 28 rows 24 seed 2: 22.8 s, laws 0
+now columns 28 rows 24 seed 2: 40.5 s, laws 0
+before columns 60 rows 45 seed 0: 113.2 s, laws 0
+now columns 60 rows 45 seed 0: 103.4 s, laws 0
+before columns 60 rows 45 seed 0: 29.2 s, laws 0
+now columns 60 rows 45 seed 0: 52.9 s, laws 0

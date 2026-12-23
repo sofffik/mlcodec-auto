@@ -1,0 +1,1 @@
+{"source": "chirps", "error": "ValueError: no 0.25 degree global monthly GeoTIFF at the official server (https://data.chc.ucsb.edu/products/CHIRPS/v2.0/global_monthly/tifs/ holds 0.05 degree files only)"}

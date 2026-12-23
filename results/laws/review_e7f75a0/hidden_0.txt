@@ -1,0 +1,7 @@
+('a, c, y=a+b (b hidden)', 'tables') 100
+('a, y=a+b (b hidden)', 'tables') 100
+('a, y=a+b (b hidden)', 'with a false exact law') 1
+('a, y=a+b+c (b, c hidden)', 'tables') 100
+('two independent 1-digit columns', 'tables') 100
+   (324, 'a, y=a+b (b hidden)', 68, [('y^2 = 1.2 * a^2', 0.485, 68, 24.1)])
+sec 13

@@ -1,0 +1,2 @@
+   gauss n 3000 noise 0 digits 3 [('ln|y| = 0.965 * x - 0.0516 * x^2 - 4.51172', 'level 2', 1.0, 'wide 1.0')]
+curves: 24 tables, with an exact law 1, with an approximate law 0

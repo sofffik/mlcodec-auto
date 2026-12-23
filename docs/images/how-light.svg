@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 520" width="920" height="520" role="img" aria-label="How the program works: read the rounding, build formulas, quick screen, strict judge, remove repeats" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif">
+<title>How the program works: read the rounding, build formulas, quick screen, strict judge, remove repeats</title>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#666666"/></marker></defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="20.0" y="34.0" font-size="20" fill="#191919" font-weight="600" text-anchor="start">From a table to its laws</text>
+<rect x="20.0" y="60.0" width="164.0" height="138.0" rx="8" fill="#f5f6f8"/>
+<text x="34.0" y="88.0" font-size="14" fill="#191919" font-weight="600" text-anchor="start">1  Read the numbers</text>
+<text x="34.0" y="116.0" font-size="12.5" fill="#666666" text-anchor="start">How was each column</text>
+<text x="34.0" y="136.0" font-size="12.5" fill="#666666" text-anchor="start">rounded? 43.1 means</text>
+<text x="34.0" y="156.0" font-size="12.5" fill="#666666" text-anchor="start">43.05 to 43.15</text>
+<line x1="185.0" y1="129.0" x2="198.0" y2="129.0" stroke="#666666" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="199.0" y="60.0" width="164.0" height="138.0" rx="8" fill="#f5f6f8"/>
+<text x="213.0" y="88.0" font-size="14" fill="#191919" font-weight="600" text-anchor="start">2  Build formulas</text>
+<text x="213.0" y="116.0" font-size="12.5" fill="#666666" text-anchor="start">Sums, products, powers,</text>
+<text x="213.0" y="136.0" font-size="12.5" fill="#666666" text-anchor="start">roots, logs, angles;</text>
+<text x="213.0" y="156.0" font-size="12.5" fill="#666666" text-anchor="start">simple shapes first</text>
+<line x1="364.0" y1="129.0" x2="377.0" y2="129.0" stroke="#666666" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="378.0" y="60.0" width="164.0" height="138.0" rx="8" fill="#f5f6f8"/>
+<text x="392.0" y="88.0" font-size="14" fill="#191919" font-weight="600" text-anchor="start">3  Quick screen</text>
+<text x="392.0" y="116.0" font-size="12.5" fill="#666666" text-anchor="start">Millions of formulas,</text>
+<text x="392.0" y="136.0" font-size="12.5" fill="#666666" text-anchor="start">each tried on a few</text>
+<text x="392.0" y="156.0" font-size="12.5" fill="#666666" text-anchor="start">random rows</text>
+<line x1="543.0" y1="129.0" x2="556.0" y2="129.0" stroke="#666666" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="557.0" y="60.0" width="164.0" height="138.0" rx="8" fill="#e8f1fc" stroke="#257de0"/>
+<text x="571.0" y="88.0" font-size="14" fill="#191919" font-weight="600" text-anchor="start">4  Strict judge</text>
+<text x="571.0" y="116.0" font-size="12.5" fill="#666666" text-anchor="start">Evidence in bits,</text>
+<text x="571.0" y="136.0" font-size="12.5" fill="#666666" text-anchor="start">minus every cost;</text>
+<text x="571.0" y="156.0" font-size="12.5" fill="#666666" text-anchor="start">at least 10 must be left</text>
+<line x1="722.0" y1="129.0" x2="735.0" y2="129.0" stroke="#666666" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="736.0" y="60.0" width="164.0" height="138.0" rx="8" fill="#f5f6f8"/>
+<text x="750.0" y="88.0" font-size="14" fill="#191919" font-weight="600" text-anchor="start">5  Remove repeats</text>
+<text x="750.0" y="116.0" font-size="12.5" fill="#666666" text-anchor="start">What follows from</text>
+<text x="750.0" y="136.0" font-size="12.5" fill="#666666" text-anchor="start">simpler laws is</text>
+<text x="750.0" y="156.0" font-size="12.5" fill="#666666" text-anchor="start">left out</text>
+<text x="20.0" y="244.0" font-size="16" fill="#191919" font-weight="600" text-anchor="start">Guards against false laws</text>
+<rect x="20.0" y="260.0" width="280.0" height="128.0" rx="8" fill="#f5f6f8"/>
+<text x="34.0" y="286.0" font-size="14" fill="#191919" font-weight="600" text-anchor="start">A twin table</text>
+<text x="34.0" y="310.0" font-size="12.5" fill="#666666" text-anchor="start">The same search runs on a copy whose</text>
+<text x="34.0" y="329.0" font-size="12.5" fill="#666666" text-anchor="start">numbers were moved by 2 to 6 last digits.</text>
+<text x="34.0" y="348.0" font-size="12.5" fill="#666666" text-anchor="start">No exact law should be there; what is</text>
+<text x="34.0" y="367.0" font-size="12.5" fill="#666666" text-anchor="start">found there raises the bar.</text>
+<rect x="320.0" y="260.0" width="280.0" height="128.0" rx="8" fill="#f5f6f8"/>
+<text x="334.0" y="286.0" font-size="14" fill="#191919" font-weight="600" text-anchor="start">An ordinary rival</text>
+<text x="334.0" y="310.0" font-size="12.5" fill="#666666" text-anchor="start">Is a smooth relation with free errors</text>
+<text x="334.0" y="329.0" font-size="12.5" fill="#666666" text-anchor="start">a better description? Then the formula</text>
+<text x="334.0" y="348.0" font-size="12.5" fill="#666666" text-anchor="start">is not accepted.</text>
+<rect x="620.0" y="260.0" width="280.0" height="128.0" rx="8" fill="#f5f6f8"/>
+<text x="634.0" y="286.0" font-size="14" fill="#191919" font-weight="600" text-anchor="start">Every part must pay</text>
+<text x="634.0" y="310.0" font-size="12.5" fill="#666666" text-anchor="start">Each column, each digit of a constant and</text>
+<text x="634.0" y="329.0" font-size="12.5" fill="#666666" text-anchor="start">each formula tried costs bits. A part that</text>
+<text x="634.0" y="348.0" font-size="12.5" fill="#666666" text-anchor="start">does not earn them is dropped, or the</text>
+<text x="634.0" y="367.0" font-size="12.5" fill="#666666" text-anchor="start">whole law is.</text>
+<text x="20.0" y="430.0" font-size="16" fill="#191919" font-weight="600" text-anchor="start">What comes out</text>
+<rect x="20.0" y="446.0" width="880.0" height="54.0" rx="8" fill="#f5f6f8"/>
+<text x="36.0" y="478.0" font-size="14" fill="#191919" font-weight="600" text-anchor="start" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">a = per_y^0.6666666667</text>
+<text x="250.0" y="478.0" font-size="13" fill="#666666" text-anchor="start" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">[power; 99.99 % of 400000 rows; 2771 bits]</text>
+<text x="884.0" y="478.0" font-size="12.5" fill="#666666" text-anchor="end">formula, share of rows, evidence</text>
+</svg>

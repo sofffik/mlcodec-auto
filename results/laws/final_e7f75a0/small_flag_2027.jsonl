@@ -1,0 +1,27 @@
+{"kind": "flag", "seed": 2027, "n": 2000, "p": 0.1, "laws": [["total = b + c", 0.9065, 2000, true]]}
+{"kind": "flag", "seed": 2028, "n": 100, "p": 0.3, "laws": []}
+{"kind": "flag", "seed": 2029, "n": 300, "p": 0.3, "laws": []}
+{"kind": "flag", "seed": 2030, "n": 2000, "p": 0.3, "laws": []}
+{"kind": "flag", "seed": 2031, "n": 100, "p": 0.5, "laws": []}
+{"kind": "flag", "seed": 2032, "n": 300, "p": 0.5, "laws": []}
+{"kind": "flag", "seed": 2033, "n": 2000, "p": 0.5, "laws": []}
+{"kind": "flag", "seed": 2034, "n": 100, "p": 0.1, "laws": [["total = b + c", 0.95, 100, true]]}
+{"kind": "flag", "seed": 2035, "n": 300, "p": 0.1, "laws": [["total = b + c", 0.9133, 300, true]]}
+{"kind": "flag", "seed": 2036, "n": 2000, "p": 0.1, "laws": [["total = b + c", 0.906, 2000, true]]}
+{"kind": "flag", "seed": 2037, "n": 100, "p": 0.3, "laws": []}
+{"kind": "flag", "seed": 2038, "n": 300, "p": 0.3, "laws": []}
+{"kind": "flag", "seed": 2039, "n": 2000, "p": 0.3, "laws": []}
+{"kind": "flag", "seed": 2040, "n": 100, "p": 0.5, "laws": []}
+{"kind": "flag", "seed": 2041, "n": 300, "p": 0.5, "laws": []}
+{"kind": "flag", "seed": 2042, "n": 2000, "p": 0.5, "laws": []}
+{"kind": "flag", "seed": 2043, "n": 100, "p": 0.1, "laws": []}
+{"kind": "flag", "seed": 2044, "n": 300, "p": 0.1, "laws": [["total = b + c", 0.9133, 300, true]]}
+{"kind": "flag", "seed": 2045, "n": 2000, "p": 0.1, "laws": [["total = b + c", 0.91, 2000, true]]}
+{"kind": "flag", "seed": 2046, "n": 100, "p": 0.3, "laws": []}
+{"kind": "flag", "seed": 2047, "n": 300, "p": 0.3, "laws": []}
+{"kind": "flag", "seed": 2048, "n": 2000, "p": 0.3, "laws": []}
+{"kind": "flag", "seed": 2049, "n": 100, "p": 0.5, "laws": []}
+{"kind": "flag", "seed": 2050, "n": 300, "p": 0.5, "laws": []}
+{"kind": "flag", "seed": 2051, "n": 2000, "p": 0.5, "laws": []}
+{"kind": "flag", "seed": 2052, "n": 100, "p": 0.1, "laws": [["total = b + c", 0.93, 100, true]]}
+{"kind": "flag", "seed": 2053, "n": 300, "p": 0.1, "laws": [["total = b + c", 0.8867, 300, true]]}

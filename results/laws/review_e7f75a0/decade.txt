@@ -1,0 +1,29 @@
+('a+b', 'NOT FOUND') 18
+('a+b', 'exact, as it should be') 16
+('a+b', 'only approximate (~)') 6
+('a+b+c', 'NOT FOUND') 36
+('a+b+c', 'only approximate (~)') 4
+('a-b', 'NOT FOUND') 14
+('a-b', 'exact, as it should be') 14
+('a-b', 'only approximate (~)') 12
+('all', 'NOT FOUND') 68
+('all', 'exact, as it should be') 30
+('all', 'only approximate (~)') 22
+('unit 0.1', 'NOT FOUND') 16
+('unit 0.1', 'exact, as it should be') 10
+('unit 0.1', 'only approximate (~)') 4
+('unit 10', 'NOT FOUND') 18
+('unit 10', 'exact, as it should be') 6
+('unit 10', 'only approximate (~)') 6
+('unit 100', 'NOT FOUND') 15
+('unit 100', 'exact, as it should be') 9
+('unit 100', 'only approximate (~)') 6
+('unit 1000', 'NOT FOUND') 19
+('unit 1000', 'exact, as it should be') 5
+('unit 1000', 'only approximate (~)') 6
+   (2, 'a+b', 1000.0, 23, [], 'half a', [500.0], 'half y', [500.0])
+   (4, 'a-b', 10.0, 84, [], 'half a', [5.0], 'half y', [5.0])
+   (5, 'a-b', 100.0, 86, [], 'half a', [50.0], 'half y', [50.0])
+   (8, 'a+b+c', 10.0, 72, [], 'half a', [5.0], 'half y', [5.0])
+   (9, 'a+b+c', 100.0, 49, [], 'half a', [50.0], 'half y', [50.0])
+   (10, 'a+b+c', 1000.0, 28, [], 'half a', [500.0], 'half y', [500.0])

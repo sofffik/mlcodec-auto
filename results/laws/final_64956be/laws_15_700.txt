@@ -1,0 +1,11 @@
+  seed 700 missed [['c1', 'c9']] | not planted []
+  seed 702 missed [['c4', 'c5', 'c6', 'c9']] | not planted [('c7 ~ c8', '1.00 13 bits l9'), ('|sin(c6 deg)| ~ |cos(c4 deg)| * |tan(c10 deg)|', '0.93 10 bits l9')]
+  seed 705 missed [['c1', 'c2'], ['c1', 'c10', 'c7']] | not planted [('c8 = c7 * c6 - c7 * c10', '1.00 62 bits l11')]
+  seed 706 missed [['c10', 'c11', 'c13', 'c3', 'c7', 'c9']] | not planted []
+  seed 707 missed [['c2', 'c5', 'c6', 'c8']] | not planted [('c6^2 = c2^2 + c8^2', '1.00 64 bits l11')]
+  seed 710 missed [['c10', 'c3', 'c6', 'c7']] | not planted [('c4 ~ c8', '0.93 29 bits l9')]
+  seed 711 missed [] | not planted [('c2 = c4 * c6', '1.00 58 bits l1'), ('c11 = -0.39 * c0 * c11 + 0.44 * c6', '0.87 10 bits l1')]
+  seed 712 missed [['c2', 'c3', 'c4']] | not planted [('c2 ~ c4', '0.87 18 bits l9')]
+  seed 713 missed [['c7', 'c9']] | not planted []
+  seed 714 missed [['c11', 'c3']] | not planted []
+laws rows 15 spoil 0.00: found 38 of 48 | not planted: 4 exact, 4 noisy | on twins 0 | 4.1 s a table

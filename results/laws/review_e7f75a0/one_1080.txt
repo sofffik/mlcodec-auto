@@ -1,0 +1,9 @@
+false, noise 0.15 1
+tables 360
+tables, noise 0.15 90
+tables, noise 0.2 90
+tables, noise 0.3 90
+tables, noise 0.5 90
+with a false exact law 1
+   (1368, 28, (0.15, 'lognormal', 10.0), [('x = 0.1 * y', 0.929, 28)])
+sec 16

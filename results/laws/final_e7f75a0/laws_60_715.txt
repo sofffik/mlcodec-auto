@@ -1,0 +1,10 @@
+  seed 718 missed [] | not planted [('c1 ~ c6', '1.00 19 bits l9')]
+  seed 719 missed [] | not planted [('c7 ~ c10', '0.98 25 bits l9')]
+  seed 720 missed [] | not planted [('c1 ~ c10', '0.98 23 bits l9')]
+  seed 722 missed [] | not planted [('c0 ~ c1', '0.98 15 bits l9')]
+  seed 723 missed [] | not planted [('|c0| = |c7| * c9 / c5', '1.00 445 bits l1'), ('c5 = 0.00017962 * c1 * c8 * c9', '1.00 370 bits l2')]
+  seed 724 missed [] | not planted [('c5 ~ c6', '0.97 10 bits l9')]
+  seed 726 missed [] | not planted [('c1 ~ c3', '0.97 11 bits l9')]
+  seed 727 missed [] | not planted [('c2 = c1 + 0.9998 * c3 - c4 + c7 - c8', '1.00 37 bits l2')]
+  seed 729 missed [] | not planted [('|c3| = c4 * |c5| * |c7|', '1.00 321 bits l1')]
+laws rows 60 spoil 0.00: found 49 of 49 | not planted: 4 exact, 6 noisy | on twins 0 | 5.2 s a table

@@ -1,0 +1,7 @@
+tables 360
+tables, noise 0.15 90
+tables, noise 0.2 90
+tables, noise 0.3 90
+tables, noise 0.5 90
+with an approximate law 1
+sec 16

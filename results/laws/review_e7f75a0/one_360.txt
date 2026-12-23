@@ -1,0 +1,13 @@
+false, noise 0.15 2
+false, noise 0.2 1
+tables 360
+tables, noise 0.15 90
+tables, noise 0.2 90
+tables, noise 0.3 90
+tables, noise 0.5 90
+with a false exact law 3
+with an approximate law 1
+   (385, 25, (0.2, 'lognormal', 10.0), [('x = 0.1 * y', 0.96, 25)])
+   (496, 48, (0.15, 'loguniform', 9.57), [('1/y^2 = 0.01 * 1/x^2', 0.979, 48)])
+   (528, 42, (0.15, 'lognormal', 10.0), [('x = 0.1 * y', 0.949, 39)])
+sec 16

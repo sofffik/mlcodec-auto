@@ -1,0 +1,30 @@
+{"dataset": "KOI", "group": "astro", "columns": 8, "rows": 9564, "shuffled": 0, "seconds": 16.54095768928528, "laws": []}
+{"dataset": "KOI", "group": "astro", "columns": 8, "rows": 9564, "shuffled": 1, "seconds": 3.0447776317596436, "laws": []}
+{"dataset": "QM9", "group": "chemistry", "columns": 9, "rows": 60000, "shuffled": 0, "seconds": 20.37421441078186, "laws": [{"kind": "linear", "formula": "lumo = homo + gap", "share": 1.0, "rows": 57000, "bits": 515823.46719680727}]}
+{"dataset": "QM9", "group": "chemistry", "columns": 9, "rows": 60000, "shuffled": 1, "seconds": 26.63113498687744, "laws": []}
+{"dataset": "OPSD", "group": "energy", "columns": 12, "rows": 50401, "shuffled": 0, "seconds": 16.62458348274231, "laws": [{"kind": "linear", "formula": "BE_wind_generation_actual = BE_wind_offshore_generation_actual + BE_wind_onshore_generation_actual", "share": 1.0, "rows": 43717, "bits": 638585.8019493164}]}
+{"dataset": "OPSD", "group": "energy", "columns": 12, "rows": 50401, "shuffled": 1, "seconds": 22.710811138153076, "laws": []}
+{"dataset": "ASOS-metar", "group": "geo", "columns": 6, "rows": 10091, "shuffled": 0, "seconds": 23.491023540496826, "laws": [{"kind": "power", "formula": "alti = 0.02918676284 * mslp^1.0017", "share": 0.99853515625, "rows": 6144, "bits": 35452.06710575619}]}
+{"dataset": "ASOS-metar", "group": "geo", "columns": 6, "rows": 10091, "shuffled": 1, "seconds": 13.985418558120728, "laws": []}
+{"dataset": "COOPS-tides", "group": "geo", "columns": 2, "rows": 7440, "shuffled": 0, "seconds": 1.8074514865875244, "laws": []}
+{"dataset": "COOPS-tides", "group": "geo", "columns": 2, "rows": 7440, "shuffled": 1, "seconds": 0.20117735862731934, "laws": []}
+{"dataset": "NWIS-river", "group": "geo", "columns": 2, "rows": 34976, "shuffled": 0, "seconds": 0.6291728019714355, "laws": []}
+{"dataset": "NWIS-river", "group": "geo", "columns": 2, "rows": 34976, "shuffled": 1, "seconds": 0.12415695190429688, "laws": []}
+{"dataset": "OpenFlights", "group": "geo", "columns": 3, "rows": 7698, "shuffled": 0, "seconds": 0.22495388984680176, "laws": []}
+{"dataset": "OpenFlights", "group": "geo", "columns": 3, "rows": 7698, "shuffled": 1, "seconds": 0.2165231704711914, "laws": []}
+{"dataset": "WorldClim", "group": "geo", "columns": 3, "rows": 60000, "shuffled": 0, "seconds": 0.351395845413208, "laws": []}
+{"dataset": "WorldClim", "group": "geo", "columns": 3, "rows": 60000, "shuffled": 1, "seconds": 3.604210615158081, "laws": []}
+{"dataset": "BIDMC", "group": "medical", "columns": 5, "rows": 60000, "shuffled": 0, "seconds": 3.459559202194214, "laws": []}
+{"dataset": "BIDMC", "group": "medical", "columns": 5, "rows": 60000, "shuffled": 1, "seconds": 2.413301467895508, "laws": []}
+{"dataset": "ViT-weights", "group": "ml", "columns": 2, "rows": 60000, "shuffled": 0, "seconds": 0.1437690258026123, "laws": []}
+{"dataset": "ViT-weights", "group": "ml", "columns": 2, "rows": 60000, "shuffled": 1, "seconds": 0.13858699798583984, "laws": []}
+{"dataset": "ViT-weights", "group": "ml", "columns": 2, "rows": 60000, "shuffled": 0, "seconds": 0.17447948455810547, "laws": []}
+{"dataset": "ViT-weights", "group": "ml", "columns": 2, "rows": 60000, "shuffled": 1, "seconds": 0.1415393352508545, "laws": []}
+{"dataset": "MAGIC", "group": "physics", "columns": 10, "rows": 19020, "shuffled": 0, "seconds": 15.781296014785767, "laws": []}
+{"dataset": "MAGIC", "group": "physics", "columns": 10, "rows": 19020, "shuffled": 1, "seconds": 25.54261803627014, "laws": []}
+{"dataset": "Beijing-air", "group": "sensors", "columns": 10, "rows": 35064, "shuffled": 0, "seconds": 17.418384552001953, "laws": []}
+{"dataset": "Beijing-air", "group": "sensors", "columns": 10, "rows": 35064, "shuffled": 1, "seconds": 10.458976030349731, "laws": []}
+{"dataset": "ETT", "group": "sensors", "columns": 7, "rows": 60000, "shuffled": 0, "seconds": 5.2764997482299805, "laws": []}
+{"dataset": "ETT", "group": "sensors", "columns": 7, "rows": 60000, "shuffled": 1, "seconds": 23.405603885650635, "laws": []}
+{"dataset": "Jena-climate", "group": "sensors", "columns": 14, "rows": 60000, "shuffled": 0, "seconds": 183.85021901130676, "laws": [{"kind": "power", "formula": "VPact__mbar_ = 0.01 * rh____ * VPmax__mbar_", "share": 1.0, "rows": 57000, "bits": 540853.3191747798}, {"kind": "power", "formula": "VPact__mbar_ = 0.001 * p__mbar_ * H2OC__mmol_mol_", "share": 1.0, "rows": 57000, "bits": 537299.4775449845}, {"kind": "linear", "formula": "VPmax__mbar_ = VPact__mbar_ + VPdef__mbar_", "share": 1.0, "rows": 57000, "bits": 532985.246536167}]}
+{"dataset": "Jena-climate", "group": "sensors", "columns": 14, "rows": 60000, "shuffled": 1, "seconds": 33.42732048034668, "laws": []}

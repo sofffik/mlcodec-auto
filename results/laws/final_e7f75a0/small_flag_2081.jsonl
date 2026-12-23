@@ -1,0 +1,27 @@
+{"kind": "flag", "seed": 2081, "n": 2000, "p": 0.1, "laws": [["total = b + c", 0.885, 2000, true]]}
+{"kind": "flag", "seed": 2082, "n": 100, "p": 0.3, "laws": []}
+{"kind": "flag", "seed": 2083, "n": 300, "p": 0.3, "laws": []}
+{"kind": "flag", "seed": 2084, "n": 2000, "p": 0.3, "laws": []}
+{"kind": "flag", "seed": 2085, "n": 100, "p": 0.5, "laws": []}
+{"kind": "flag", "seed": 2086, "n": 300, "p": 0.5, "laws": []}
+{"kind": "flag", "seed": 2087, "n": 2000, "p": 0.5, "laws": []}
+{"kind": "flag", "seed": 2088, "n": 100, "p": 0.1, "laws": [["total = b + c", 0.87, 100, true]]}
+{"kind": "flag", "seed": 2089, "n": 300, "p": 0.1, "laws": [["total = b + c", 0.91, 300, true]]}
+{"kind": "flag", "seed": 2090, "n": 2000, "p": 0.1, "laws": [["total = b + c", 0.903, 2000, true]]}
+{"kind": "flag", "seed": 2091, "n": 100, "p": 0.3, "laws": []}
+{"kind": "flag", "seed": 2092, "n": 300, "p": 0.3, "laws": []}
+{"kind": "flag", "seed": 2093, "n": 2000, "p": 0.3, "laws": []}
+{"kind": "flag", "seed": 2094, "n": 100, "p": 0.5, "laws": []}
+{"kind": "flag", "seed": 2095, "n": 300, "p": 0.5, "laws": []}
+{"kind": "flag", "seed": 2096, "n": 2000, "p": 0.5, "laws": []}
+{"kind": "flag", "seed": 2097, "n": 100, "p": 0.1, "laws": [["total = b + c", 0.89, 100, true]]}
+{"kind": "flag", "seed": 2098, "n": 300, "p": 0.1, "laws": [["total = b + c", 0.8833, 300, true]]}
+{"kind": "flag", "seed": 2099, "n": 2000, "p": 0.1, "laws": [["total = b + c", 0.902, 2000, true]]}
+{"kind": "flag", "seed": 2100, "n": 100, "p": 0.3, "laws": []}
+{"kind": "flag", "seed": 2101, "n": 300, "p": 0.3, "laws": []}
+{"kind": "flag", "seed": 2102, "n": 2000, "p": 0.3, "laws": []}
+{"kind": "flag", "seed": 2103, "n": 100, "p": 0.5, "laws": []}
+{"kind": "flag", "seed": 2104, "n": 300, "p": 0.5, "laws": []}
+{"kind": "flag", "seed": 2105, "n": 2000, "p": 0.5, "laws": []}
+{"kind": "flag", "seed": 2106, "n": 100, "p": 0.1, "laws": [["total = b + c", 0.86, 100, true]]}
+{"kind": "flag", "seed": 2107, "n": 300, "p": 0.1, "laws": [["total = b + c", 0.9133, 300, true]]}

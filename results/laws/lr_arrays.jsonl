@@ -1,0 +1,64 @@
+{"dataset": "Gaia-DR3", "group": "astro", "columns": 8, "rows": 60000, "shuffled": 0, "seconds": 19.101211071014404, "laws": []}
+{"dataset": "Gaia-DR3", "group": "astro", "columns": 8, "rows": 60000, "shuffled": 1, "seconds": 3.930173397064209, "laws": []}
+{"dataset": "sao", "group": "astro", "columns": 4, "rows": 60000, "shuffled": 0, "seconds": 0.8332476615905762, "laws": []}
+{"dataset": "sao", "group": "astro", "columns": 4, "rows": 60000, "shuffled": 1, "seconds": 5.829377889633179, "laws": []}
+{"dataset": "GPT2-weights", "group": "control", "columns": 5, "rows": 60000, "shuffled": 0, "seconds": 14.66627287864685, "laws": []}
+{"dataset": "GPT2-weights", "group": "control", "columns": 5, "rows": 60000, "shuffled": 1, "seconds": 17.403653144836426, "laws": []}
+{"dataset": "ResNet50-weights", "group": "control", "columns": 5, "rows": 60000, "shuffled": 0, "seconds": 9.273632526397705, "laws": []}
+{"dataset": "ResNet50-weights", "group": "control", "columns": 5, "rows": 60000, "shuffled": 1, "seconds": 9.46292757987976, "laws": []}
+{"dataset": "lognormal", "group": "control", "columns": 10, "rows": 60000, "shuffled": 0, "seconds": 6.006224870681763, "laws": [{"kind": "equal", "formula": "float64_0 = float32_0", "share": 1.0, "rows": 60000, "bits": 60000.0}, {"kind": "equal", "formula": "float64_1 = float32_1", "share": 1.0, "rows": 60000, "bits": 60000.0}, {"kind": "equal", "formula": "float64_2 = float32_2", "share": 1.0, "rows": 60000, "bits": 60000.0}, {"kind": "equal", "formula": "float64_3 = float32_3", "share": 1.0, "rows": 60000, "bits": 60000.0}, {"kind": "equal", "formula": "float64_4 = float32_4", "share": 1.0, "rows": 60000, "bits": 60000.0}]}
+{"dataset": "lognormal", "group": "control", "columns": 10, "rows": 60000, "shuffled": 1, "seconds": 14.237189292907715, "laws": []}
+{"dataset": "normal", "group": "control", "columns": 10, "rows": 60000, "shuffled": 0, "seconds": 6.366161823272705, "laws": [{"kind": "equal", "formula": "float64_0 = float32_0", "share": 1.0, "rows": 60000, "bits": 60000.0}, {"kind": "equal", "formula": "float64_1 = float32_1", "share": 1.0, "rows": 60000, "bits": 60000.0}, {"kind": "equal", "formula": "float64_2 = float32_2", "share": 1.0, "rows": 60000, "bits": 60000.0}, {"kind": "equal", "formula": "float64_3 = float32_3", "share": 1.0, "rows": 60000, "bits": 60000.0}, {"kind": "equal", "formula": "float64_4 = float32_4", "share": 1.0, "rows": 60000, "bits": 60000.0}]}
+{"dataset": "normal", "group": "control", "columns": 10, "rows": 60000, "shuffled": 1, "seconds": 30.686875343322754, "laws": []}
+{"dataset": "random-walk", "group": "control", "columns": 10, "rows": 60000, "shuffled": 0, "seconds": 8.729312658309937, "laws": [{"kind": "equal", "formula": "float64_0 = float32_0", "share": 1.0, "rows": 60000, "bits": 60000.0}, {"kind": "equal", "formula": "float64_1 = float32_1", "share": 1.0, "rows": 60000, "bits": 60000.0}, {"kind": "equal", "formula": "float64_2 = float32_2", "share": 1.0, "rows": 60000, "bits": 60000.0}, {"kind": "equal", "formula": "float64_3 = float32_3", "share": 1.0, "rows": 60000, "bits": 60000.0}, {"kind": "equal", "formula": "float64_4 = float32_4", "share": 1.0, "rows": 60000, "bits": 60000.0}]}
+{"dataset": "random-walk", "group": "control", "columns": 10, "rows": 60000, "shuffled": 1, "seconds": 10.500515937805176, "laws": []}
+{"dataset": "sine-noise", "group": "control", "columns": 10, "rows": 60000, "shuffled": 0, "seconds": 15.107970952987671, "laws": [{"kind": "equal", "formula": "float64_0 = float32_0", "share": 1.0, "rows": 60000, "bits": 60000.0}, {"kind": "equal", "formula": "float64_1 = float32_1", "share": 1.0, "rows": 60000, "bits": 60000.0}, {"kind": "equal", "formula": "float64_2 = float32_2", "share": 1.0, "rows": 60000, "bits": 60000.0}, {"kind": "equal", "formula": "float64_3 = float32_3", "share": 1.0, "rows": 60000, "bits": 60000.0}, {"kind": "equal", "formula": "float64_4 = float32_4", "share": 1.0, "rows": 60000, "bits": 60000.0}]}
+{"dataset": "sine-noise", "group": "control", "columns": 10, "rows": 60000, "shuffled": 1, "seconds": 21.81863307952881, "laws": []}
+{"dataset": "uniform", "group": "control", "columns": 10, "rows": 60000, "shuffled": 0, "seconds": 8.523934602737427, "laws": [{"kind": "equal", "formula": "float64_0 = float32_0", "share": 1.0, "rows": 60000, "bits": 60000.0}, {"kind": "equal", "formula": "float64_1 = float32_1", "share": 1.0, "rows": 60000, "bits": 60000.0}, {"kind": "equal", "formula": "float64_2 = float32_2", "share": 1.0, "rows": 60000, "bits": 60000.0}, {"kind": "equal", "formula": "float64_3 = float32_3", "share": 1.0, "rows": 60000, "bits": 60000.0}, {"kind": "equal", "formula": "float64_4 = float32_4", "share": 1.0, "rows": 60000, "bits": 60000.0}]}
+{"dataset": "uniform", "group": "control", "columns": 10, "rows": 60000, "shuffled": 1, "seconds": 14.775219440460205, "laws": []}
+{"dataset": "gas-price", "group": "fcb", "columns": 3, "rows": 60000, "shuffled": 0, "seconds": 0.5861525535583496, "laws": []}
+{"dataset": "gas-price", "group": "fcb", "columns": 3, "rows": 60000, "shuffled": 1, "seconds": 6.342398405075073, "laws": []}
+{"dataset": "jane-street", "group": "fcb", "columns": 16, "rows": 60000, "shuffled": 0, "seconds": 55.362996339797974, "laws": []}
+{"dataset": "jane-street", "group": "fcb", "columns": 16, "rows": 60000, "shuffled": 1, "seconds": 33.26784062385559, "laws": []}
+{"dataset": "nyc-taxi", "group": "fcb", "columns": 7, "rows": 60000, "shuffled": 0, "seconds": 14.590304374694824, "laws": []}
+{"dataset": "nyc-taxi", "group": "fcb", "columns": 7, "rows": 60000, "shuffled": 1, "seconds": 17.030815362930298, "laws": []}
+{"dataset": "phone-gyro", "group": "fcb", "columns": 3, "rows": 60000, "shuffled": 0, "seconds": 1.2711997032165527, "laws": []}
+{"dataset": "phone-gyro", "group": "fcb", "columns": 3, "rows": 60000, "shuffled": 1, "seconds": 0.6436834335327148, "laws": []}
+{"dataset": "solar-wind", "group": "fcb", "columns": 14, "rows": 60000, "shuffled": 0, "seconds": 27.87750506401062, "laws": [{"kind": "equal", "formula": "c05 = c00", "share": 0.9873166666666666, "rows": 60000, "bits": 60000.0}]}
+{"dataset": "solar-wind", "group": "fcb", "columns": 14, "rows": 60000, "shuffled": 1, "seconds": 40.249117851257324, "laws": []}
+{"dataset": "wesad-chest", "group": "fcb", "columns": 8, "rows": 60000, "shuffled": 0, "seconds": 11.357364654541016, "laws": []}
+{"dataset": "wesad-chest", "group": "fcb", "columns": 8, "rows": 60000, "shuffled": 1, "seconds": 19.859312772750854, "laws": []}
+{"dataset": "Binance-BTCUSDT", "group": "finance", "columns": 3, "rows": 60000, "shuffled": 0, "seconds": 1.2407946586608887, "laws": []}
+{"dataset": "Binance-BTCUSDT", "group": "finance", "columns": 3, "rows": 60000, "shuffled": 1, "seconds": 4.36743688583374, "laws": []}
+{"dataset": "Binance-ETHUSDT", "group": "finance", "columns": 3, "rows": 60000, "shuffled": 0, "seconds": 4.180117607116699, "laws": []}
+{"dataset": "Binance-ETHUSDT", "group": "finance", "columns": 3, "rows": 60000, "shuffled": 1, "seconds": 2.8147671222686768, "laws": []}
+{"dataset": "Autzen", "group": "lidar", "columns": 3, "rows": 60000, "shuffled": 0, "seconds": 0.5129129886627197, "laws": []}
+{"dataset": "Autzen", "group": "lidar", "columns": 3, "rows": 60000, "shuffled": 1, "seconds": 1.1523089408874512, "laws": []}
+{"dataset": "CHB-MIT", "group": "medical", "columns": 3, "rows": 60000, "shuffled": 0, "seconds": 3.882629632949829, "laws": []}
+{"dataset": "CHB-MIT", "group": "medical", "columns": 3, "rows": 60000, "shuffled": 1, "seconds": 3.158336877822876, "laws": []}
+{"dataset": "Sleep-EDF", "group": "medical", "columns": 3, "rows": 60000, "shuffled": 0, "seconds": 1.2789995670318604, "laws": []}
+{"dataset": "Sleep-EDF", "group": "medical", "columns": 3, "rows": 60000, "shuffled": 1, "seconds": 0.41203951835632324, "laws": []}
+{"dataset": "Brown", "group": "sdr", "columns": 3, "rows": 60000, "shuffled": 0, "seconds": 0.3035557270050049, "laws": []}
+{"dataset": "Brown", "group": "sdr", "columns": 3, "rows": 60000, "shuffled": 1, "seconds": 0.7936892509460449, "laws": []}
+{"dataset": "CESM-ATM", "group": "sdr", "columns": 10, "rows": 60000, "shuffled": 0, "seconds": 4.320228576660156, "laws": []}
+{"dataset": "CESM-ATM", "group": "sdr", "columns": 10, "rows": 60000, "shuffled": 1, "seconds": 17.500038385391235, "laws": []}
+{"dataset": "EXAALT-2869440", "group": "sdr", "columns": 6, "rows": 60000, "shuffled": 0, "seconds": 7.553300380706787, "laws": []}
+{"dataset": "EXAALT-2869440", "group": "sdr", "columns": 6, "rows": 60000, "shuffled": 1, "seconds": 10.892260074615479, "laws": []}
+{"dataset": "EXAALT-copper", "group": "sdr", "columns": 6, "rows": 60000, "shuffled": 0, "seconds": 4.388024091720581, "laws": []}
+{"dataset": "EXAALT-copper", "group": "sdr", "columns": 6, "rows": 60000, "shuffled": 1, "seconds": 6.181806325912476, "laws": []}
+{"dataset": "Hurricane", "group": "sdr", "columns": 13, "rows": 60000, "shuffled": 0, "seconds": 14.373130798339844, "laws": [{"kind": "function", "formula": "PRECIPf48.log10.bin.f32 = log10|PRECIPf48.bin.f32|", "share": 1.0, "rows": 56631, "bits": 875865.071056521}, {"kind": "function", "formula": "QRAINf48.log10.bin.f32 = log10|QRAINf48.bin.f32|", "share": 1.0, "rows": 55300, "bits": 871181.165764023}, {"kind": "function", "formula": "QGRAUPf48.log10.bin.f32 = log10|QGRAUPf48.bin.f32|", "share": 1.0, "rows": 54059, "bits": 849859.7519847974}, {"kind": "linear", "formula": "PRECIPf48.bin.f32 = 0.9999999982 * QGRAUPf48.bin.f32 + QSNOWf48.bin.f32 + QRAINf48.bin.f32", "share": 0.9980175438596491, "rows": 57000, "bits": 778712.8136766725}, {"kind": "function", "formula": "QCLOUDf48.log10.bin.f32 = log10|QCLOUDf48.bin.f32|", "share": 1.0, "rows": 5919, "bits": 72197.54554937256}]}
+{"dataset": "Hurricane", "group": "sdr", "columns": 13, "rows": 60000, "shuffled": 1, "seconds": 11.642638683319092, "laws": []}
+{"dataset": "Miranda", "group": "sdr", "columns": 7, "rows": 60000, "shuffled": 0, "seconds": 18.03628969192505, "laws": []}
+{"dataset": "Miranda", "group": "sdr", "columns": 7, "rows": 60000, "shuffled": 1, "seconds": 6.938594818115234, "laws": []}
+{"dataset": "NYX", "group": "sdr", "columns": 6, "rows": 60000, "shuffled": 0, "seconds": 8.12859845161438, "laws": []}
+{"dataset": "NYX", "group": "sdr", "columns": 6, "rows": 60000, "shuffled": 1, "seconds": 13.397462606430054, "laws": []}
+{"dataset": "UCI-air", "group": "sensors", "columns": 13, "rows": 9357, "shuffled": 0, "seconds": 5.5153703689575195, "laws": []}
+{"dataset": "UCI-air", "group": "sensors", "columns": 13, "rows": 9357, "shuffled": 1, "seconds": 22.02970552444458, "laws": []}
+{"dataset": "UCI-power", "group": "sensors", "columns": 7, "rows": 60000, "shuffled": 0, "seconds": 43.28734803199768, "laws": []}
+{"dataset": "UCI-power", "group": "sensors", "columns": 7, "rows": 60000, "shuffled": 1, "seconds": 5.84520149230957, "laws": [{"kind": "function", "formula": "ln|Sub_metering_3| = 2.302585093 * sqrt(Sub_metering_2)", "share": 0.7354175409148133, "rows": 4766, "bits": 879.1588951050977}]}
+{"dataset": "ECMWF-open", "group": "weather", "columns": 10, "rows": 60000, "shuffled": 0, "seconds": 22.054309368133545, "laws": []}
+{"dataset": "ECMWF-open", "group": "weather", "columns": 10, "rows": 60000, "shuffled": 1, "seconds": 20.337390899658203, "laws": []}
+{"dataset": "ERA5", "group": "weather", "columns": 20, "rows": 60000, "shuffled": 0, "seconds": 66.34491634368896, "laws": []}
+{"dataset": "ERA5", "group": "weather", "columns": 20, "rows": 60000, "shuffled": 1, "seconds": 29.57552170753479, "laws": []}
+{"dataset": "GFS", "group": "weather", "columns": 12, "rows": 60000, "shuffled": 0, "seconds": 15.544932842254639, "laws": []}
+{"dataset": "GFS", "group": "weather", "columns": 12, "rows": 60000, "shuffled": 1, "seconds": 21.140116214752197, "laws": []}

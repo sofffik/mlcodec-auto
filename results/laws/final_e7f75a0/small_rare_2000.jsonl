@@ -1,0 +1,27 @@
+{"kind": "rare", "seed": 2000, "n": 2000, "p": 0.1, "laws": [["total = a + b", 0.9495, 2000, true]]}
+{"kind": "rare", "seed": 2001, "n": 100, "p": 0.3, "laws": []}
+{"kind": "rare", "seed": 2002, "n": 300, "p": 0.3, "laws": [["total = a + b + c", 1.0, 300, true]]}
+{"kind": "rare", "seed": 2003, "n": 2000, "p": 0.3, "laws": [["total = a + b + c", 1.0, 2000, true]]}
+{"kind": "rare", "seed": 2004, "n": 100, "p": 0.5, "laws": [["total = a + b", 0.85, 100, true], ["total = a + b + c", 1.0, 100, true]]}
+{"kind": "rare", "seed": 2005, "n": 300, "p": 0.5, "laws": [["total = a + b + c", 1.0, 300, true]]}
+{"kind": "rare", "seed": 2006, "n": 2000, "p": 0.5, "laws": [["total = a + b + c", 1.0, 2000, true]]}
+{"kind": "rare", "seed": 2007, "n": 100, "p": 0.1, "laws": [["total = a + b", 0.96, 100, true]]}
+{"kind": "rare", "seed": 2008, "n": 300, "p": 0.1, "laws": [["total = a + b", 0.9633, 300, true]]}
+{"kind": "rare", "seed": 2009, "n": 2000, "p": 0.1, "laws": [["total = a + b", 0.951, 2000, true]]}
+{"kind": "rare", "seed": 2010, "n": 100, "p": 0.3, "laws": [["total = a + b", 0.92, 100, true]]}
+{"kind": "rare", "seed": 2011, "n": 300, "p": 0.3, "laws": [["total = a + b + c", 1.0, 300, true]]}
+{"kind": "rare", "seed": 2012, "n": 2000, "p": 0.3, "laws": [["total = a + b + c", 1.0, 2000, true]]}
+{"kind": "rare", "seed": 2013, "n": 100, "p": 0.5, "laws": [["total = a + b + c", 1.0, 100, true]]}
+{"kind": "rare", "seed": 2014, "n": 300, "p": 0.5, "laws": [["total = a + b + c", 1.0, 300, true]]}
+{"kind": "rare", "seed": 2015, "n": 2000, "p": 0.5, "laws": [["total = a + b + c", 1.0, 2000, true]]}
+{"kind": "rare", "seed": 2016, "n": 100, "p": 0.1, "laws": [["total = a + b", 0.98, 100, true]]}
+{"kind": "rare", "seed": 2017, "n": 300, "p": 0.1, "laws": [["total = a + b", 0.9467, 300, true]]}
+{"kind": "rare", "seed": 2018, "n": 2000, "p": 0.1, "laws": [["total = a + b", 0.945, 2000, true]]}
+{"kind": "rare", "seed": 2019, "n": 100, "p": 0.3, "laws": [["total = a + b", 0.87, 100, true]]}
+{"kind": "rare", "seed": 2020, "n": 300, "p": 0.3, "laws": [["total = a + b + c", 1.0, 300, true]]}
+{"kind": "rare", "seed": 2021, "n": 2000, "p": 0.3, "laws": [["total = a + b", 0.867, 2000, true]]}
+{"kind": "rare", "seed": 2022, "n": 100, "p": 0.5, "laws": [["total = a + b + c", 1.0, 100, true]]}
+{"kind": "rare", "seed": 2023, "n": 300, "p": 0.5, "laws": [["total = a + b + c", 1.0, 300, true]]}
+{"kind": "rare", "seed": 2024, "n": 2000, "p": 0.5, "laws": [["total = a + b + c", 1.0, 2000, true]]}
+{"kind": "rare", "seed": 2025, "n": 100, "p": 0.1, "laws": [["total = a + b", 0.95, 100, true]]}
+{"kind": "rare", "seed": 2026, "n": 300, "p": 0.1, "laws": [["total = a + b", 0.94, 300, true]]}

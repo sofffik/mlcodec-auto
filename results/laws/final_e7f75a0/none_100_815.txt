@@ -1,0 +1,6 @@
+  seed 816 missed [] | not planted [('c8 ~ c9', '0.98 24 bits l9')]
+  seed 817 missed [] | not planted [('c11 ~ c12', '0.90 28 bits l9')]
+  seed 823 missed [] | not planted [('c4 ~ c8', '0.96 14 bits l9')]
+  seed 826 missed [] | not planted [('c8 ~ c14', '0.98 21 bits l9')]
+  seed 829 missed [] | not planted [('c5 ~ c6', '0.96 17 bits l9')]
+none rows 100 spoil 0.00: found 0 of 0 | not planted: 0 exact, 5 noisy | on twins 0 | 9.4 s a table

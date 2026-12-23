@@ -1,0 +1,10 @@
+{"cols": 28, "rows": 35, "seed": 0, "sec": 26.5, "laws": [], "twin": 0}
+{"cols": 28, "rows": 34, "seed": 1, "sec": 28.0, "laws": [{"formula": "c24 = 0.1 * c26", "exact": true, "share": 0.824, "new_rows": 0.681, "bits": 23.9, "kinds": ["powers, 1 digit"]}], "twin": 0}
+{"cols": 28, "rows": 24, "seed": 2, "sec": 27.3, "laws": [], "twin": 0}
+{"cols": 28, "rows": 25, "seed": 3, "sec": 30.4, "laws": [], "twin": 0}
+{"cols": 28, "rows": 20, "seed": 4, "sec": 23.2, "laws": [], "twin": 0}
+{"cols": 28, "rows": 41, "seed": 5, "sec": 29.8, "laws": [], "twin": 0}
+{"cols": 28, "rows": 20, "seed": 6, "sec": 27.1, "laws": [], "twin": 0}
+{"cols": 28, "rows": 48, "seed": 7, "sec": 25.7, "laws": [{"formula": "c20 = 0.1 * c21", "exact": true, "share": 0.733, "new_rows": 0.631, "bits": 22.0, "kinds": ["powers, 1 digit"]}], "twin": 0}
+{"cols": 28, "rows": 42, "seed": 8, "sec": 29.0, "laws": [], "twin": 0}
+{"cols": 28, "rows": 39, "seed": 9, "sec": 28.2, "laws": [], "twin": 0}

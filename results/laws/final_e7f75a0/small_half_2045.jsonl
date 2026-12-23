@@ -1,0 +1,15 @@
+{"kind": "half", "seed": 2045, "n": 2000, "p": 0.1, "laws": [["b = -c + total", 0.51, 2000, true], ["c = total", 0.511, 2000, true]]}
+{"kind": "half", "seed": 2046, "n": 100, "p": 0.3, "laws": []}
+{"kind": "half", "seed": 2047, "n": 300, "p": 0.3, "laws": []}
+{"kind": "half", "seed": 2048, "n": 2000, "p": 0.3, "laws": [["b = -c + total", 0.5235, 2000, true]]}
+{"kind": "half", "seed": 2049, "n": 100, "p": 0.5, "laws": [["total = b + c", 0.63, 100, true]]}
+{"kind": "half", "seed": 2050, "n": 300, "p": 0.5, "laws": [["total = b + c", 0.55, 300, true]]}
+{"kind": "half", "seed": 2051, "n": 2000, "p": 0.5, "laws": [["b = -c + total", 0.524, 2000, true]]}
+{"kind": "half", "seed": 2052, "n": 100, "p": 0.1, "laws": [["total = c", 0.57, 100, true]]}
+{"kind": "half", "seed": 2053, "n": 300, "p": 0.1, "laws": [["total = b + c", 0.5533, 300, true]]}
+{"kind": "half", "seed": 2054, "n": 2000, "p": 0.1, "laws": [["b = -c + total", 0.5115, 2000, true]]}
+{"kind": "half", "seed": 2055, "n": 100, "p": 0.3, "laws": []}
+{"kind": "half", "seed": 2056, "n": 300, "p": 0.3, "laws": []}
+{"kind": "half", "seed": 2057, "n": 2000, "p": 0.3, "laws": [["b = -c + total", 0.513, 2000, true]]}
+{"kind": "half", "seed": 2058, "n": 100, "p": 0.5, "laws": [["b = -c + total", 0.52, 100, true]]}
+{"kind": "half", "seed": 2059, "n": 300, "p": 0.5, "laws": [["c = total", 0.55, 300, true]]}

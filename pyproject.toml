@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools>=61", "wheel", "ziglang; sys_platform == 'win32'"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mlcodec-auto"
+version = "0.5.0.dev0"
+description = "Equation discovery for people who must understand or check a numeric table: finds exact formulas between the columns"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = ["numpy>=1.22"]
+authors = [{ name = "Sofia Budman" }]
+license = { text = "PolyForm-Noncommercial-1.0.0; commercial use needs a written licence (see LICENSE.md)" }
+keywords = ["equation discovery", "symbolic regression", "data profiling", "functional relations", "laws", "tables", "minimum description length", "lossless compression", "floating-point"]
+classifiers = [
+    "License :: Free for non-commercial use",
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Science/Research",
+    "Intended Audience :: Developers",
+    "Topic :: Scientific/Engineering :: Mathematics",
+    "Topic :: Scientific/Engineering :: Information Analysis",
+    "Topic :: System :: Archiving :: Compression",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: C",
+    "Programming Language :: C++",
+]
+
+[project.urls]
+Homepage = "https://github.com/sofffik/mlcodec-auto"
+Documentation = "https://github.com/sofffik/mlcodec-auto/tree/HEAD/docs"
+Source = "https://github.com/sofffik/mlcodec-auto"
+Issues = "https://github.com/sofffik/mlcodec-auto/issues"
+Changes = "https://github.com/sofffik/mlcodec-auto/blob/HEAD/CHANGELOG.md"
+
+[tool.setuptools]
+packages = ["mlcodec_auto"]
+
+[tool.setuptools.package-data]
+mlcodec_auto = ["_lib/*"]

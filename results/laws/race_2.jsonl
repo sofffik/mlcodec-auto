@@ -1,0 +1,112 @@
+{"fam": "equal", "how": "4", "spoil": 0, "tool": "ours 5000", "sec": 6.668700933456421, "fail": null, "hit": true, "extra": 0, "text": ["y = a0   [equal; 100 % of 5000 rows; 5000 bits]"]}
+{"fam": "equal", "how": "4", "spoil": 0, "tool": "ours 120", "sec": 2.337508201599121, "fail": null, "hit": true, "extra": 0, "text": ["y = a0   [equal; 100 % of 120 rows; 120 bits]"]}
+{"fam": "equal", "how": "4", "spoil": 0, "tool": "tacle 120", "sec": 1.8991436958312988, "fail": null, "hit": true, "extra": 0, "text": ["Block(T1, (0:120, 0:1), float, vertical) = Block(T1, (0:120, 1:2), float, vertical)"]}
+{"fam": "equal", "how": "4", "spoil": 0, "tool": "virtual 5000", "sec": 5.199712038040161, "fail": null, "hit": true, "extra": 0, "text": ["a0 = -1.77636e-15 + 1*y", "y = -1.77636e-15 + 1*a0"]}
+{"fam": "affine", "how": "2", "spoil": 0, "tool": "ours 5000", "sec": 7.543281078338623, "fail": null, "hit": true, "extra": 0, "text": ["y = -0.368 * a0 - 34.85   [linear; 100 % of 2500 rows; 23868 bits]"]}
+{"fam": "affine", "how": "2", "spoil": 0, "tool": "ours 120", "sec": 2.048009157180786, "fail": null, "hit": true, "extra": 0, "text": ["y = -0.368 * a0 - 34.85   [linear; 100 % of 60 rows; 237 bits]"]}
+{"fam": "affine", "how": "2", "spoil": 0, "tool": "tacle 120", "sec": 1.1062593460083008, "fail": null, "hit": false, "extra": 0, "text": []}
+{"fam": "affine", "how": "2", "spoil": 0, "tool": "virtual 5000", "sec": 1.2056632041931152, "fail": null, "hit": true, "extra": 0, "text": ["a0 = -94.7012 + -2.71739*y", "y = -34.85 + -0.368*a0"]}
+{"fam": "affine", "how": "f64", "spoil": 0, "tool": "ours 5000", "sec": 4.567939043045044, "fail": null, "hit": true, "extra": 0, "text": ["y = -2.386 * a0 - 8.8   [linear; 100 % of 2500 rows; 26688 bits]"]}
+{"fam": "affine", "how": "f64", "spoil": 0, "tool": "ours 120", "sec": 3.3604438304901123, "fail": null, "hit": true, "extra": 0, "text": ["y = -2.386 * a0 - 8.8   [linear; 100 % of 60 rows; 269 bits]"]}
+{"fam": "affine", "how": "f64", "spoil": 0, "tool": "tacle 120", "sec": 0.3346405029296875, "fail": null, "hit": false, "extra": 0, "text": []}
+{"fam": "affine", "how": "f64", "spoil": 0, "tool": "virtual 5000", "sec": 0.9721221923828125, "fail": null, "hit": true, "extra": 0, "text": ["a0 = -3.68818 + -0.419111*y", "y = -8.8 + -2.386*a0"]}
+{"fam": "sum2", "how": "4", "spoil": 0, "tool": "ours 5000", "sec": 6.586606979370117, "fail": null, "hit": true, "extra": 0, "text": ["y = a0 + a1   [linear; 100 % of 2500 rows; 26704 bits]"]}
+{"fam": "sum2", "how": "4", "spoil": 0, "tool": "ours 120", "sec": 2.6318612098693848, "fail": null, "hit": true, "extra": 0, "text": ["y = a0 + a1   [linear; 100 % of 60 rows; 284 bits]"]}
+{"fam": "sum2", "how": "4", "spoil": 0, "tool": "tacle 120", "sec": 1.1560132503509521, "fail": null, "hit": true, "extra": 0, "text": ["Block(T1, (0:120, 1:2), float, vertical) = Block(T1, (0:120, 2:3), float, vertical) - Block(T1, (0:120, 0:1), float, vertical)"]}
+{"fam": "sum2", "how": "4", "spoil": 0, "tool": "virtual 5000", "sec": 0.2853717803955078, "fail": null, "hit": true, "extra": 0, "text": ["y = -7.10543e-15 + 1*a0 + 1*a1"]}
+{"fam": "diff2", "how": "2", "spoil": 0, "tool": "ours 5000", "sec": 5.800194501876831, "fail": null, "hit": true, "extra": 0, "text": ["a0 = a1 + y   [linear; 100 % of 2500 rows; 25666 bits]"]}
+{"fam": "diff2", "how": "2", "spoil": 0, "tool": "ours 120", "sec": 2.654679298400879, "fail": null, "hit": true, "extra": 0, "text": ["a0 = a1 + y   [linear; 100 % of 60 rows; 285 bits]"]}
+{"fam": "diff2", "how": "2", "spoil": 0, "tool": "tacle 120", "sec": 0.18999910354614258, "fail": null, "hit": true, "extra": 0, "text": ["Block(T1, (0:120, 2:3), float, vertical) = Block(T1, (0:120, 0:1), float, vertical) - Block(T1, (0:120, 1:2), float, vertical)"]}
+{"fam": "diff2", "how": "2", "spoil": 0, "tool": "virtual 5000", "sec": 0.4494149684906006, "fail": null, "hit": true, "extra": 0, "text": ["a0 = -4.26326e-14 + 1*a1 + 1*y", "y = 4.26326e-14 + 1*a0 + -1*a1"]}
+{"fam": "diff2", "how": "f64", "spoil": 0, "tool": "ours 5000", "sec": 4.970108985900879, "fail": null, "hit": true, "extra": 0, "text": ["a0 = a1 + y   [linear; 100 % of 2500 rows; 26704 bits]"]}
+{"fam": "diff2", "how": "f64", "spoil": 0, "tool": "ours 120", "sec": 4.556857347488403, "fail": null, "hit": true, "extra": 0, "text": ["a0 = a1 + y   [linear; 100 % of 60 rows; 285 bits]"]}
+{"fam": "diff2", "how": "f64", "spoil": 0, "tool": "tacle 120", "sec": 0.6430087089538574, "fail": null, "hit": true, "extra": 0, "text": ["Block(T1, (0:120, 2:3), float, vertical) = Block(T1, (0:120, 0:1), float, vertical) - Block(T1, (0:120, 1:2), float, vertical)"]}
+{"fam": "diff2", "how": "f64", "spoil": 0, "tool": "virtual 5000", "sec": 2.525148868560791, "fail": null, "hit": true, "extra": 0, "text": ["a0 = 1.77636e-15 + 1*a1 + 1*y"]}
+{"fam": "sum3-6", "how": "4", "spoil": 0, "tool": "ours 5000", "sec": 11.207868814468384, "fail": null, "hit": true, "extra": 0, "text": ["a2 = a0 + a1 + a3 - y   [linear; 100 % of 2500 rows; 26666 bits]"]}
+{"fam": "sum3-6", "how": "4", "spoil": 0, "tool": "ours 120", "sec": 3.527390241622925, "fail": null, "hit": false, "extra": 0, "text": []}
+{"fam": "sum3-6", "how": "4", "spoil": 0, "tool": "tacle 120", "sec": 0.3742499351501465, "fail": null, "hit": false, "extra": 0, "text": []}
+{"fam": "sum3-6", "how": "4", "spoil": 0, "tool": "virtual 5000", "sec": 1.8550448417663574, "fail": null, "hit": false, "extra": 0, "text": []}
+{"fam": "product", "how": "2", "spoil": 0, "tool": "ours 5000", "sec": 8.764805316925049, "fail": null, "hit": true, "extra": 0, "text": ["y = a0 * a1   [power; 100 % of 2500 rows; 20143 bits]"]}
+{"fam": "product", "how": "2", "spoil": 0, "tool": "ours 120", "sec": 2.562288761138916, "fail": null, "hit": true, "extra": 0, "text": ["y = a0 * a1   [power; 100 % of 60 rows; 284 bits]"]}
+{"fam": "product", "how": "2", "spoil": 0, "tool": "tacle 120", "sec": 0.5862777233123779, "fail": null, "hit": true, "extra": 0, "text": ["Block(T1, (0:120, 2:3), float, vertical) = Block(T1, (0:120, 0:1), float, vertical) * Block(T1, (0:120, 1:2), float, vertical)"]}
+{"fam": "product", "how": "2", "spoil": 0, "tool": "virtual 5000", "sec": 1.7504143714904785, "fail": null, "hit": false, "extra": 0, "text": []}
+{"fam": "product", "how": "f64", "spoil": 0, "tool": "ours 5000", "sec": 7.960132122039795, "fail": null, "hit": true, "extra": 0, "text": ["|y| = a0 * a1   [power; 100 % of 2500 rows; 26703 bits]"]}
+{"fam": "product", "how": "f64", "spoil": 0, "tool": "ours 120", "sec": 2.738130807876587, "fail": null, "hit": true, "extra": 0, "text": ["|y| = a0 * a1   [power; 100 % of 60 rows; 284 bits]"]}
+{"fam": "product", "how": "f64", "spoil": 0, "tool": "tacle 120", "sec": 1.2451555728912354, "fail": null, "hit": true, "extra": 0, "text": ["Block(T1, (0:120, 2:3), float, vertical) = Block(T1, (0:120, 0:1), float, vertical) * Block(T1, (0:120, 1:2), float, vertical)"]}
+{"fam": "product", "how": "f64", "spoil": 0, "tool": "virtual 5000", "sec": 1.7571194171905518, "fail": null, "hit": false, "extra": 0, "text": []}
+{"fam": "ratio", "how": "4", "spoil": 0, "tool": "ours 5000", "sec": 7.493318319320679, "fail": null, "hit": true, "extra": 0, "text": ["|a0| = a1 * y   [power; 100 % of 2500 rows; 26703 bits]"]}
+{"fam": "ratio", "how": "4", "spoil": 0, "tool": "ours 120", "sec": 3.0047504901885986, "fail": null, "hit": true, "extra": 0, "text": ["|a0| = a1 * y   [power; 100 % of 60 rows; 284 bits]"]}
+{"fam": "ratio", "how": "4", "spoil": 0, "tool": "tacle 120", "sec": 0.4655954837799072, "fail": null, "hit": true, "extra": 0, "text": ["Block(T1, (0:120, 0:1), float, vertical) = Block(T1, (0:120, 1:2), float, vertical) * Block(T1, (0:120, 2:3), float, vertical)"]}
+{"fam": "ratio", "how": "4", "spoil": 0, "tool": "virtual 5000", "sec": 1.2444322109222412, "fail": null, "hit": false, "extra": 0, "text": []}
+{"fam": "power", "how": "2", "spoil": 0, "tool": "ours 5000", "sec": 5.885977268218994, "fail": null, "hit": true, "extra": 0, "text": ["y = 6.287352023 * a0^0.75 * a1   [power; 100 % of 2500 rows; 22321 bits]"]}
+{"fam": "power", "how": "2", "spoil": 0, "tool": "ours 120", "sec": 1.8233389854431152, "fail": null, "hit": true, "extra": 0, "text": ["y = 6.287352023 * a0^0.75 * a1   [power; 100 % of 60 rows; 244 bits]"]}
+{"fam": "power", "how": "2", "spoil": 0, "tool": "tacle 120", "sec": 0.29039645195007324, "fail": null, "hit": false, "extra": 0, "text": []}
+{"fam": "power", "how": "2", "spoil": 0, "tool": "virtual 5000", "sec": 1.1636574268341064, "fail": null, "hit": false, "extra": 0, "text": []}
+{"fam": "power", "how": "f64", "spoil": 0, "tool": "ours 5000", "sec": 6.214278697967529, "fail": null, "hit": true, "extra": 0, "text": ["y = 6.907258192 * a0^0.5 * a1   [power; 100 % of 2500 rows; 26663 bits]"]}
+{"fam": "power", "how": "f64", "spoil": 0, "tool": "ours 120", "sec": 2.1673755645751953, "fail": null, "hit": true, "extra": 0, "text": ["y = 6.907258192 * a0^0.5 * a1   [power; 100 % of 60 rows; 244 bits]"]}
+{"fam": "power", "how": "f64", "spoil": 0, "tool": "tacle 120", "sec": 0.6458122730255127, "fail": null, "hit": false, "extra": 0, "text": []}
+{"fam": "power", "how": "f64", "spoil": 0, "tool": "virtual 5000", "sec": 1.591700553894043, "fail": null, "hit": false, "extra": 0, "text": []}
+{"fam": "hypot", "how": "4", "spoil": 0, "tool": "ours 5000", "sec": 5.205847978591919, "fail": null, "hit": true, "extra": 0, "text": ["y^2 = a0^2 + a1^2   [squares; 100 % of 2500 rows; 26703 bits]"]}
+{"fam": "hypot", "how": "4", "spoil": 0, "tool": "ours 120", "sec": 1.9046170711517334, "fail": null, "hit": true, "extra": 0, "text": ["y^2 = 0.9999995 * a0^2 + a1^2   [squares; 100 % of 60 rows; 252 bits]"]}
+{"fam": "hypot", "how": "4", "spoil": 0, "tool": "tacle 120", "sec": 0.4968428611755371, "fail": null, "hit": false, "extra": 0, "text": []}
+{"fam": "hypot", "how": "4", "spoil": 0, "tool": "virtual 5000", "sec": 1.6752002239227295, "fail": null, "hit": false, "extra": 0, "text": []}
+{"fam": "log", "how": "2", "spoil": 0, "tool": "ours 5000", "sec": 3.905935525894165, "fail": null, "hit": true, "extra": 0, "text": ["y = log10|a0|   [function; 100 % of 2500 rows; 16847 bits]"]}
+{"fam": "log", "how": "2", "spoil": 0, "tool": "ours 120", "sec": 3.2625486850738525, "fail": null, "hit": true, "extra": 0, "text": ["y = log10|a0|   [function; 100 % of 60 rows; 249 bits]"]}
+{"fam": "log", "how": "2", "spoil": 0, "tool": "tacle 120", "sec": 0.8012542724609375, "fail": null, "hit": false, "extra": 0, "text": []}
+{"fam": "log", "how": "2", "spoil": 0, "tool": "virtual 5000", "sec": 1.4963140487670898, "fail": null, "hit": false, "extra": 0, "text": []}
+{"fam": "log", "how": "f64", "spoil": 0, "tool": "ours 5000", "sec": 3.6283297538757324, "fail": null, "hit": true, "extra": 0, "text": ["y = log10|a0|   [function; 100 % of 2500 rows; 26692 bits]"]}
+{"fam": "log", "how": "f64", "spoil": 0, "tool": "ours 120", "sec": 1.7502703666687012, "fail": null, "hit": true, "extra": 0, "text": ["y = log10|a0|   [function; 100 % of 60 rows; 273 bits]"]}
+{"fam": "log", "how": "f64", "spoil": 0, "tool": "tacle 120", "sec": 0.20306944847106934, "fail": null, "hit": false, "extra": 0, "text": []}
+{"fam": "log", "how": "f64", "spoil": 0, "tool": "virtual 5000", "sec": 0.3831503391265869, "fail": null, "hit": false, "extra": 0, "text": []}
+{"fam": "exp", "how": "4", "spoil": 0, "tool": "ours 5000", "sec": 5.617655515670776, "fail": null, "hit": true, "extra": 0, "text": ["a0 = ln|y|   [function; 100 % of 2500 rows; 26726 bits]"]}
+{"fam": "exp", "how": "4", "spoil": 0, "tool": "ours 120", "sec": 1.6594963073730469, "fail": null, "hit": true, "extra": 0, "text": ["a0 = 0.999997 * ln|y| + 9e-06   [function; 100 % of 60 rows; 234 bits]"]}
+{"fam": "exp", "how": "4", "spoil": 0, "tool": "tacle 120", "sec": 0.8060576915740967, "fail": null, "hit": false, "extra": 0, "text": []}
+{"fam": "exp", "how": "4", "spoil": 0, "tool": "virtual 5000", "sec": 1.0530803203582764, "fail": null, "hit": false, "extra": 0, "text": []}
+{"fam": "square", "how": "2", "spoil": 0, "tool": "ours 5000", "sec": 10.523483991622925, "fail": null, "hit": true, "extra": 0, "text": ["y = a0^2   [power; 100 % of 2500 rows; 21044 bits]"]}
+{"fam": "square", "how": "2", "spoil": 0, "tool": "ours 120", "sec": 3.4493095874786377, "fail": null, "hit": true, "extra": 0, "text": ["y = a0^2   [power; 100 % of 60 rows; 291 bits]"]}
+{"fam": "square", "how": "2", "spoil": 0, "tool": "tacle 120", "sec": 0.6665098667144775, "fail": null, "hit": false, "extra": 0, "text": []}
+{"fam": "square", "how": "2", "spoil": 0, "tool": "virtual 5000", "sec": 0.47345471382141113, "fail": null, "hit": true, "extra": 0, "text": ["a0 = 25.2366 + 0.00990234*y"]}
+{"fam": "square", "how": "f64", "spoil": 0, "tool": "ours 5000", "sec": 4.8135950565338135, "fail": null, "hit": true, "extra": 0, "text": ["y = a0^2   [power; 100 % of 2500 rows; 26726 bits]"]}
+{"fam": "square", "how": "f64", "spoil": 0, "tool": "ours 120", "sec": 3.3413825035095215, "fail": null, "hit": true, "extra": 0, "text": ["y = a0^2   [power; 100 % of 60 rows; 307 bits]"]}
+{"fam": "square", "how": "f64", "spoil": 0, "tool": "tacle 120", "sec": 1.0298078060150146, "fail": null, "hit": false, "extra": 0, "text": []}
+{"fam": "square", "how": "f64", "spoil": 0, "tool": "virtual 5000", "sec": 2.697066307067871, "fail": null, "hit": false, "extra": 0, "text": []}
+{"fam": "root", "how": "4", "spoil": 0, "tool": "ours 5000", "sec": 6.816729545593262, "fail": null, "hit": true, "extra": 0, "text": ["a0 = y^2   [power; 100 % of 2500 rows; 26726 bits]"]}
+{"fam": "root", "how": "4", "spoil": 0, "tool": "ours 120", "sec": 1.662438154220581, "fail": null, "hit": true, "extra": 0, "text": ["a0 = y^2   [power; 100 % of 60 rows; 307 bits]"]}
+{"fam": "root", "how": "4", "spoil": 0, "tool": "tacle 120", "sec": 0.35945725440979004, "fail": null, "hit": false, "extra": 0, "text": []}
+{"fam": "root", "how": "4", "spoil": 0, "tool": "virtual 5000", "sec": 1.687711238861084, "fail": null, "hit": false, "extra": 0, "text": []}
+{"fam": "inverse", "how": "2", "spoil": 0, "tool": "ours 5000", "sec": 6.5410356521606445, "fail": null, "hit": false, "extra": 0, "text": []}
+{"fam": "inverse", "how": "2", "spoil": 0, "tool": "ours 120", "sec": 2.4593937397003174, "fail": null, "hit": false, "extra": 0, "text": []}
+{"fam": "inverse", "how": "2", "spoil": 0, "tool": "tacle 120", "sec": 0.7116718292236328, "fail": null, "hit": false, "extra": 0, "text": []}
+{"fam": "inverse", "how": "2", "spoil": 0, "tool": "virtual 5000", "sec": 0.9734210968017578, "fail": null, "hit": true, "extra": 0, "text": ["y = 0.0294642 + -0.000175799*a0"]}
+{"fam": "inverse", "how": "f64", "spoil": 0, "tool": "ours 5000", "sec": 6.628236770629883, "fail": null, "hit": true, "extra": 0, "text": ["a0 = 1 / y   [power; 100 % of 2500 rows; 26726 bits]"]}
+{"fam": "inverse", "how": "f64", "spoil": 0, "tool": "ours 120", "sec": 1.7510707378387451, "fail": null, "hit": true, "extra": 0, "text": ["a0 = 1 / y   [power; 100 % of 60 rows; 307 bits]"]}
+{"fam": "inverse", "how": "f64", "spoil": 0, "tool": "tacle 120", "sec": 0.7991933822631836, "fail": null, "hit": false, "extra": 0, "text": []}
+{"fam": "inverse", "how": "f64", "spoil": 0, "tool": "virtual 5000", "sec": 2.5625247955322266, "fail": null, "hit": false, "extra": 0, "text": []}
+{"fam": "none", "how": 2, "spoil": 0, "tool": "ours 5000", "sec": 5.90284276008606, "fail": null, "hit": false, "extra": 0, "text": []}
+{"fam": "none", "how": 2, "spoil": 0, "tool": "ours 120", "sec": 4.179028034210205, "fail": null, "hit": false, "extra": 0, "text": []}
+{"fam": "none", "how": 2, "spoil": 0, "tool": "tacle 120", "sec": 1.1033799648284912, "fail": null, "hit": false, "extra": 0, "text": []}
+{"fam": "none", "how": 2, "spoil": 0, "tool": "virtual 5000", "sec": 0.3735496997833252, "fail": null, "hit": false, "extra": 0, "text": []}
+{"fam": "none", "how": 6, "spoil": 0, "tool": "ours 5000", "sec": 8.840888738632202, "fail": null, "hit": false, "extra": 0, "text": []}
+{"fam": "none", "how": 6, "spoil": 0, "tool": "ours 120", "sec": 2.493159770965576, "fail": null, "hit": false, "extra": 0, "text": []}
+{"fam": "none", "how": 6, "spoil": 0, "tool": "tacle 120", "sec": 0.5550246238708496, "fail": null, "hit": false, "extra": 0, "text": []}
+{"fam": "none", "how": 6, "spoil": 0, "tool": "virtual 5000", "sec": 0.8481743335723877, "fail": null, "hit": false, "extra": 0, "text": []}
+{"fam": "none", "how": 10, "spoil": 0, "tool": "ours 5000", "sec": 4.464154005050659, "fail": null, "hit": false, "extra": 0, "text": []}
+{"fam": "none", "how": 10, "spoil": 0, "tool": "ours 120", "sec": 2.853606700897217, "fail": null, "hit": false, "extra": 0, "text": []}
+{"fam": "none", "how": 10, "spoil": 0, "tool": "tacle 120", "sec": 0.24054861068725586, "fail": null, "hit": false, "extra": 0, "text": []}
+{"fam": "none", "how": 10, "spoil": 0, "tool": "virtual 5000", "sec": 1.7935259342193604, "fail": null, "hit": false, "extra": 0, "text": []}
+{"fam": "none", "how": 14, "spoil": 0, "tool": "ours 5000", "sec": 8.806468725204468, "fail": null, "hit": false, "extra": 0, "text": []}
+{"fam": "none", "how": 14, "spoil": 0, "tool": "ours 120", "sec": 1.338000774383545, "fail": null, "hit": false, "extra": 0, "text": []}
+{"fam": "none", "how": 14, "spoil": 0, "tool": "tacle 120", "sec": 0.21903634071350098, "fail": null, "hit": false, "extra": 0, "text": []}
+{"fam": "none", "how": 14, "spoil": 0, "tool": "virtual 5000", "sec": 0.15097475051879883, "fail": null, "hit": false, "extra": 0, "text": []}
+{"fam": "none", "how": 18, "spoil": 0, "tool": "ours 5000", "sec": 9.08595609664917, "fail": null, "hit": false, "extra": 0, "text": []}
+{"fam": "none", "how": 18, "spoil": 0, "tool": "ours 120", "sec": 2.2801945209503174, "fail": null, "hit": false, "extra": 0, "text": []}
+{"fam": "none", "how": 18, "spoil": 0, "tool": "tacle 120", "sec": 0.7404911518096924, "fail": null, "hit": false, "extra": 0, "text": []}
+{"fam": "none", "how": 18, "spoil": 0, "tool": "virtual 5000", "sec": 1.8332412242889404, "fail": null, "hit": false, "extra": 0, "text": []}
+{"fam": "none", "how": 22, "spoil": 0, "tool": "ours 5000", "sec": 4.501068115234375, "fail": null, "hit": false, "extra": 0, "text": []}
+{"fam": "none", "how": 22, "spoil": 0, "tool": "ours 120", "sec": 0.5358221530914307, "fail": null, "hit": false, "extra": 0, "text": []}
+{"fam": "none", "how": 22, "spoil": 0, "tool": "tacle 120", "sec": 0.6152124404907227, "fail": null, "hit": false, "extra": 0, "text": []}
+{"fam": "none", "how": 22, "spoil": 0, "tool": "virtual 5000", "sec": 0.19708633422851562, "fail": null, "hit": false, "extra": 0, "text": []}
+{"fam": "none", "how": 26, "spoil": 0, "tool": "ours 5000", "sec": 7.116347551345825, "fail": null, "hit": false, "extra": 0, "text": []}
+{"fam": "none", "how": 26, "spoil": 0, "tool": "ours 120", "sec": 1.2867887020111084, "fail": null, "hit": false, "extra": 0, "text": []}
+{"fam": "none", "how": 26, "spoil": 0, "tool": "tacle 120", "sec": 0.9536962509155273, "fail": null, "hit": false, "extra": 0, "text": []}
+{"fam": "none", "how": 26, "spoil": 0, "tool": "virtual 5000", "sec": 0.451190710067749, "fail": null, "hit": false, "extra": 0, "text": []}
