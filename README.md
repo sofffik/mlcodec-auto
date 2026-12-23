@@ -5,7 +5,7 @@ Some of its columns are computed from others, by formulas that nobody wrote down
 
 mlcodec-auto is an equation-discovery tool for people who must understand or check a numeric table: it finds exact formulas between the columns, without a list of known laws. It does not find every formula, and it is not for noisy trends: see [Limits](#limits).
 
-Python 3.9+ · runs on the CPU, no graphics card needed · needs only numpy · C and C++ inside · alpha version · free for noncommercial use
+Python 3.9+ · runs on the CPU, no graphics card needed · needs only numpy · C and C++ inside · alpha version · free for noncommercial use · by [Sofia Budman](https://github.com/sofffik)
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/laws-dark.svg"><img alt="Four laws found by the program, drawn on the data: Kepler's third law for asteroids, radius and temperature of stars, binding energy of nuclei, haematocrit" src="docs/images/laws-light.svg" width="920"></picture>
 
