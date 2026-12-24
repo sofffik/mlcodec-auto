@@ -10,13 +10,10 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        include:                     # Python 3.9 is no longer built for the newest Ubuntu or for Apple processors
-          - {os: ubuntu-24.04, python: "3.9"}
-          - {os: ubuntu-latest, python: "3.13"}
-          - {os: macos-15-intel, python: "3.9"}
-          - {os: macos-15, python: "3.13"}        # macos-latest got no machine twice; macos-15 is the Apple-processor image the other repositories use
-          - {os: windows-latest, python: "3.9"}
-          - {os: windows-latest, python: "3.13"}
+        # Python 3.9 is no longer built for the newest Ubuntu or for Apple processors.
+        # GitHub is short of Apple machines and cancels a job that gets none within 15 minutes, so a push does not wait for one.
+        # Started by hand (before a release), the tests also run on Apple (macos-15).
+        include: ${{ fromJSON(github.event_name == 'workflow_dispatch' && '[{"os":"ubuntu-24.04","python":"3.9"}, {"os":"ubuntu-latest","python":"3.13"}, {"os":"macos-15-intel","python":"3.9"}, {"os":"windows-latest","python":"3.9"}, {"os":"windows-latest","python":"3.13"}, {"os":"macos-15","python":"3.13"}]' || '[{"os":"ubuntu-24.04","python":"3.9"}, {"os":"ubuntu-latest","python":"3.13"}, {"os":"macos-15-intel","python":"3.9"}, {"os":"windows-latest","python":"3.9"}, {"os":"windows-latest","python":"3.13"}]') }}
     timeout-minutes: 30
     runs-on: ${{ matrix.os }}
     defaults:
