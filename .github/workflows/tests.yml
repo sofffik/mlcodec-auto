@@ -1,0 +1,38 @@
+name: tests
+on:
+  push: {branches: [main]}
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  tests:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, macos-latest, windows-latest]
+        python: ["3.9", "3.13"]
+    timeout-minutes: 30
+    runs-on: ${{ matrix.os }}
+    defaults:
+      run:
+        shell: bash
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+      - name: install as a stranger would
+        run: |
+          if [ "$RUNNER_OS" = Windows ]; then pip install ziglang; fi
+          pip install .
+      - name: the installed package, away from the source tree
+        run: |
+          cd "$RUNNER_TEMP"
+          python -c "import numpy as np, mlcodec_auto as ma; g = np.random.default_rng(1); a, b = np.round(g.uniform(1, 9, (2, 500)), 2); L = ma.laws(dict(a=a, b=b, y=np.round(a + b, 2))); print(L[0]); assert L[0].formula == 'y = a + b'"
+      - name: examples
+        run: for e in examples/*.py; do python "$e"; done
+      - name: tests
+        run: |
+          python build_lib.py
+          for t in find api forms rules rules_damage laws same; do python tests/test_$t.py; done
