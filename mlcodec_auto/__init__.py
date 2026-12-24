@@ -21,7 +21,7 @@ from . import _core
 from ._find import Grid, find
 from ._laws import Law, laws, series_laws
 
-__version__ = "0.5.0.dev0"
+__version__ = "0.5.0"
 __all__ = ["compress", "decompress", "analyze", "describe", "find", "Grid", "laws", "series_laws", "Law", "Structure"]
 
 

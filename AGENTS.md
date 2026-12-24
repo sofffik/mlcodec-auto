@@ -17,7 +17,7 @@ reports more of them); text columns and dependencies between keys (a data profil
 pip install git+https://github.com/sofffik/mlcodec-auto
 ```
 
-Python 3.9 or later. Linux and macOS need gcc or clang with C++17 (macOS: tested on Intel with Python 3.9). On Windows pip fetches a compiler and the first
+Python 3.9 or later. Linux and macOS need gcc or clang with C++17 (macOS: tested with Python 3.9 on Intel and 3.13 on Apple processors). On Windows pip fetches a compiler and the first
 installation takes several minutes: do not stop it.
 
 ```python

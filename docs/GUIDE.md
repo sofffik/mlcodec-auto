@@ -14,7 +14,7 @@ One line. The only package it needs is numpy, and pip brings it. A small part is
 |---|---|
 | Windows, 64 bit | nothing: pip fetches a compiler (`ziglang`, about 80 MB) for the build. The first installation takes several minutes (9 on our laptop) |
 | Linux | gcc or clang with C++17 (`sudo apt install g++`), and git |
-| macOS | the command line tools (`xcode-select --install`). Tested on an Intel Mac with Python 3.9 |
+| macOS | the command line tools (`xcode-select --install`). Tested with Python 3.9 on an Intel processor and 3.13 on an Apple one |
 
 Python 3.9 or later. It runs **on the processor (CPU)**; no graphics card is needed, and none is used.
 

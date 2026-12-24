@@ -24,7 +24,7 @@ git clone https://github.com/sofffik/mlcodec-auto
 python mlcodec-auto/examples/find_laws.py
 ```
 
-[Tested on GitHub](https://github.com/sofffik/mlcodec-auto/actions/workflows/tests.yml) with Python 3.9 and 3.13 on Linux and Windows, and with Python 3.9 on an Intel Mac.
+[Tested on GitHub](https://github.com/sofffik/mlcodec-auto/actions/workflows/tests.yml) with Python 3.9 and 3.13 on Linux, Windows and macOS (3.9 on an Intel processor, 3.13 on an Apple one).
 
 The example makes a table of 500 rows (width, height, price, area, diagonal, cost), rounds the numbers and gives them to `ma.laws(table)`. It prints:
 

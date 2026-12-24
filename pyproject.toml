@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "mlcodec-auto"
-version = "0.5.0.dev0"
+version = "0.5.0"
 description = "Equation discovery for people who must understand or check a numeric table: finds exact formulas between the columns"
 readme = "README.md"
 requires-python = ">=3.9"

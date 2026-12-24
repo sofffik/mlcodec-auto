@@ -1,6 +1,6 @@
 # Changes
 
-## 0.5.0 (in work)
+## 0.5.0 (2026-12-24)
 
 - `laws(table)` and `series_laws(x)`: the search for laws between columns and in a series.
 - The judge of the laws is written in C++ and works on several threads; a plain Python version is kept and compared with it in the tests.
@@ -14,3 +14,5 @@
 - `decompress`: `max_bytes` holds for sets of arrays too.
 - `find(values)`: the grid behind numbers, without a blob.
 - The byte format of `compress` is version 6 and may still change.
+- Tests on GitHub on Linux, Windows and macOS.
+- Companies can evaluate the package free for 60 days, see [COMMERCIAL.md](COMMERCIAL.md).
