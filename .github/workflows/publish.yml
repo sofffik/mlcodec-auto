@@ -1,0 +1,72 @@
+name: publish
+
+# Runs only for a tag v* or by hand. PyPI accepts the upload only from the environment `pypi` of this repository,
+# through trusted publishing; no token is stored here.
+on:
+  push:
+    tags: ["v*"]
+  workflow_dispatch: {}
+
+permissions:
+  contents: read
+
+jobs:
+  sdist:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: build the source distribution
+        run: |
+          python -m pip install --upgrade pip build twine
+          python -m build --sdist
+          python -m twine check dist/*
+      - name: the sdist must carry what pip needs to compile
+        run: |
+          set -e
+          tar -tzf dist/*.tar.gz > files.txt
+          grep -q 'build_lib.py' files.txt
+          grep -q 'src_c/fdlj.cpp' files.txt
+          ! grep -qE '\.(dll|so|dylib|lib|pdb)$' files.txt
+          echo "sdist contents checked"
+      - name: install it from scratch and run an example
+        # From /tmp: started in the checkout, Python would import the source folder instead of the installed package.
+        run: |
+          python -m venv /tmp/v
+          /tmp/v/bin/python -m pip install --upgrade pip
+          /tmp/v/bin/python -m pip install --no-cache-dir dist/*.tar.gz
+          cd /tmp
+          /tmp/v/bin/python "$GITHUB_WORKSPACE/.github/wheel_check.py"
+          /tmp/v/bin/python "$GITHUB_WORKSPACE/examples/find_laws.py"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: sdist
+          path: dist/*.tar.gz
+
+  wheels:
+    uses: ./.github/workflows/wheels.yml
+
+  publish:
+    needs: [sdist, wheels]
+    runs-on: ubuntu-latest
+    environment: pypi
+    permissions:
+      id-token: write
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: sdist
+          path: dist
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: wheel-*
+          path: dist
+          merge-multiple: true
+      - name: one source package and five wheels
+        run: |
+          ls -la dist
+          test "$(ls dist/*.whl | wc -l)" = 5
+          test "$(ls dist/*.tar.gz | wc -l)" = 1
+      - uses: pypa/gh-action-pypi-publish@release/v1

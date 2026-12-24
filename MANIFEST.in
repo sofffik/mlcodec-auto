@@ -2,7 +2,7 @@
 # Built libraries do not belong in it.
 include build_lib.py
 recursive-include src_c *.c *.cpp *.h
-include LICENSE.md README.md CHANGELOG.md CITATION.cff SECURITY.md CONTRIBUTING.md
+include LICENSE.md COMMERCIAL.md README.md CHANGELOG.md CITATION.cff SECURITY.md CONTRIBUTING.md
 recursive-include docs *.md *.svg *.py *.json
 recursive-include tests *.py
 recursive-include examples *.py

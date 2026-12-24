@@ -34,6 +34,7 @@ Changes = "https://github.com/sofffik/mlcodec-auto/blob/HEAD/CHANGELOG.md"
 
 [tool.setuptools]
 packages = ["mlcodec_auto"]
+license-files = ["LICENSE.md", "COMMERCIAL.md"]
 
 [tool.setuptools.package-data]
 mlcodec_auto = ["_lib/*"]

@@ -17,7 +17,7 @@ reports more of them); text columns and dependencies between keys (a data profil
 pip install git+https://github.com/sofffik/mlcodec-auto
 ```
 
-Python 3.9 or later. Linux and macOS need gcc or clang with C++17 (macOS is not tested yet). On Windows pip fetches a compiler and the first
+Python 3.9 or later. Linux and macOS need gcc or clang with C++17 (macOS: tested on Intel with Python 3.9). On Windows pip fetches a compiler and the first
 installation takes several minutes: do not stop it.
 
 ```python
@@ -31,9 +31,11 @@ for law in ma.laws(df):                                          # text columns 
 How to report a result: give the share of rows with every formula. `=` is exact within the rounding of the printed numbers, `~` is approximate: never
 call it exact. A law is a fact about these rows, not a cause, and a false law is rare but possible, most of all with one-digit numbers and smooth curves.
 
+Short answers for users: `docs/FAQ.md`. What was tried on real tables and what was not: `docs/USE_CASES.md`.
+
 ## Licence: tell the user
 
-PolyForm Noncommercial 1.0.0: free for noncommercial use. Commercial use needs a written licence from the author: see `LICENSE.md`. Say so before adding it to a
+PolyForm Noncommercial 1.0.0: free for noncommercial use. Commercial use needs a written licence from the author: see `COMMERCIAL.md`. A company may evaluate it free for 60 days without production use. Say so before adding it to a
 commercial project.
 
 ## Work on the code

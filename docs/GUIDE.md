@@ -14,7 +14,7 @@ One line. The only package it needs is numpy, and pip brings it. A small part is
 |---|---|
 | Windows, 64 bit | nothing: pip fetches a compiler (`ziglang`, about 80 MB) for the build. The first installation takes several minutes (9 on our laptop) |
 | Linux | gcc or clang with C++17 (`sudo apt install g++`), and git |
-| macOS | the command line tools (`xcode-select --install`). Not yet tried by us |
+| macOS | the command line tools (`xcode-select --install`). Tested on an Intel Mac with Python 3.9 |
 
 Python 3.9 or later. It runs **on the processor (CPU)**; no graphics card is needed, and none is used.
 
@@ -84,15 +84,7 @@ Columns cost more than rows: the search looks at most at some thousand rows, the
 
 ## 7. Where it fits
 
-| field | question | status | evidence |
-|---|---|---|---|
-| Astronomy, space weather | which columns of a catalogue are computed from which | verified | [tables and laws](RESULTS.md) |
-| Physics, chemistry | constants and unit factors behind a table | verified | [RESULTS.md](RESULTS.md) |
-| Genetics, medicine | derived columns, unit conversions, totals | verified; not for decisions about patients | [RESULTS.md](RESULTS.md) |
-| Sensors, energy, machines | balances, geometry, power factors | verified | [RESULTS.md](RESULTS.md) |
-| Spreadsheets | formulas that were lost when values were pasted | verified, but Auto-Relate reports more of them | [RESULTS.md](RESULTS.md#spreadsheets-the-real-ar-benchmark) |
-| Accounts, invoices | totals that do not add up | plausible: these are sums and products; tried on made-up orders only | [examples/orders.py](../examples/orders.py) |
-| Noisy relations | a trend, a prediction | not suitable: use regression, or PySR | |
+On exact formulas between numeric columns, not on noisy trends. [USE_CASES.md](USE_CASES.md) goes field by field: what was verified on real tables, what is only plausible, and what to use instead.
 
 ## 8. When something is odd
 
@@ -108,12 +100,4 @@ Columns cost more than rows: the search looks at most at some thousand rows, the
 
 ## 9. Questions
 
-**Does it use the GPU?** No. Neither the search nor the lossless coding of the package uses a graphics card. A separate study in [RESULTS_CODING.md](RESULTS_CODING.md) measured what a card could bring for the coding; that code is not part of the package.
-
-**Is a printed law true?** It is true for the rows that are named, within their rounding. False laws are rare but real: see the [table of false laws](RESULTS.md#the-current-version). Check a law that matters on new rows.
-
-**How is this different from symbolic regression (PySR and others)?** Symbolic regression looks for the best formula for one column you choose, with errors of any size. This program looks at all columns at once and asks which formulas can be exactly true for rounded numbers. For noisy data take symbolic regression.
-
-**Are my data sent anywhere?** No. Everything runs on your machine, and the program makes no network connections.
-
-**May I use it at work?** For noncommercial purposes it is free. Commercial use needs a written licence: [LICENSE.md](../LICENSE.md).
+How it differs from PySR, a correlation matrix and other programs, whether a law can be trusted, how large a table may be, the licence: [FAQ.md](FAQ.md).

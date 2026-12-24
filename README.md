@@ -24,7 +24,7 @@ git clone https://github.com/sofffik/mlcodec-auto
 python mlcodec-auto/examples/find_laws.py
 ```
 
-Tried on Linux (Python 3.9 and 3.13) and Windows; not yet on macOS.
+[Tested on GitHub](https://github.com/sofffik/mlcodec-auto/actions/workflows/tests.yml) with Python 3.9 and 3.13 on Linux and Windows, and with Python 3.9 on an Intel Mac.
 
 The example makes a table of 500 rows (width, height, price, area, diagonal, cost), rounds the numbers and gives them to `ma.laws(table)`. It prints:
 
@@ -151,11 +151,14 @@ All runs, with the predictions written before them and those that failed: [docs/
 | | |
 |---|---|
 | [GUIDE.md](docs/GUIDE.md) | step by step: install, a first table, your own file, wrong rows, time and memory, questions |
+| [USE_CASES.md](docs/USE_CASES.md) | field by field: verified, plausible, not suitable |
+| [FAQ.md](docs/FAQ.md) | short answers: other programs, trust, size of tables, licence |
 | [HOW_IT_WORKS.md](docs/HOW_IT_WORKS.md) | the idea in plain words, with pictures |
 | [MATHS.md](docs/MATHS.md) | the formulas, and what is proved and what is only measured |
 | [API.md](docs/API.md) | functions, fields, limits of the lossless coding |
 | [RESULTS.md](docs/RESULTS.md) | the laws found, false laws, other programs |
 | [RESULTS_CODING.md](docs/RESULTS_CODING.md) | the lossless coding against ten other coders |
+| [benchmarks/](benchmarks/README.md) | which script and which raw file stand behind each number |
 | [NEW_OR_NOT.md](docs/NEW_OR_NOT.md) | what is published by others, and what we have not found elsewhere |
 | [DATA.md](docs/DATA.md) | where the tables of the tests come from |
 | [CHANGELOG.md](CHANGELOG.md) | the versions |
@@ -174,6 +177,6 @@ python tests/test_api.py              # the lossless coding; also test_forms.py,
 
 ## Licence
 
-PolyForm Noncommercial 1.0.0: free for personal use, study, research and noncommercial organisations; commercial use needs a written licence. See [LICENSE.md](LICENSE.md). To cite, see [CITATION.cff](CITATION.cff).
+PolyForm Noncommercial 1.0.0: free for personal use, study, research and noncommercial organisations. Companies can evaluate it free for 60 days, without production use. Other commercial use needs a [written licence](COMMERCIAL.md). See [LICENSE.md](LICENSE.md). To cite, see [CITATION.cff](CITATION.cff).
 
 Copyright (c) 2026 Sofia Budman ([sofffik](https://github.com/sofffik)). Built with AI coding agents under the author's direction. Related: [mlcodec](https://github.com/sofffik/mlcodec), lossless compression of model weights and numeric arrays.
