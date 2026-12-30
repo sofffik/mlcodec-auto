@@ -2,7 +2,7 @@
 
 ## 0.5.1 (2026-12-30)
 
-- Published on PyPI: `pip install mlcodec-auto`. Links on the PyPI page point to the files of this version. The code of the package is the same as in 0.5.0.
+- Prepared for PyPI. Links on the PyPI page point to the files of this version. The code of the package is the same as in 0.5.0.
 
 ## 0.5.0 (2026-12-24)
 

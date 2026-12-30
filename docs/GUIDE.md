@@ -5,15 +5,15 @@
 ## 1. Install
 
 ```
-pip install mlcodec-auto
+pip install git+https://github.com/sofffik/mlcodec-auto
 ```
 
-One line. The only package it needs is numpy, and pip brings it. Ready packages for Linux (x86-64 and ARM64), macOS and 64-bit Windows need no compiler. A small part is written in C and C++; where there is no ready package, it is built during the installation:
+One line. The only package it needs is numpy, and pip brings it. A small part is written in C and C++ and is built during the installation:
 
-| system | what you need to build it |
+| system | what you need |
 |---|---|
 | Windows, 64 bit | nothing: pip fetches a compiler (`ziglang`, about 80 MB) for the build. The first installation takes several minutes (9 on our laptop) |
-| Linux | gcc or clang with C++17 (`sudo apt install g++`) |
+| Linux | gcc or clang with C++17 (`sudo apt install g++`), and git |
 | macOS | the command line tools (`xcode-select --install`). Tested with Python 3.9 on an Intel processor and 3.13 on an Apple one |
 
 Python 3.9 or later. It runs **on the processor (CPU)**; no graphics card is needed, and none is used.

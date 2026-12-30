@@ -14,10 +14,10 @@ The dots are samples of public tables (NASA/JPL, Torres et al. 2010, AME2020, CD
 ## Try it
 
 ```
-pip install mlcodec-auto
+pip install git+https://github.com/sofffik/mlcodec-auto
 ```
 
-One line; numpy comes with it. Ready packages for Linux (x86-64 and ARM64), macOS and 64-bit Windows need no compiler. Elsewhere the C and C++ part is built during the installation and needs gcc or clang with C++17. Then, to run the examples:
+One line; numpy comes with it. The C and C++ part is built during the installation: Linux and macOS need gcc or clang with C++17, on Windows pip fetches a compiler itself (ziglang, about 80 MB), and the first installation takes several minutes: 9 on our laptop. Then, to run the examples:
 
 ```
 git clone https://github.com/sofffik/mlcodec-auto
