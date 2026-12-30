@@ -14,11 +14,11 @@ reports more of them); text columns and dependencies between keys (a data profil
 ## Install and use
 
 ```
-pip install git+https://github.com/sofffik/mlcodec-auto
+pip install mlcodec-auto
 ```
 
-Python 3.9 or later. Linux and macOS need gcc or clang with C++17 (macOS: tested with Python 3.9 on Intel and 3.13 on Apple processors). On Windows pip fetches a compiler and the first
-installation takes several minutes: do not stop it.
+Python 3.9 or later. Ready packages for Linux, macOS and 64-bit Windows need no compiler (macOS: tested with Python 3.9 on Intel and 3.13 on Apple processors). Elsewhere the
+package is built from source and needs gcc or clang with C++17.
 
 ```python
 import pandas as pd, mlcodec_auto as ma
